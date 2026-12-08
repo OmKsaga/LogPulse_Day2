@@ -1,0 +1,4253 @@
+[
+  {
+    "anomaly_id": "openstack:latency_spike:nova-compute:20170514T2143",
+    "verdict": "CONFIRMED",
+    "confidence": 0.6618,
+    "real_score": 0.8647,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "No similar duration p95 s spike (z \u2265 43.2) in the training period \u2192 never seen before, treated as real (reduced weight)",
+        "value": null
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Duration p95 s was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 20 nearby anomalies within \u00b115 min (sequence_surprise on nova-compute) \u2192 multiple signals agree",
+        "value": 20.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "No similar duration p95 s spike (z \u2265 43.2) in the training period \u2192 never seen before, treated as real (reduced weight)",
+      "Corroborated by 20 nearby anomalies within \u00b115 min (sequence_surprise on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Duration p95 s was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip"
+    ],
+    "rationale": "CONFIRMED (0.86): insufficient daily history, never seen before in training, corroborated by 20 nearby signals, and non-benign template. Defense: one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:16757",
+        "timestamp": "2017-05-14T21:43:42.454000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/a445709b-6ad0-40ec-8860-bec60b6ca0c2_del"
+      },
+      {
+        "event_id": "openstack:abnormal:16755",
+        "timestamp": "2017-05-14T21:43:41.771000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:16753",
+        "timestamp": "2017-05-14T21:43:41.553000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:16731",
+        "timestamp": "2017-05-14T21:43:33.901000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 51.59 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:16730",
+        "timestamp": "2017-05-14T21:43:33.870000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:latency_spike:nova-compute:20170514T2108",
+    "verdict": "CONFIRMED",
+    "confidence": 0.6618,
+    "real_score": 0.8647,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "No similar duration p95 s spike (z \u2265 30.9) in the training period \u2192 never seen before, treated as real (reduced weight)",
+        "value": null
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Duration p95 s stayed above baseline for only 2 consecutive windows (0 before, 1 after; need 3) \u2192 short blip",
+        "value": 1.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 16 nearby anomalies within \u00b115 min (sequence_surprise on nova-compute) \u2192 multiple signals agree",
+        "value": 16.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "No similar duration p95 s spike (z \u2265 30.9) in the training period \u2192 never seen before, treated as real (reduced weight)",
+      "Corroborated by 16 nearby anomalies within \u00b115 min (sequence_surprise on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Duration p95 s stayed above baseline for only 2 consecutive windows (0 before, 1 after; need 3) \u2192 short blip"
+    ],
+    "rationale": "CONFIRMED (0.86): insufficient daily history, never seen before in training, corroborated by 16 nearby signals, and non-benign template. Defense: short 2-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:12009",
+        "timestamp": "2017-05-14T21:08:28.178000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/544fd51c-4edc-4780-baae-ba1d80a0acfc_del"
+      },
+      {
+        "event_id": "openstack:abnormal:12007",
+        "timestamp": "2017-05-14T21:08:27.511000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:12005",
+        "timestamp": "2017-05-14T21:08:27.296000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:11983",
+        "timestamp": "2017-05-14T21:08:19.900000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 42.81 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:11982",
+        "timestamp": "2017-05-14T21:08:19.874000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:latency_spike:nova-compute:20170514T2147",
+    "verdict": "CONFIRMED",
+    "confidence": 0.6618,
+    "real_score": 0.8647,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "No similar duration p95 s spike (z \u2265 15.9) in the training period \u2192 never seen before, treated as real (reduced weight)",
+        "value": null
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Duration p95 s was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 17 nearby anomalies within \u00b115 min (sequence_surprise on nova-compute) \u2192 multiple signals agree",
+        "value": 17.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "No similar duration p95 s spike (z \u2265 15.9) in the training period \u2192 never seen before, treated as real (reduced weight)",
+      "Corroborated by 17 nearby anomalies within \u00b115 min (sequence_surprise on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Duration p95 s was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip"
+    ],
+    "rationale": "CONFIRMED (0.86): insufficient daily history, never seen before in training, corroborated by 17 nearby signals, and non-benign template. Defense: one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:17298",
+        "timestamp": "2017-05-14T21:47:55.028000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:17297",
+        "timestamp": "2017-05-14T21:47:54.912000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T6",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Paused (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:17296",
+        "timestamp": "2017-05-14T21:47:54.850000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T5",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Started (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:17255",
+        "timestamp": "2017-05-14T21:47:28.714000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/1643649d-2f42-4303-bfcd-7798baec19f9_del"
+      },
+      {
+        "event_id": "openstack:abnormal:17253",
+        "timestamp": "2017-05-14T21:47:28.030000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:latency_spike:nova-compute:20170514T2109",
+    "verdict": "CONFIRMED",
+    "confidence": 0.6618,
+    "real_score": 0.8647,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "No similar duration p95 s spike (z \u2265 13.3) in the training period \u2192 never seen before, treated as real (reduced weight)",
+        "value": null
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Duration p95 s stayed above baseline for only 2 consecutive windows (1 before, 0 after; need 3) \u2192 short blip",
+        "value": 1.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 16 nearby anomalies within \u00b115 min (sequence_surprise on nova-compute) \u2192 multiple signals agree",
+        "value": 16.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "No similar duration p95 s spike (z \u2265 13.3) in the training period \u2192 never seen before, treated as real (reduced weight)",
+      "Corroborated by 16 nearby anomalies within \u00b115 min (sequence_surprise on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Duration p95 s stayed above baseline for only 2 consecutive windows (1 before, 0 after; need 3) \u2192 short blip"
+    ],
+    "rationale": "CONFIRMED (0.86): insufficient daily history, never seen before in training, corroborated by 16 nearby signals, and non-benign template. Defense: short 2-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:12179",
+        "timestamp": "2017-05-14T21:09:52.636000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.69 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:12178",
+        "timestamp": "2017-05-14T21:09:52.605000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:12177",
+        "timestamp": "2017-05-14T21:09:52.603000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:12176",
+        "timestamp": "2017-05-14T21:09:52.496000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.89 seconds to spawn the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:12175",
+        "timestamp": "2017-05-14T21:09:52.495000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2106",
+    "verdict": "CONFIRMED",
+    "confidence": 0.0,
+    "real_score": 0.6,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T19, openstack_T20 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "None of the 6 templates (openstack_T19, openstack_T20, openstack_T21) are on the known-benign list \u2192 not routine background noise",
+        "value": 0.0
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "None of the 6 templates (openstack_T19, openstack_T20, openstack_T21) are on the known-benign list \u2192 not routine background noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T19, openstack_T20 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip"
+    ],
+    "rationale": "CONFIRMED (0.60): insufficient daily history, corroborated by 2 nearby signals, and non-benign template. Defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:11829",
+        "timestamp": "2017-05-14T21:06:58.536000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:11807",
+        "timestamp": "2017-05-14T21:06:44.774000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.44 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:11805",
+        "timestamp": "2017-05-14T21:06:44.338000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.01 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:11804",
+        "timestamp": "2017-05-14T21:06:44.218000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/95bcbad0-0f31-4cfe-a4cb-c41a24c03d87_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:11803",
+        "timestamp": "2017-05-14T21:06:44.216000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/95bcbad0-0f31-4cfe-a4cb-c41a24c03d87_del"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:latency_spike:nova-compute:20170514T2145",
+    "verdict": "CONFIRMED",
+    "confidence": 0.6618,
+    "real_score": 0.8647,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "No similar duration p95 s spike (z \u2265 9.4) in the training period \u2192 never seen before, treated as real (reduced weight)",
+        "value": null
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Duration p95 s was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 18 nearby anomalies within \u00b115 min (sequence_surprise on nova-compute) \u2192 multiple signals agree",
+        "value": 18.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "No similar duration p95 s spike (z \u2265 9.4) in the training period \u2192 never seen before, treated as real (reduced weight)",
+      "Corroborated by 18 nearby anomalies within \u00b115 min (sequence_surprise on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Duration p95 s was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip"
+    ],
+    "rationale": "CONFIRMED (0.86): insufficient daily history, never seen before in training, corroborated by 18 nearby signals, and non-benign template. Defense: one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:17057",
+        "timestamp": "2017-05-14T21:45:54.450000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.03 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:17056",
+        "timestamp": "2017-05-14T21:45:54.337000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/9f9aa39d-178d-4d17-9d1a-9632f2f33055_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:17055",
+        "timestamp": "2017-05-14T21:45:54.335000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/9f9aa39d-178d-4d17-9d1a-9632f2f33055_del"
+      },
+      {
+        "event_id": "openstack:abnormal:17053",
+        "timestamp": "2017-05-14T21:45:53.634000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:17051",
+        "timestamp": "2017-05-14T21:45:53.418000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2110",
+    "verdict": "CONFIRMED",
+    "confidence": 0.0,
+    "real_score": 0.6,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise",
+        "value": 0.0
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip"
+    ],
+    "rationale": "CONFIRMED (0.60): insufficient daily history, corroborated by 2 nearby signals, and non-benign template. Defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:12330",
+        "timestamp": "2017-05-14T21:10:57.251000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:12308",
+        "timestamp": "2017-05-14T21:10:43.542000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.48 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:12306",
+        "timestamp": "2017-05-14T21:10:43.065000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.02 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:12305",
+        "timestamp": "2017-05-14T21:10:42.957000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/56abb95b-c1e8-4e00-a172-31ccd11bbb46_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:12304",
+        "timestamp": "2017-05-14T21:10:42.956000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/56abb95b-c1e8-4e00-a172-31ccd11bbb46_del"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2112",
+    "verdict": "CONFIRMED",
+    "confidence": 0.0,
+    "real_score": 0.6,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise",
+        "value": 0.0
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip"
+    ],
+    "rationale": "CONFIRMED (0.60): insufficient daily history, corroborated by 2 nearby signals, and non-benign template. Defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:12570",
+        "timestamp": "2017-05-14T21:12:47.256000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.47 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:12568",
+        "timestamp": "2017-05-14T21:12:46.781000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.02 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:12567",
+        "timestamp": "2017-05-14T21:12:46.657000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/3767ce86-aa8a-4339-b38f-e4c3d166a4f9_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:12566",
+        "timestamp": "2017-05-14T21:12:46.655000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/3767ce86-aa8a-4339-b38f-e4c3d166a4f9_del"
+      },
+      {
+        "event_id": "openstack:abnormal:12564",
+        "timestamp": "2017-05-14T21:12:45.970000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2119",
+    "verdict": "CONFIRMED",
+    "confidence": 0.0,
+    "real_score": 0.6,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise",
+        "value": 0.0
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip"
+    ],
+    "rationale": "CONFIRMED (0.60): insufficient daily history, corroborated by 2 nearby signals, and non-benign template. Defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:13529",
+        "timestamp": "2017-05-14T21:19:56.075000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:13504",
+        "timestamp": "2017-05-14T21:19:42.430000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.56 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:13502",
+        "timestamp": "2017-05-14T21:19:41.869000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.00 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:13501",
+        "timestamp": "2017-05-14T21:19:41.745000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/7cf01089-eb76-48c5-a272-6ccad4ff738d_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:13500",
+        "timestamp": "2017-05-14T21:19:41.742000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/7cf01089-eb76-48c5-a272-6ccad4ff738d_del"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2121",
+    "verdict": "CONFIRMED",
+    "confidence": 0.0,
+    "real_score": 0.6,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise",
+        "value": 0.0
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip"
+    ],
+    "rationale": "CONFIRMED (0.60): insufficient daily history, corroborated by 2 nearby signals, and non-benign template. Defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:13796",
+        "timestamp": "2017-05-14T21:21:47.519000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.47 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:13794",
+        "timestamp": "2017-05-14T21:21:47.043000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.99 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:13793",
+        "timestamp": "2017-05-14T21:21:46.928000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/f7d838e7-64de-430b-9201-1727d4370d0d_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:13792",
+        "timestamp": "2017-05-14T21:21:46.926000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/f7d838e7-64de-430b-9201-1727d4370d0d_del"
+      },
+      {
+        "event_id": "openstack:abnormal:13789",
+        "timestamp": "2017-05-14T21:21:46.261000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2128",
+    "verdict": "CONFIRMED",
+    "confidence": 0.0,
+    "real_score": 0.6,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 1 nearby anomaly within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 1.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise",
+        "value": 0.0
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 1 nearby anomaly within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip"
+    ],
+    "rationale": "CONFIRMED (0.60): insufficient daily history, corroborated by 1 nearby signal, and non-benign template. Defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:14767",
+        "timestamp": "2017-05-14T21:28:58.265000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:14741",
+        "timestamp": "2017-05-14T21:28:44.572000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.47 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:14739",
+        "timestamp": "2017-05-14T21:28:44.098000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.05 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:14738",
+        "timestamp": "2017-05-14T21:28:43.977000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/02035442-2009-4937-8942-ffb4ffd2d8ac_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:14737",
+        "timestamp": "2017-05-14T21:28:43.976000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/02035442-2009-4937-8942-ffb4ffd2d8ac_del"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2130",
+    "verdict": "CONFIRMED",
+    "confidence": 0.0,
+    "real_score": 0.6,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise",
+        "value": 0.0
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip"
+    ],
+    "rationale": "CONFIRMED (0.60): insufficient daily history, corroborated by 2 nearby signals, and non-benign template. Defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:15021",
+        "timestamp": "2017-05-14T21:30:48.539000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.45 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:15020",
+        "timestamp": "2017-05-14T21:30:48.090000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.98 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:15019",
+        "timestamp": "2017-05-14T21:30:47.968000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/f8fc0d46-61e8-46d6-aac1-14b90d0db6ea_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:15018",
+        "timestamp": "2017-05-14T21:30:47.966000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/f8fc0d46-61e8-46d6-aac1-14b90d0db6ea_del"
+      },
+      {
+        "event_id": "openstack:abnormal:15016",
+        "timestamp": "2017-05-14T21:30:47.317000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2139",
+    "verdict": "CONFIRMED",
+    "confidence": 0.0,
+    "real_score": 0.6,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise",
+        "value": 0.0
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip"
+    ],
+    "rationale": "CONFIRMED (0.60): insufficient daily history, corroborated by 3 nearby signals, and non-benign template. Defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:16244",
+        "timestamp": "2017-05-14T21:39:57.939000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:16220",
+        "timestamp": "2017-05-14T21:39:44.357000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.62 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:16218",
+        "timestamp": "2017-05-14T21:39:43.736000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.01 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:16217",
+        "timestamp": "2017-05-14T21:39:43.622000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/9ee57ca0-09b9-4f2b-91d2-37ec9663e0a6_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:16216",
+        "timestamp": "2017-05-14T21:39:43.619000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/9ee57ca0-09b9-4f2b-91d2-37ec9663e0a6_del"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2141",
+    "verdict": "CONFIRMED",
+    "confidence": 0.0,
+    "real_score": 0.6,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise",
+        "value": 0.0
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip"
+    ],
+    "rationale": "CONFIRMED (0.60): insufficient daily history, corroborated by 3 nearby signals, and non-benign template. Defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:16514",
+        "timestamp": "2017-05-14T21:41:48.398000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.46 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:16512",
+        "timestamp": "2017-05-14T21:41:47.940000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.10 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:16511",
+        "timestamp": "2017-05-14T21:41:47.711000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/3fd97be2-62fc-4fb7-86d7-fc48c0c7fdd7_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:16510",
+        "timestamp": "2017-05-14T21:41:47.709000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/3fd97be2-62fc-4fb7-86d7-fc48c0c7fdd7_del"
+      },
+      {
+        "event_id": "openstack:abnormal:16507",
+        "timestamp": "2017-05-14T21:41:47.047000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2153",
+    "verdict": "CONFIRMED",
+    "confidence": 0.0,
+    "real_score": 0.6,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise",
+        "value": 0.0
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip"
+    ],
+    "rationale": "CONFIRMED (0.60): insufficient daily history, corroborated by 3 nearby signals, and non-benign template. Defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:18130",
+        "timestamp": "2017-05-14T21:53:57.707000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:18104",
+        "timestamp": "2017-05-14T21:53:43.942000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.49 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:18103",
+        "timestamp": "2017-05-14T21:53:43.452000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.02 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:18102",
+        "timestamp": "2017-05-14T21:53:43.332000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/3881671d-6ee9-4acd-8954-06364dd1f645_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:18101",
+        "timestamp": "2017-05-14T21:53:43.330000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/3881671d-6ee9-4acd-8954-06364dd1f645_del"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2155",
+    "verdict": "CONFIRMED",
+    "confidence": 0.0,
+    "real_score": 0.6,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise",
+        "value": 0.0
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "None of the 7 templates (openstack_T18, openstack_T19, openstack_T20) are on the known-benign list \u2192 not routine background noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T18, openstack_T19 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip"
+    ],
+    "rationale": "CONFIRMED (0.60): insufficient daily history, corroborated by 3 nearby signals, and non-benign template. Defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:18382",
+        "timestamp": "2017-05-14T21:55:47.770000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.46 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:18380",
+        "timestamp": "2017-05-14T21:55:47.313000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.01 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:18379",
+        "timestamp": "2017-05-14T21:55:47.199000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/a4942a03-b710-4ad0-89a1-ad0596a72eb7_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:18378",
+        "timestamp": "2017-05-14T21:55:47.198000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/a4942a03-b710-4ad0-89a1-ad0596a72eb7_del"
+      },
+      {
+        "event_id": "openstack:abnormal:18375",
+        "timestamp": "2017-05-14T21:55:46.510000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2127",
+    "verdict": "DISMISSED",
+    "confidence": 0.8,
+    "real_score": 0.45,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": false,
+        "weight": 0.15,
+        "detail": "No other detector or component flagged an anomaly within \u00b115 min \u2192 isolated signal",
+        "value": 0.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "No other detector or component flagged an anomaly within \u00b115 min \u2192 isolated signal",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.45): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.45): mixed signals \u2014 prosecution: insufficient daily history and non-benign template; defense: similar spikes never preceded an incident in training, one-window blip, and no other signal corroborates.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:14626",
+        "timestamp": "2017-05-14T21:27:54.158000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.91 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:14625",
+        "timestamp": "2017-05-14T21:27:54.128000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:14624",
+        "timestamp": "2017-05-14T21:27:54.126000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:14623",
+        "timestamp": "2017-05-14T21:27:54.014000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.16 seconds to spawn the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:14622",
+        "timestamp": "2017-05-14T21:27:54.013000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2134",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 3 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:15574",
+        "timestamp": "2017-05-14T21:34:54.250000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.00 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:15573",
+        "timestamp": "2017-05-14T21:34:54.145000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/a9b135ae-af39-4c74-9413-97481bc5bf1f_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:15572",
+        "timestamp": "2017-05-14T21:34:54.143000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/a9b135ae-af39-4c74-9413-97481bc5bf1f_del"
+      },
+      {
+        "event_id": "openstack:abnormal:15570",
+        "timestamp": "2017-05-14T21:34:53.459000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:15568",
+        "timestamp": "2017-05-14T21:34:53.241000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2152",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 3 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:17983",
+        "timestamp": "2017-05-14T21:52:53.410000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.87 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:17982",
+        "timestamp": "2017-05-14T21:52:53.391000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:17981",
+        "timestamp": "2017-05-14T21:52:53.390000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:17980",
+        "timestamp": "2017-05-14T21:52:53.277000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 18.98 seconds to spawn the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:17979",
+        "timestamp": "2017-05-14T21:52:53.275000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2118",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 2 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:13380",
+        "timestamp": "2017-05-14T21:18:52.409000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.39 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:13378",
+        "timestamp": "2017-05-14T21:18:52.371000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:13379",
+        "timestamp": "2017-05-14T21:18:52.371000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:13376",
+        "timestamp": "2017-05-14T21:18:52.255000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.61 seconds to spawn the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:13375",
+        "timestamp": "2017-05-14T21:18:52.254000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2120",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 2 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:13663",
+        "timestamp": "2017-05-14T21:20:56.620000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.77 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:13662",
+        "timestamp": "2017-05-14T21:20:56.600000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:13661",
+        "timestamp": "2017-05-14T21:20:56.598000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:13660",
+        "timestamp": "2017-05-14T21:20:56.466000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.96 seconds to spawn the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:13659",
+        "timestamp": "2017-05-14T21:20:56.465000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2103",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 2 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:11416",
+        "timestamp": "2017-05-14T21:03:55.412000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.01 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:11415",
+        "timestamp": "2017-05-14T21:03:55.287000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/58da1c37-c65a-4240-8ad8-9223470084f1_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:11414",
+        "timestamp": "2017-05-14T21:03:55.286000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/58da1c37-c65a-4240-8ad8-9223470084f1_del"
+      },
+      {
+        "event_id": "openstack:abnormal:11412",
+        "timestamp": "2017-05-14T21:03:54.615000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:11410",
+        "timestamp": "2017-05-14T21:03:54.398000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2114",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 2 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:12837",
+        "timestamp": "2017-05-14T21:14:50.410000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.00 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:12836",
+        "timestamp": "2017-05-14T21:14:50.293000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/96d9b9d1-5b9b-47f4-a693-f752a845c2db_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:12835",
+        "timestamp": "2017-05-14T21:14:50.291000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/96d9b9d1-5b9b-47f4-a693-f752a845c2db_del"
+      },
+      {
+        "event_id": "openstack:abnormal:12833",
+        "timestamp": "2017-05-14T21:14:49.616000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:12831",
+        "timestamp": "2017-05-14T21:14:49.400000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2116",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 2 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:13126",
+        "timestamp": "2017-05-14T21:16:54.556000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.02 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:13125",
+        "timestamp": "2017-05-14T21:16:54.430000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/bdce6493-3038-467b-af24-871c889464dc_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:13124",
+        "timestamp": "2017-05-14T21:16:54.429000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/bdce6493-3038-467b-af24-871c889464dc_del"
+      },
+      {
+        "event_id": "openstack:abnormal:13121",
+        "timestamp": "2017-05-14T21:16:53.752000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:13120",
+        "timestamp": "2017-05-14T21:16:53.534000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2123",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 2 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:14086",
+        "timestamp": "2017-05-14T21:23:54.450000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.04 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:14085",
+        "timestamp": "2017-05-14T21:23:54.339000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/ce6a597a-f627-437f-bb1f-dfd3170c1634_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:14084",
+        "timestamp": "2017-05-14T21:23:54.337000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/ce6a597a-f627-437f-bb1f-dfd3170c1634_del"
+      },
+      {
+        "event_id": "openstack:abnormal:14082",
+        "timestamp": "2017-05-14T21:23:53.621000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:14080",
+        "timestamp": "2017-05-14T21:23:53.405000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2132",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 3 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:15292",
+        "timestamp": "2017-05-14T21:32:50.325000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.12 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:15288",
+        "timestamp": "2017-05-14T21:32:50.109000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/5043956c-a09d-4431-8391-452ec5582ee0_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:15287",
+        "timestamp": "2017-05-14T21:32:50.108000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/5043956c-a09d-4431-8391-452ec5582ee0_del"
+      },
+      {
+        "event_id": "openstack:abnormal:15285",
+        "timestamp": "2017-05-14T21:32:49.414000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:15283",
+        "timestamp": "2017-05-14T21:32:49.198000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2148",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 3 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:17439",
+        "timestamp": "2017-05-14T21:48:52.257000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.99 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:17438",
+        "timestamp": "2017-05-14T21:48:52.149000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/06bcdfd1-249b-46bb-9d5c-fb1553e4e341_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:17437",
+        "timestamp": "2017-05-14T21:48:52.146000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/06bcdfd1-249b-46bb-9d5c-fb1553e4e341_del"
+      },
+      {
+        "event_id": "openstack:abnormal:17435",
+        "timestamp": "2017-05-14T21:48:51.480000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:17432",
+        "timestamp": "2017-05-14T21:48:51.262000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2156",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T2, openstack_T5 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T2, openstack_T5, openstack_T6) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.25
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T2, openstack_T5, openstack_T6) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T2, openstack_T5 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 3 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:18430",
+        "timestamp": "2017-05-14T21:56:20.169000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.52 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:18427",
+        "timestamp": "2017-05-14T21:56:20.132000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:18426",
+        "timestamp": "2017-05-14T21:56:20.003000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.74 seconds to spawn the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:18425",
+        "timestamp": "2017-05-14T21:56:20.002000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:18424",
+        "timestamp": "2017-05-14T21:56:19.992000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2101",
+    "verdict": "CONFIRMED",
+    "confidence": 0.0,
+    "real_score": 0.6,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T14, openstack_T15, openstack_T16) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T13, openstack_T14 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip"
+    ],
+    "rationale": "CONFIRMED (0.60): insufficient daily history, corroborated by 2 nearby signals, and non-benign template. Defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:11134",
+        "timestamp": "2017-05-14T21:01:51.489000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.01 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:11132",
+        "timestamp": "2017-05-14T21:01:51.381000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/f0668cd4-e78a-4fa9-9724-094e385c6dbb_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:11131",
+        "timestamp": "2017-05-14T21:01:51.378000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/f0668cd4-e78a-4fa9-9724-094e385c6dbb_del"
+      },
+      {
+        "event_id": "openstack:abnormal:11127",
+        "timestamp": "2017-05-14T21:01:50.690000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:11125",
+        "timestamp": "2017-05-14T21:01:50.475000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2105",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 2 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:11695",
+        "timestamp": "2017-05-14T21:05:59.822000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:11677",
+        "timestamp": "2017-05-14T21:05:51.641000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.22 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:11676",
+        "timestamp": "2017-05-14T21:05:51.623000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:11675",
+        "timestamp": "2017-05-14T21:05:51.622000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:11673",
+        "timestamp": "2017-05-14T21:05:51.505000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2107",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 2 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:11888",
+        "timestamp": "2017-05-14T21:07:24.716000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/d7c7b763-9427-47d2-ace3-08035a001514_del"
+      },
+      {
+        "event_id": "openstack:abnormal:11886",
+        "timestamp": "2017-05-14T21:07:24.039000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:11884",
+        "timestamp": "2017-05-14T21:07:23.821000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:11868",
+        "timestamp": "2017-05-14T21:07:16.683000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.00 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:11867",
+        "timestamp": "2017-05-14T21:07:16.608000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2111",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 2 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:12457",
+        "timestamp": "2017-05-14T21:11:56.758000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 21.18 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:12456",
+        "timestamp": "2017-05-14T21:11:56.728000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:12455",
+        "timestamp": "2017-05-14T21:11:56.727000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:12453",
+        "timestamp": "2017-05-14T21:11:56.619000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:12454",
+        "timestamp": "2017-05-14T21:11:56.619000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.41 seconds to spawn the instance on the hypervisor."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2113",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 2.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 2 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 2 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:12709",
+        "timestamp": "2017-05-14T21:13:54.638000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:12708",
+        "timestamp": "2017-05-14T21:13:54.400000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T6",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Paused (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:12707",
+        "timestamp": "2017-05-14T21:13:54.329000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T5",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Started (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:12663",
+        "timestamp": "2017-05-14T21:13:28.437000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/9a99a4d5-4276-47ae-be46-04130b669f84_del"
+      },
+      {
+        "event_id": "openstack:abnormal:12658",
+        "timestamp": "2017-05-14T21:13:27.748000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2125",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.4,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": false,
+        "weight": 0.15,
+        "detail": "No other detector or component flagged an anomaly within \u00b115 min \u2192 isolated signal",
+        "value": 0.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "No other detector or component flagged an anomaly within \u00b115 min \u2192 isolated signal",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.40): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.40): mixed signals \u2014 prosecution: insufficient daily history and non-benign template; defense: similar spikes never preceded an incident in training, one-window blip, and no other signal corroborates.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:14368",
+        "timestamp": "2017-05-14T21:25:58.130000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/67b8547d-ec40-4a9f-a264-5dcb7af6de7e_del"
+      },
+      {
+        "event_id": "openstack:abnormal:14365",
+        "timestamp": "2017-05-14T21:25:57.494000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:14364",
+        "timestamp": "2017-05-14T21:25:57.276000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:14347",
+        "timestamp": "2017-05-14T21:25:50.175000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.65 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:14344",
+        "timestamp": "2017-05-14T21:25:50.131000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2129",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 1 nearby anomaly within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 1.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T15) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 1 nearby anomaly within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T15) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 1 nearby signal, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:14909",
+        "timestamp": "2017-05-14T21:29:58.202000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.84 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:14908",
+        "timestamp": "2017-05-14T21:29:58.181000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:14907",
+        "timestamp": "2017-05-14T21:29:58.180000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:14905",
+        "timestamp": "2017-05-14T21:29:58.073000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:14906",
+        "timestamp": "2017-05-14T21:29:58.073000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.11 seconds to spawn the instance on the hypervisor."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2136",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 3 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:15854",
+        "timestamp": "2017-05-14T21:36:58.194000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/f1d7ad04-445d-4973-a194-3526ca488c25_del"
+      },
+      {
+        "event_id": "openstack:abnormal:15852",
+        "timestamp": "2017-05-14T21:36:57.495000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:15850",
+        "timestamp": "2017-05-14T21:36:57.277000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:15828",
+        "timestamp": "2017-05-14T21:36:49.817000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 21.08 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:15826",
+        "timestamp": "2017-05-14T21:36:49.799000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2138",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 3 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:16099",
+        "timestamp": "2017-05-14T21:38:53.697000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 21.17 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:16098",
+        "timestamp": "2017-05-14T21:38:53.686000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:16097",
+        "timestamp": "2017-05-14T21:38:53.558000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.37 seconds to spawn the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:16096",
+        "timestamp": "2017-05-14T21:38:53.557000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:16095",
+        "timestamp": "2017-05-14T21:38:53.549000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2140",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T15) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T15) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 3 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:16391",
+        "timestamp": "2017-05-14T21:40:57.775000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.61 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:16389",
+        "timestamp": "2017-05-14T21:40:57.755000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:16390",
+        "timestamp": "2017-05-14T21:40:57.755000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:16387",
+        "timestamp": "2017-05-14T21:40:57.641000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:16388",
+        "timestamp": "2017-05-14T21:40:57.641000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 18.87 seconds to spawn the instance on the hypervisor."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2144",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 3 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:16917",
+        "timestamp": "2017-05-14T21:44:57.819000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:16916",
+        "timestamp": "2017-05-14T21:44:57.698000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T6",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Paused (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:16915",
+        "timestamp": "2017-05-14T21:44:57.626000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T5",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Started (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:16861",
+        "timestamp": "2017-05-14T21:44:24.372000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/6bdd55a4-bfe0-45b8-86c2-3af3e994e240_del"
+      },
+      {
+        "event_id": "openstack:abnormal:16859",
+        "timestamp": "2017-05-14T21:44:23.687000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2150",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 3 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:17722",
+        "timestamp": "2017-05-14T21:50:57.509000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/faa8166b-cfbd-4b24-a694-1179d0b04302_del"
+      },
+      {
+        "event_id": "openstack:abnormal:17720",
+        "timestamp": "2017-05-14T21:50:56.830000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:17718",
+        "timestamp": "2017-05-14T21:50:56.613000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:17698",
+        "timestamp": "2017-05-14T21:50:49.448000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 21.21 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:17697",
+        "timestamp": "2017-05-14T21:50:49.442000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2154",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.2
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T5, openstack_T6, openstack_T14) alongside 2 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 3 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:18266",
+        "timestamp": "2017-05-14T21:54:57.608000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.98 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:18265",
+        "timestamp": "2017-05-14T21:54:57.584000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:18264",
+        "timestamp": "2017-05-14T21:54:57.583000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:18262",
+        "timestamp": "2017-05-14T21:54:57.468000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:18263",
+        "timestamp": "2017-05-14T21:54:57.468000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.20 seconds to spawn the instance on the hypervisor."
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2126",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.4,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T25, openstack_T26 happened 34 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": false,
+        "weight": 0.15,
+        "detail": "No other detector or component flagged an anomaly within \u00b115 min \u2192 isolated signal",
+        "value": 0.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T42, openstack_T27, openstack_T36) alongside 5 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.5
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Includes non-benign template(s) (openstack_T42, openstack_T27, openstack_T36) alongside 5 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T25, openstack_T26 happened 34 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "No other detector or component flagged an anomaly within \u00b115 min \u2192 isolated signal",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.40): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.40): mixed signals \u2014 prosecution: insufficient daily history and non-benign template; defense: similar spikes never preceded an incident in training, one-window blip, and no other signal corroborates.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:14477",
+        "timestamp": "2017-05-14T21:26:50.174000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T25",
+        "level": "WARNING",
+        "snippet": "Unknown base file: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742"
+      },
+      {
+        "event_id": "openstack:abnormal:14473",
+        "timestamp": "2017-05-14T21:26:45.151000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T25",
+        "level": "WARNING",
+        "snippet": "Unknown base file: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742"
+      },
+      {
+        "event_id": "openstack:abnormal:14379",
+        "timestamp": "2017-05-14T21:26:05.141000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T25",
+        "level": "WARNING",
+        "snippet": "Unknown base file: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742"
+      },
+      {
+        "event_id": "openstack:abnormal:14374",
+        "timestamp": "2017-05-14T21:26:00.112000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T25",
+        "level": "WARNING",
+        "snippet": "Unknown base file: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742"
+      },
+      {
+        "event_id": "openstack:abnormal:14479",
+        "timestamp": "2017-05-14T21:26:50.177000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T27",
+        "level": "INFO",
+        "snippet": "Removing base or swap file: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2142",
+    "verdict": "DISMISSED",
+    "confidence": 0.4,
+    "real_score": 0.55,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T36, openstack_T38 happened 80 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Includes non-benign template(s) (openstack_T36, openstack_T38, openstack_T37) alongside 5 benign template(s) \u2192 cannot dismiss as routine noise",
+        "value": 0.5
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "Includes non-benign template(s) (openstack_T36, openstack_T38, openstack_T37) alongside 5 benign template(s) \u2192 cannot dismiss as routine noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T36, openstack_T38 happened 80 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.55): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.55): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 3 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:16624",
+        "timestamp": "2017-05-14T21:42:30.931000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T25",
+        "level": "WARNING",
+        "snippet": "Unknown base file: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742"
+      },
+      {
+        "event_id": "openstack:abnormal:16626",
+        "timestamp": "2017-05-14T21:42:30.934000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T27",
+        "level": "INFO",
+        "snippet": "Removing base or swap file: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742"
+      },
+      {
+        "event_id": "openstack:abnormal:16625",
+        "timestamp": "2017-05-14T21:42:30.932000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T26",
+        "level": "INFO",
+        "snippet": "Removable base files: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742"
+      },
+      {
+        "event_id": "openstack:abnormal:16588",
+        "timestamp": "2017-05-14T21:42:25.899000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T10",
+        "level": "INFO",
+        "snippet": "Active base files: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742"
+      },
+      {
+        "event_id": "openstack:abnormal:16587",
+        "timestamp": "2017-05-14T21:42:25.718000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T9",
+        "level": "INFO",
+        "snippet": "image <UUID> at (/var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742): in use: on this node 1 local, 0 on other nodes sharing this instance storage"
+      }
+    ],
+    "llm_used": false
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2135",
+    "verdict": "DISMISSED",
+    "confidence": 0.8,
+    "real_score": 0.5,
+    "checks": [
+      {
+        "name": "seasonality",
+        "points_to_real": true,
+        "weight": 0.2,
+        "detail": "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+        "value": null
+      },
+      {
+        "name": "historical_precedent",
+        "points_to_real": false,
+        "weight": 0.3,
+        "detail": "Similar occurrence(s) of template openstack_T28, openstack_T29 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+        "value": 0.0
+      },
+      {
+        "name": "persistence",
+        "points_to_real": false,
+        "weight": 0.2,
+        "detail": "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+        "value": 0.0
+      },
+      {
+        "name": "corroboration",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+        "value": 3.0
+      },
+      {
+        "name": "known_benign",
+        "points_to_real": true,
+        "weight": 0.15,
+        "detail": "None of the 9 templates (openstack_T28, openstack_T29, openstack_T30) are on the known-benign list \u2192 not routine background noise",
+        "value": 0.0
+      }
+    ],
+    "prosecution": [
+      "Only 0 earlier day(s) with data at 21:00 (need 3) \u2192 a daily pattern cannot be ruled out, treated as not seasonal",
+      "Corroborated by 3 nearby anomalies within \u00b115 min (latency_spike on nova-compute) \u2192 multiple signals agree",
+      "None of the 9 templates (openstack_T28, openstack_T29, openstack_T30) are on the known-benign list \u2192 not routine background noise"
+    ],
+    "defense": [
+      "Similar occurrence(s) of template openstack_T28, openstack_T29 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign",
+      "Event count was above baseline in this window only; the neighbouring windows are back to normal \u2192 one-window blip",
+      "insufficient evidence after widening"
+    ],
+    "rationale": "DISMISSED (0.50): insufficient evidence after widening. Prior assessment: NEEDS_MORE_EVIDENCE (0.50): mixed signals \u2014 prosecution: insufficient daily history, corroborated by 3 nearby signals, and non-benign template; defense: similar spikes never preceded an incident in training and one-window blip.",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:15695",
+        "timestamp": "2017-05-14T21:35:49.103000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T2",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Creating image"
+      },
+      {
+        "event_id": "openstack:abnormal:15692",
+        "timestamp": "2017-05-14T21:35:48.525000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T35",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Claim successful"
+      },
+      {
+        "event_id": "openstack:abnormal:15690",
+        "timestamp": "2017-05-14T21:35:48.490000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T33",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Total vcpu: 16 VCPU, used: 0.00 VCPU"
+      },
+      {
+        "event_id": "openstack:abnormal:15691",
+        "timestamp": "2017-05-14T21:35:48.490000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T34",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] vcpu limit not specified, defaulting to unlimited"
+      },
+      {
+        "event_id": "openstack:abnormal:15688",
+        "timestamp": "2017-05-14T21:35:48.489000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T31",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Total disk: 15 GB, used: 0.00 GB"
+      }
+    ],
+    "llm_used": false
+  }
+]

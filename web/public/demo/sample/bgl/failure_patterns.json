@@ -1,0 +1,287 @@
+[
+  {
+    "pattern_id": "bgl:fp:001",
+    "dataset": "bgl",
+    "steps": [
+      "bgl_T72",
+      "bgl_T88",
+      "bgl_T75"
+    ],
+    "step_labels": [
+      "ciod: Received signal <*>, code=<*>, errno=<*>, address=<*>",
+      "ciod: Error reading message prefix on CioStream socket to <*>, Link has been sev",
+      "<*> ddr error(s) detected and corrected on rank <*>, symbol <*> over <*> seconds"
+    ],
+    "support": 9,
+    "failure_rate": 0.86,
+    "median_lead_minutes": 24,
+    "components": [
+      "R03",
+      "R06"
+    ],
+    "examples": [
+      {
+        "event_id": "bgl:4295399",
+        "timestamp": "2005-11-27T00:43:31.747411Z",
+        "component": "R03",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54228, Link has been severed"
+      },
+      {
+        "event_id": "bgl:4295370",
+        "timestamp": "2005-11-27T00:43:20.209191Z",
+        "component": "R03",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54229, Link has been severed"
+      },
+      {
+        "event_id": "bgl:4295369",
+        "timestamp": "2005-11-27T00:43:19.959472Z",
+        "component": "R03",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54230, Link has been severed"
+      },
+      {
+        "event_id": "bgl:4295280",
+        "timestamp": "2005-11-27T00:42:59.799700Z",
+        "component": "R03",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54227, Link has been severed"
+      }
+    ]
+  },
+  {
+    "pattern_id": "bgl:fp:002",
+    "dataset": "bgl",
+    "steps": [
+      "bgl_T88",
+      "bgl_T75",
+      "bgl_T9",
+      "bgl_T76"
+    ],
+    "step_labels": [
+      "ciod: Error reading message prefix on CioStream socket to <*>, Link has been sev",
+      "<*> ddr error(s) detected and corrected on rank <*>, symbol <*> over <*> seconds",
+      "CE sym <*>, at <*>, mask <*>",
+      "total of <*> ddr error(s) detected and corrected over <*> seconds"
+    ],
+    "support": 8,
+    "failure_rate": 0.77,
+    "median_lead_minutes": 18,
+    "components": [
+      "R03",
+      "R06",
+      "R20"
+    ],
+    "examples": [
+      {
+        "event_id": "bgl:4295399",
+        "timestamp": "2005-11-27T00:43:31.747411Z",
+        "component": "R03",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54228, Link has been severed"
+      },
+      {
+        "event_id": "bgl:4295370",
+        "timestamp": "2005-11-27T00:43:20.209191Z",
+        "component": "R03",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54229, Link has been severed"
+      },
+      {
+        "event_id": "bgl:4295369",
+        "timestamp": "2005-11-27T00:43:19.959472Z",
+        "component": "R03",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54230, Link has been severed"
+      },
+      {
+        "event_id": "bgl:4295280",
+        "timestamp": "2005-11-27T00:42:59.799700Z",
+        "component": "R03",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54227, Link has been severed"
+      }
+    ]
+  },
+  {
+    "pattern_id": "bgl:fp:003",
+    "dataset": "bgl",
+    "steps": [
+      "bgl_T75",
+      "bgl_T9",
+      "bgl_T76",
+      "bgl_T78",
+      "bgl_T199"
+    ],
+    "step_labels": [
+      "<*> ddr error(s) detected and corrected on rank <*>, symbol <*> over <*> seconds",
+      "CE sym <*>, at <*>, mask <*>",
+      "total of <*> ddr error(s) detected and corrected over <*> seconds",
+      "<*> tree receiver <*> in re-synch state event(s) (dcr <*>) detected over <*> sec",
+      "fpr18=<*> ffffffff <*> <*>"
+    ],
+    "support": 7,
+    "failure_rate": 0.68,
+    "median_lead_minutes": 31,
+    "components": [
+      "R03",
+      "R06"
+    ],
+    "examples": [
+      {
+        "event_id": "bgl:4299151",
+        "timestamp": "2005-11-27T07:43:25.927860Z",
+        "component": "R72",
+        "template_id": "bgl_T76",
+        "level": "INFO",
+        "snippet": "total of 23 ddr error(s) detected and corrected over 51955 seconds"
+      },
+      {
+        "event_id": "bgl:4299150",
+        "timestamp": "2005-11-27T07:43:25.909684Z",
+        "component": "R72",
+        "template_id": "bgl_T9",
+        "level": "INFO",
+        "snippet": "CE sym 24, at 0x18dd2fe0, mask 0x20"
+      },
+      {
+        "event_id": "bgl:4299149",
+        "timestamp": "2005-11-27T07:43:25.891657Z",
+        "component": "R72",
+        "template_id": "bgl_T9",
+        "level": "INFO",
+        "snippet": "CE sym 24, at 0x18dd2fe0, mask 0x20"
+      },
+      {
+        "event_id": "bgl:4299148",
+        "timestamp": "2005-11-27T07:43:25.873984Z",
+        "component": "R72",
+        "template_id": "bgl_T9",
+        "level": "INFO",
+        "snippet": "CE sym 24, at 0x18dd2fe0, mask 0x20"
+      }
+    ]
+  },
+  {
+    "pattern_id": "bgl:fp:004",
+    "dataset": "bgl",
+    "steps": [
+      "bgl_T9",
+      "bgl_T76",
+      "bgl_T78"
+    ],
+    "step_labels": [
+      "CE sym <*>, at <*>, mask <*>",
+      "total of <*> ddr error(s) detected and corrected over <*> seconds",
+      "<*> tree receiver <*> in re-synch state event(s) (dcr <*>) detected over <*> sec"
+    ],
+    "support": 6,
+    "failure_rate": 0.59,
+    "median_lead_minutes": 12,
+    "components": [
+      "R03",
+      "R06",
+      "R20"
+    ],
+    "examples": [
+      {
+        "event_id": "bgl:4299151",
+        "timestamp": "2005-11-27T07:43:25.927860Z",
+        "component": "R72",
+        "template_id": "bgl_T76",
+        "level": "INFO",
+        "snippet": "total of 23 ddr error(s) detected and corrected over 51955 seconds"
+      },
+      {
+        "event_id": "bgl:4299150",
+        "timestamp": "2005-11-27T07:43:25.909684Z",
+        "component": "R72",
+        "template_id": "bgl_T9",
+        "level": "INFO",
+        "snippet": "CE sym 24, at 0x18dd2fe0, mask 0x20"
+      },
+      {
+        "event_id": "bgl:4299149",
+        "timestamp": "2005-11-27T07:43:25.891657Z",
+        "component": "R72",
+        "template_id": "bgl_T9",
+        "level": "INFO",
+        "snippet": "CE sym 24, at 0x18dd2fe0, mask 0x20"
+      },
+      {
+        "event_id": "bgl:4299148",
+        "timestamp": "2005-11-27T07:43:25.873984Z",
+        "component": "R72",
+        "template_id": "bgl_T9",
+        "level": "INFO",
+        "snippet": "CE sym 24, at 0x18dd2fe0, mask 0x20"
+      }
+    ]
+  },
+  {
+    "pattern_id": "bgl:fp:005",
+    "dataset": "bgl",
+    "steps": [
+      "bgl_T76",
+      "bgl_T78",
+      "bgl_T199",
+      "bgl_T200"
+    ],
+    "step_labels": [
+      "total of <*> ddr error(s) detected and corrected over <*> seconds",
+      "<*> tree receiver <*> in re-synch state event(s) (dcr <*>) detected over <*> sec",
+      "fpr18=<*> ffffffff <*> <*>",
+      "fpr19=<*> ffffffff <*> <*>"
+    ],
+    "support": 5,
+    "failure_rate": 0.5,
+    "median_lead_minutes": 40,
+    "components": [
+      "R03",
+      "R06"
+    ],
+    "examples": [
+      {
+        "event_id": "bgl:4299151",
+        "timestamp": "2005-11-27T07:43:25.927860Z",
+        "component": "R72",
+        "template_id": "bgl_T76",
+        "level": "INFO",
+        "snippet": "total of 23 ddr error(s) detected and corrected over 51955 seconds"
+      },
+      {
+        "event_id": "bgl:4299284",
+        "timestamp": "2005-11-27T12:57:18.348075Z",
+        "component": "R61",
+        "template_id": "bgl_T76",
+        "level": "INFO",
+        "snippet": "total of 65 ddr error(s) detected and corrected over 67172 seconds"
+      },
+      {
+        "event_id": "bgl:4299239",
+        "timestamp": "2005-11-27T12:57:12.950440Z",
+        "component": "R65",
+        "template_id": "bgl_T76",
+        "level": "INFO",
+        "snippet": "total of 80 ddr error(s) detected and corrected over 67171 seconds"
+      },
+      {
+        "event_id": "bgl:4299188",
+        "timestamp": "2005-11-27T07:43:26.948552Z",
+        "component": "R73",
+        "template_id": "bgl_T76",
+        "level": "INFO",
+        "snippet": "total of 11 ddr error(s) detected and corrected over 51955 seconds"
+      }
+    ]
+  }
+]

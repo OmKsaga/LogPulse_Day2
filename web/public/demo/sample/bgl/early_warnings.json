@@ -1,0 +1,113 @@
+[
+  {
+    "signal_id": "bgl:rate_spike:event_count",
+    "dataset": "bgl",
+    "detector": "rate_spike",
+    "template_id": null,
+    "metric_name": "event_count",
+    "support": 343,
+    "precision": 0.1661,
+    "median_lead_minutes": 2.2,
+    "description": "Spikes in event_count preceded 343 incidents; 17% of the time an incident followed, median 2 min later.",
+    "examples": [
+      {
+        "event_id": "bgl:4242381",
+        "timestamp": "2005-11-21T14:49:59.924899Z",
+        "component": "R26",
+        "template_id": "bgl_T82",
+        "level": "INFO",
+        "snippet": "MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4)"
+      },
+      {
+        "event_id": "bgl:4242668",
+        "timestamp": "2005-11-21T14:50:46.003373Z",
+        "component": "R26",
+        "template_id": "bgl_T80",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <IP>:47959: Link has been severed"
+      },
+      {
+        "event_id": "bgl:4240556",
+        "timestamp": "2005-11-21T14:44:59.854085Z",
+        "component": "R26",
+        "template_id": "bgl_T82",
+        "level": "INFO",
+        "snippet": "MACHINE CHECK DCR read timeout (mc=e08x iar 0x00000000 lr 0xc00045a4)"
+      }
+    ]
+  },
+  {
+    "signal_id": "bgl:sequence_surprise:sequence",
+    "dataset": "bgl",
+    "detector": "sequence_surprise",
+    "template_id": null,
+    "metric_name": "sequence",
+    "support": 102,
+    "precision": 0.1791,
+    "median_lead_minutes": 3.3,
+    "description": "Unusual log sequence patterns preceded 102 incidents; 18% of the time an incident followed, median 3 min later.",
+    "examples": [
+      {
+        "event_id": "bgl:4266743",
+        "timestamp": "2005-11-22T21:26:35.068359Z",
+        "component": "UNKNOWN",
+        "template_id": "bgl_T91",
+        "level": "FATAL",
+        "snippet": "ciodb exited abnormally due to signal: Aborted"
+      },
+      {
+        "event_id": "bgl:4260166",
+        "timestamp": "2005-11-22T00:05:20.838461Z",
+        "component": "R15",
+        "template_id": "bgl_T86",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:43351, Connection reset by peer"
+      },
+      {
+        "event_id": "bgl:4270064",
+        "timestamp": "2005-11-23T04:43:56.340519Z",
+        "component": "R62",
+        "template_id": "bgl_T188",
+        "level": "FATAL",
+        "snippet": "ciod: LOGIN chdir(/g/g0/dahn/testcases/parallel_debugger/parallel_dbg_target/token_ring_mpill) failed: No such file or directory"
+      }
+    ]
+  },
+  {
+    "signal_id": "bgl:rate_spike:fatal_count",
+    "dataset": "bgl",
+    "detector": "rate_spike",
+    "template_id": null,
+    "metric_name": "fatal_count",
+    "support": 26,
+    "precision": 0.6136,
+    "median_lead_minutes": 2.2,
+    "description": "Spikes in fatal_count preceded 26 incidents; 61% of the time an incident followed, median 2 min later.",
+    "examples": [
+      {
+        "event_id": "bgl:4238837",
+        "timestamp": "2005-11-21T14:40:04.114198Z",
+        "component": "R25",
+        "template_id": "bgl_T80",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <IP>:43639: Link has been severed"
+      },
+      {
+        "event_id": "bgl:4238845",
+        "timestamp": "2005-11-21T14:40:05.071398Z",
+        "component": "R43",
+        "template_id": "bgl_T80",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <IP>:44139: Link has been severed"
+      },
+      {
+        "event_id": "bgl:4238965",
+        "timestamp": "2005-11-21T14:40:18.971167Z",
+        "component": "R54",
+        "template_id": "bgl_T80",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <IP>:43977: Link has been severed"
+      }
+    ]
+  }
+]

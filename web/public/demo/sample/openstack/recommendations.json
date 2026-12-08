@@ -1,0 +1,54 @@
+[
+  {
+    "recommendation_id": "rec:pred:openstack:nova-compute:20170514T2157:0",
+    "target_id": "pred:openstack:nova-compute:20170514T2157",
+    "title": "Inspect the failing VM's host and re-schedule the instance (nova-compute)",
+    "steps": [
+      "Open the instance's event history on nova-compute",
+      "Check the hypervisor log on its host for errors at the same time",
+      "Re-schedule the instance to another host if it is stuck"
+    ],
+    "rationale": "nova-compute risk 95% (HIGH), failure expected in 0\u20138 min; root cause nova-compute (score 1.00). Evidence: [openstack:abnormal:16757] [openstack:abnormal:16755]",
+    "expected_impact": "Recovers the affected VM and protects other VMs on the host",
+    "expected_recovery_minutes": 25,
+    "risk": "HIGH",
+    "confidence": 0.87,
+    "requires_human_approval": true,
+    "blocked": false,
+    "blocked_reason": null,
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:16757",
+        "timestamp": "2017-05-14T21:43:42.454000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/a445709b-6ad0-40ec-8860-bec60b6ca0c2_del"
+      },
+      {
+        "event_id": "openstack:abnormal:16755",
+        "timestamp": "2017-05-14T21:43:41.771000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:16753",
+        "timestamp": "2017-05-14T21:43:41.553000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:12009",
+        "timestamp": "2017-05-14T21:08:28.178000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/544fd51c-4edc-4780-baae-ba1d80a0acfc_del"
+      }
+    ]
+  }
+]

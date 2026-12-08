@@ -1,0 +1,19 @@
+{
+  "weights": {
+    "seasonality": 0.20,
+    "historical_precedent": 0.30,
+    "persistence": 0.20,
+    "corroboration": 0.15,
+    "known_benign": 0.15
+  },
+  "thresholds": {
+    "confirmed": 0.60,
+    "dismissed": 0.35
+  },
+  "severity_bonus": {
+    "CRITICAL": 0.10,
+    "HIGH": 0.05,
+    "MEDIUM": 0.0,
+    "LOW": 0.0
+  }
+}

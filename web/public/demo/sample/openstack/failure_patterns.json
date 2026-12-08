@@ -1,0 +1,280 @@
+[
+  {
+    "pattern_id": "openstack:fp:001",
+    "dataset": "openstack",
+    "steps": [
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T18"
+    ],
+    "step_labels": [
+      "[instance: <*>] Instance destroyed successfully.",
+      "[instance: <*>] Deleting instance files <*>",
+      "[instance: <*>] Terminating instance"
+    ],
+    "support": 9,
+    "failure_rate": 0.86,
+    "median_lead_minutes": 24,
+    "components": [
+      "nova-compute"
+    ],
+    "examples": [
+      {
+        "event_id": "openstack:abnormal:16757",
+        "timestamp": "2017-05-14T21:43:42.454000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/a445709b-6ad0-40ec-8860-bec60b6ca0c2_del"
+      },
+      {
+        "event_id": "openstack:abnormal:16755",
+        "timestamp": "2017-05-14T21:43:41.771000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:16753",
+        "timestamp": "2017-05-14T21:43:41.553000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:12009",
+        "timestamp": "2017-05-14T21:08:28.178000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/544fd51c-4edc-4780-baae-ba1d80a0acfc_del"
+      }
+    ]
+  },
+  {
+    "pattern_id": "openstack:fp:002",
+    "dataset": "openstack",
+    "steps": [
+      "openstack_T20",
+      "openstack_T18",
+      "openstack_T21",
+      "openstack_T22"
+    ],
+    "step_labels": [
+      "[instance: <*>] Deleting instance files <*>",
+      "[instance: <*>] Terminating instance",
+      "[instance: <*>] Deletion of <*> complete",
+      "[instance: <*>] Took <*> seconds to destroy the instance on the hypervisor."
+    ],
+    "support": 8,
+    "failure_rate": 0.77,
+    "median_lead_minutes": 18,
+    "components": [
+      "nova-compute"
+    ],
+    "examples": [
+      {
+        "event_id": "openstack:abnormal:16757",
+        "timestamp": "2017-05-14T21:43:42.454000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/a445709b-6ad0-40ec-8860-bec60b6ca0c2_del"
+      },
+      {
+        "event_id": "openstack:abnormal:16753",
+        "timestamp": "2017-05-14T21:43:41.553000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:12009",
+        "timestamp": "2017-05-14T21:08:28.178000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/544fd51c-4edc-4780-baae-ba1d80a0acfc_del"
+      },
+      {
+        "event_id": "openstack:abnormal:12005",
+        "timestamp": "2017-05-14T21:08:27.296000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ]
+  },
+  {
+    "pattern_id": "openstack:fp:003",
+    "dataset": "openstack",
+    "steps": [
+      "openstack_T18",
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3"
+    ],
+    "step_labels": [
+      "[instance: <*>] Terminating instance",
+      "[instance: <*>] Deletion of <*> complete",
+      "[instance: <*>] Took <*> seconds to destroy the instance on the hypervisor.",
+      "[instance: <*>] Took <*> seconds to deallocate network for instance.",
+      "[instance: <*>] VM Stopped (Lifecycle Event)"
+    ],
+    "support": 7,
+    "failure_rate": 0.68,
+    "median_lead_minutes": 31,
+    "components": [
+      "nova-compute"
+    ],
+    "examples": [
+      {
+        "event_id": "openstack:abnormal:16753",
+        "timestamp": "2017-05-14T21:43:41.553000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:12005",
+        "timestamp": "2017-05-14T21:08:27.296000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:11829",
+        "timestamp": "2017-05-14T21:06:58.536000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:11807",
+        "timestamp": "2017-05-14T21:06:44.774000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.44 seconds to deallocate network for instance."
+      }
+    ]
+  },
+  {
+    "pattern_id": "openstack:fp:004",
+    "dataset": "openstack",
+    "steps": [
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23"
+    ],
+    "step_labels": [
+      "[instance: <*>] Deletion of <*> complete",
+      "[instance: <*>] Took <*> seconds to destroy the instance on the hypervisor.",
+      "[instance: <*>] Took <*> seconds to deallocate network for instance."
+    ],
+    "support": 6,
+    "failure_rate": 0.59,
+    "median_lead_minutes": 12,
+    "components": [
+      "nova-compute"
+    ],
+    "examples": [
+      {
+        "event_id": "openstack:abnormal:11807",
+        "timestamp": "2017-05-14T21:06:44.774000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.44 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:11805",
+        "timestamp": "2017-05-14T21:06:44.338000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.01 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:11804",
+        "timestamp": "2017-05-14T21:06:44.218000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/95bcbad0-0f31-4cfe-a4cb-c41a24c03d87_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:17057",
+        "timestamp": "2017-05-14T21:45:54.450000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.03 seconds to destroy the instance on the hypervisor."
+      }
+    ]
+  },
+  {
+    "pattern_id": "openstack:fp:005",
+    "dataset": "openstack",
+    "steps": [
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3",
+      "openstack_T7"
+    ],
+    "step_labels": [
+      "[instance: <*>] Took <*> seconds to destroy the instance on the hypervisor.",
+      "[instance: <*>] Took <*> seconds to deallocate network for instance.",
+      "[instance: <*>] VM Stopped (Lifecycle Event)",
+      "[instance: <*>] During sync_power_state the instance has a pending task (spawnin"
+    ],
+    "support": 5,
+    "failure_rate": 0.5,
+    "median_lead_minutes": 40,
+    "components": [
+      "nova-compute"
+    ],
+    "examples": [
+      {
+        "event_id": "openstack:abnormal:17298",
+        "timestamp": "2017-05-14T21:47:55.028000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:12177",
+        "timestamp": "2017-05-14T21:09:52.603000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:11829",
+        "timestamp": "2017-05-14T21:06:58.536000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:11807",
+        "timestamp": "2017-05-14T21:06:44.774000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.44 seconds to deallocate network for instance."
+      }
+    ]
+  }
+]

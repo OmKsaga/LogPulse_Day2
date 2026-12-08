@@ -1,0 +1,3421 @@
+[
+  {
+    "anomaly_id": "openstack:latency_spike:nova-compute:20170514T2143",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "latency_spike",
+    "window_start": "2017-05-14T21:43:00Z",
+    "window_end": "2017-05-14T21:44:00Z",
+    "metric_name": "duration_p95_s",
+    "observed": 51.459500000000006,
+    "expected": 20.607499999999998,
+    "score": 61.704,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute duration_p95_s 51.46s vs typical 20.61s (z=61.7) at 21:43",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:16757",
+        "timestamp": "2017-05-14T21:43:42.454000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/a445709b-6ad0-40ec-8860-bec60b6ca0c2_del"
+      },
+      {
+        "event_id": "openstack:abnormal:16755",
+        "timestamp": "2017-05-14T21:43:41.771000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:16753",
+        "timestamp": "2017-05-14T21:43:41.553000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:16731",
+        "timestamp": "2017-05-14T21:43:33.901000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 51.59 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:16730",
+        "timestamp": "2017-05-14T21:43:33.870000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:latency_spike:nova-compute:20170514T2108",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "latency_spike",
+    "window_start": "2017-05-14T21:08:00Z",
+    "window_end": "2017-05-14T21:09:00Z",
+    "metric_name": "duration_p95_s",
+    "observed": 42.660000000000004,
+    "expected": 20.607499999999998,
+    "score": 44.105,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute duration_p95_s 42.66s vs typical 20.61s (z=44.1) at 21:08",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:12009",
+        "timestamp": "2017-05-14T21:08:28.178000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/544fd51c-4edc-4780-baae-ba1d80a0acfc_del"
+      },
+      {
+        "event_id": "openstack:abnormal:12007",
+        "timestamp": "2017-05-14T21:08:27.511000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:12005",
+        "timestamp": "2017-05-14T21:08:27.296000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:11983",
+        "timestamp": "2017-05-14T21:08:19.900000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 42.81 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:11982",
+        "timestamp": "2017-05-14T21:08:19.874000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:latency_spike:nova-compute:20170514T2147",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "latency_spike",
+    "window_start": "2017-05-14T21:47:00Z",
+    "window_end": "2017-05-14T21:48:00Z",
+    "metric_name": "duration_p95_s",
+    "observed": 31.992499999999996,
+    "expected": 20.607499999999998,
+    "score": 22.77,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute duration_p95_s 31.99s vs typical 20.61s (z=22.8) at 21:47",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:17298",
+        "timestamp": "2017-05-14T21:47:55.028000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:17297",
+        "timestamp": "2017-05-14T21:47:54.912000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T6",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Paused (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:17296",
+        "timestamp": "2017-05-14T21:47:54.850000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T5",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Started (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:17255",
+        "timestamp": "2017-05-14T21:47:28.714000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/1643649d-2f42-4303-bfcd-7798baec19f9_del"
+      },
+      {
+        "event_id": "openstack:abnormal:17253",
+        "timestamp": "2017-05-14T21:47:28.030000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:latency_spike:nova-compute:20170514T2109",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "latency_spike",
+    "window_start": "2017-05-14T21:09:00Z",
+    "window_end": "2017-05-14T21:10:00Z",
+    "metric_name": "duration_p95_s",
+    "observed": 30.105,
+    "expected": 20.607499999999998,
+    "score": 18.995,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute duration_p95_s 30.11s vs typical 20.61s (z=19.0) at 21:09",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:12179",
+        "timestamp": "2017-05-14T21:09:52.636000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.69 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:12178",
+        "timestamp": "2017-05-14T21:09:52.605000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:12177",
+        "timestamp": "2017-05-14T21:09:52.603000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:12176",
+        "timestamp": "2017-05-14T21:09:52.496000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.89 seconds to spawn the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:12175",
+        "timestamp": "2017-05-14T21:09:52.495000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2057",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T20:57:00Z",
+    "window_end": "2017-05-14T20:58:00Z",
+    "metric_name": "sequence",
+    "observed": 2.8101,
+    "expected": 0.6554,
+    "score": 17.152,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3"
+    ],
+    "summary": "nova-compute sequence surprise 2.81 vs threshold 0.66 (score=17.2) at 20:57",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:10586",
+        "timestamp": "2017-05-14T20:57:57.777000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:10565",
+        "timestamp": "2017-05-14T20:57:44.052000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.48 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:10563",
+        "timestamp": "2017-05-14T20:57:43.575000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.02 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:10562",
+        "timestamp": "2017-05-14T20:57:43.454000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/7eb500e0-477a-4997-b827-d28ab286cf0c_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:10561",
+        "timestamp": "2017-05-14T20:57:43.452000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/7eb500e0-477a-4997-b827-d28ab286cf0c_del"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2055",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T20:55:00Z",
+    "window_end": "2017-05-14T20:56:00Z",
+    "metric_name": "sequence",
+    "observed": 2.7315,
+    "expected": 0.6554,
+    "score": 16.671,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T28",
+      "openstack_T29",
+      "openstack_T30",
+      "openstack_T32",
+      "openstack_T33",
+      "openstack_T31",
+      "openstack_T34",
+      "openstack_T35",
+      "openstack_T2"
+    ],
+    "summary": "nova-compute sequence surprise 2.73 vs threshold 0.66 (score=16.7) at 20:55",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:10309",
+        "timestamp": "2017-05-14T20:55:51.311000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T2",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Creating image"
+      },
+      {
+        "event_id": "openstack:abnormal:10306",
+        "timestamp": "2017-05-14T20:55:50.714000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T35",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Claim successful"
+      },
+      {
+        "event_id": "openstack:abnormal:10305",
+        "timestamp": "2017-05-14T20:55:50.679000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T34",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] vcpu limit not specified, defaulting to unlimited"
+      },
+      {
+        "event_id": "openstack:abnormal:10302",
+        "timestamp": "2017-05-14T20:55:50.678000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T31",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Total disk: 15 GB, used: 0.00 GB"
+      },
+      {
+        "event_id": "openstack:abnormal:10303",
+        "timestamp": "2017-05-14T20:55:50.678000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T32",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] disk limit not specified, defaulting to unlimited"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2106",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:06:00Z",
+    "window_end": "2017-05-14T21:07:00Z",
+    "metric_name": "sequence",
+    "observed": 2.3424,
+    "expected": 0.6554,
+    "score": 14.297,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3"
+    ],
+    "summary": "nova-compute sequence surprise 2.34 vs threshold 0.66 (score=14.3) at 21:06",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:11829",
+        "timestamp": "2017-05-14T21:06:58.536000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:11807",
+        "timestamp": "2017-05-14T21:06:44.774000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.44 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:11805",
+        "timestamp": "2017-05-14T21:06:44.338000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.01 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:11804",
+        "timestamp": "2017-05-14T21:06:44.218000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/95bcbad0-0f31-4cfe-a4cb-c41a24c03d87_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:11803",
+        "timestamp": "2017-05-14T21:06:44.216000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/95bcbad0-0f31-4cfe-a4cb-c41a24c03d87_del"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:latency_spike:nova-compute:20170514T2145",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "latency_spike",
+    "window_start": "2017-05-14T21:45:00Z",
+    "window_end": "2017-05-14T21:46:00Z",
+    "metric_name": "duration_p95_s",
+    "observed": 27.288,
+    "expected": 20.607499999999998,
+    "score": 13.361,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T7",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22"
+    ],
+    "summary": "nova-compute duration_p95_s 27.29s vs typical 20.61s (z=13.4) at 21:45",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:17057",
+        "timestamp": "2017-05-14T21:45:54.450000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.03 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:17056",
+        "timestamp": "2017-05-14T21:45:54.337000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/9f9aa39d-178d-4d17-9d1a-9632f2f33055_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:17055",
+        "timestamp": "2017-05-14T21:45:54.335000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/9f9aa39d-178d-4d17-9d1a-9632f2f33055_del"
+      },
+      {
+        "event_id": "openstack:abnormal:17053",
+        "timestamp": "2017-05-14T21:45:53.634000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:17051",
+        "timestamp": "2017-05-14T21:45:53.418000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2051",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T20:51:00Z",
+    "window_end": "2017-05-14T20:52:00Z",
+    "metric_name": "sequence",
+    "observed": 2.0083,
+    "expected": 0.6554,
+    "score": 12.257,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3"
+    ],
+    "summary": "nova-compute sequence surprise 2.01 vs threshold 0.66 (score=12.3) at 20:51",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:9742",
+        "timestamp": "2017-05-14T20:51:44.220000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:9721",
+        "timestamp": "2017-05-14T20:51:30.585000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.63 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:9719",
+        "timestamp": "2017-05-14T20:51:29.951000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.02 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:9718",
+        "timestamp": "2017-05-14T20:51:29.837000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/cf03987c-f2cd-44ce-b877-7151b9929bcd_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:9717",
+        "timestamp": "2017-05-14T20:51:29.836000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/cf03987c-f2cd-44ce-b877-7151b9929bcd_del"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2059",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T20:59:00Z",
+    "window_end": "2017-05-14T21:00:00Z",
+    "metric_name": "sequence",
+    "observed": 2.0083,
+    "expected": 0.6554,
+    "score": 12.257,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3"
+    ],
+    "summary": "nova-compute sequence surprise 2.01 vs threshold 0.66 (score=12.3) at 20:59",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:10853",
+        "timestamp": "2017-05-14T20:59:48.033000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.49 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:10851",
+        "timestamp": "2017-05-14T20:59:47.546000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.02 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:10850",
+        "timestamp": "2017-05-14T20:59:47.427000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/04c96eea-5666-4c95-bc33-bebd1c0d2f39_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:10849",
+        "timestamp": "2017-05-14T20:59:47.425000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/04c96eea-5666-4c95-bc33-bebd1c0d2f39_del"
+      },
+      {
+        "event_id": "openstack:abnormal:10847",
+        "timestamp": "2017-05-14T20:59:46.732000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2110",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:10:00Z",
+    "window_end": "2017-05-14T21:11:00Z",
+    "metric_name": "sequence",
+    "observed": 2.0083,
+    "expected": 0.6554,
+    "score": 12.257,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3"
+    ],
+    "summary": "nova-compute sequence surprise 2.01 vs threshold 0.66 (score=12.3) at 21:10",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:12330",
+        "timestamp": "2017-05-14T21:10:57.251000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:12308",
+        "timestamp": "2017-05-14T21:10:43.542000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.48 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:12306",
+        "timestamp": "2017-05-14T21:10:43.065000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.02 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:12305",
+        "timestamp": "2017-05-14T21:10:42.957000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/56abb95b-c1e8-4e00-a172-31ccd11bbb46_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:12304",
+        "timestamp": "2017-05-14T21:10:42.956000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/56abb95b-c1e8-4e00-a172-31ccd11bbb46_del"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2112",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:12:00Z",
+    "window_end": "2017-05-14T21:13:00Z",
+    "metric_name": "sequence",
+    "observed": 2.0083,
+    "expected": 0.6554,
+    "score": 12.257,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3"
+    ],
+    "summary": "nova-compute sequence surprise 2.01 vs threshold 0.66 (score=12.3) at 21:12",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:12570",
+        "timestamp": "2017-05-14T21:12:47.256000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.47 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:12568",
+        "timestamp": "2017-05-14T21:12:46.781000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.02 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:12567",
+        "timestamp": "2017-05-14T21:12:46.657000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/3767ce86-aa8a-4339-b38f-e4c3d166a4f9_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:12566",
+        "timestamp": "2017-05-14T21:12:46.655000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/3767ce86-aa8a-4339-b38f-e4c3d166a4f9_del"
+      },
+      {
+        "event_id": "openstack:abnormal:12564",
+        "timestamp": "2017-05-14T21:12:45.970000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2119",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:19:00Z",
+    "window_end": "2017-05-14T21:20:00Z",
+    "metric_name": "sequence",
+    "observed": 2.0083,
+    "expected": 0.6554,
+    "score": 12.257,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3"
+    ],
+    "summary": "nova-compute sequence surprise 2.01 vs threshold 0.66 (score=12.3) at 21:19",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:13529",
+        "timestamp": "2017-05-14T21:19:56.075000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:13504",
+        "timestamp": "2017-05-14T21:19:42.430000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.56 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:13502",
+        "timestamp": "2017-05-14T21:19:41.869000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.00 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:13501",
+        "timestamp": "2017-05-14T21:19:41.745000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/7cf01089-eb76-48c5-a272-6ccad4ff738d_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:13500",
+        "timestamp": "2017-05-14T21:19:41.742000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/7cf01089-eb76-48c5-a272-6ccad4ff738d_del"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2121",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:21:00Z",
+    "window_end": "2017-05-14T21:22:00Z",
+    "metric_name": "sequence",
+    "observed": 2.0083,
+    "expected": 0.6554,
+    "score": 12.257,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3"
+    ],
+    "summary": "nova-compute sequence surprise 2.01 vs threshold 0.66 (score=12.3) at 21:21",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:13796",
+        "timestamp": "2017-05-14T21:21:47.519000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.47 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:13794",
+        "timestamp": "2017-05-14T21:21:47.043000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.99 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:13793",
+        "timestamp": "2017-05-14T21:21:46.928000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/f7d838e7-64de-430b-9201-1727d4370d0d_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:13792",
+        "timestamp": "2017-05-14T21:21:46.926000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/f7d838e7-64de-430b-9201-1727d4370d0d_del"
+      },
+      {
+        "event_id": "openstack:abnormal:13789",
+        "timestamp": "2017-05-14T21:21:46.261000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2128",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:28:00Z",
+    "window_end": "2017-05-14T21:29:00Z",
+    "metric_name": "sequence",
+    "observed": 2.0083,
+    "expected": 0.6554,
+    "score": 12.257,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3"
+    ],
+    "summary": "nova-compute sequence surprise 2.01 vs threshold 0.66 (score=12.3) at 21:28",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:14767",
+        "timestamp": "2017-05-14T21:28:58.265000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:14741",
+        "timestamp": "2017-05-14T21:28:44.572000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.47 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:14739",
+        "timestamp": "2017-05-14T21:28:44.098000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.05 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:14738",
+        "timestamp": "2017-05-14T21:28:43.977000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/02035442-2009-4937-8942-ffb4ffd2d8ac_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:14737",
+        "timestamp": "2017-05-14T21:28:43.976000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/02035442-2009-4937-8942-ffb4ffd2d8ac_del"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2130",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:30:00Z",
+    "window_end": "2017-05-14T21:31:00Z",
+    "metric_name": "sequence",
+    "observed": 2.0083,
+    "expected": 0.6554,
+    "score": 12.257,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3"
+    ],
+    "summary": "nova-compute sequence surprise 2.01 vs threshold 0.66 (score=12.3) at 21:30",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:15021",
+        "timestamp": "2017-05-14T21:30:48.539000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.45 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:15020",
+        "timestamp": "2017-05-14T21:30:48.090000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.98 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:15019",
+        "timestamp": "2017-05-14T21:30:47.968000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/f8fc0d46-61e8-46d6-aac1-14b90d0db6ea_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:15018",
+        "timestamp": "2017-05-14T21:30:47.966000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/f8fc0d46-61e8-46d6-aac1-14b90d0db6ea_del"
+      },
+      {
+        "event_id": "openstack:abnormal:15016",
+        "timestamp": "2017-05-14T21:30:47.317000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2139",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:39:00Z",
+    "window_end": "2017-05-14T21:40:00Z",
+    "metric_name": "sequence",
+    "observed": 2.0083,
+    "expected": 0.6554,
+    "score": 12.257,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3"
+    ],
+    "summary": "nova-compute sequence surprise 2.01 vs threshold 0.66 (score=12.3) at 21:39",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:16244",
+        "timestamp": "2017-05-14T21:39:57.939000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:16220",
+        "timestamp": "2017-05-14T21:39:44.357000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.62 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:16218",
+        "timestamp": "2017-05-14T21:39:43.736000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.01 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:16217",
+        "timestamp": "2017-05-14T21:39:43.622000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/9ee57ca0-09b9-4f2b-91d2-37ec9663e0a6_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:16216",
+        "timestamp": "2017-05-14T21:39:43.619000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/9ee57ca0-09b9-4f2b-91d2-37ec9663e0a6_del"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2141",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:41:00Z",
+    "window_end": "2017-05-14T21:42:00Z",
+    "metric_name": "sequence",
+    "observed": 2.0083,
+    "expected": 0.6554,
+    "score": 12.257,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3"
+    ],
+    "summary": "nova-compute sequence surprise 2.01 vs threshold 0.66 (score=12.3) at 21:41",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:16514",
+        "timestamp": "2017-05-14T21:41:48.398000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.46 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:16512",
+        "timestamp": "2017-05-14T21:41:47.940000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.10 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:16511",
+        "timestamp": "2017-05-14T21:41:47.711000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/3fd97be2-62fc-4fb7-86d7-fc48c0c7fdd7_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:16510",
+        "timestamp": "2017-05-14T21:41:47.709000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/3fd97be2-62fc-4fb7-86d7-fc48c0c7fdd7_del"
+      },
+      {
+        "event_id": "openstack:abnormal:16507",
+        "timestamp": "2017-05-14T21:41:47.047000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2153",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:53:00Z",
+    "window_end": "2017-05-14T21:54:00Z",
+    "metric_name": "sequence",
+    "observed": 2.0083,
+    "expected": 0.6554,
+    "score": 12.257,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3"
+    ],
+    "summary": "nova-compute sequence surprise 2.01 vs threshold 0.66 (score=12.3) at 21:53",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:18130",
+        "timestamp": "2017-05-14T21:53:57.707000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T3",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Stopped (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:18104",
+        "timestamp": "2017-05-14T21:53:43.942000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.49 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:18103",
+        "timestamp": "2017-05-14T21:53:43.452000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.02 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:18102",
+        "timestamp": "2017-05-14T21:53:43.332000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/3881671d-6ee9-4acd-8954-06364dd1f645_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:18101",
+        "timestamp": "2017-05-14T21:53:43.330000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/3881671d-6ee9-4acd-8954-06364dd1f645_del"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2155",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:55:00Z",
+    "window_end": "2017-05-14T21:56:00Z",
+    "metric_name": "sequence",
+    "observed": 2.0083,
+    "expected": 0.6554,
+    "score": 12.257,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22",
+      "openstack_T23",
+      "openstack_T3"
+    ],
+    "summary": "nova-compute sequence surprise 2.01 vs threshold 0.66 (score=12.3) at 21:55",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:18382",
+        "timestamp": "2017-05-14T21:55:47.770000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T23",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.46 seconds to deallocate network for instance."
+      },
+      {
+        "event_id": "openstack:abnormal:18380",
+        "timestamp": "2017-05-14T21:55:47.313000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.01 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:18379",
+        "timestamp": "2017-05-14T21:55:47.199000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/a4942a03-b710-4ad0-89a1-ad0596a72eb7_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:18378",
+        "timestamp": "2017-05-14T21:55:47.198000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/a4942a03-b710-4ad0-89a1-ad0596a72eb7_del"
+      },
+      {
+        "event_id": "openstack:abnormal:18375",
+        "timestamp": "2017-05-14T21:55:46.510000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2101",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:01:00Z",
+    "window_end": "2017-05-14T21:02:00Z",
+    "metric_name": "sequence",
+    "observed": 1.727,
+    "expected": 0.6554,
+    "score": 10.541,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T7",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22"
+    ],
+    "summary": "nova-compute sequence surprise 1.73 vs threshold 0.66 (score=10.5) at 21:01",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:11134",
+        "timestamp": "2017-05-14T21:01:51.489000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.01 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:11132",
+        "timestamp": "2017-05-14T21:01:51.381000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/f0668cd4-e78a-4fa9-9724-094e385c6dbb_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:11131",
+        "timestamp": "2017-05-14T21:01:51.378000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/f0668cd4-e78a-4fa9-9724-094e385c6dbb_del"
+      },
+      {
+        "event_id": "openstack:abnormal:11127",
+        "timestamp": "2017-05-14T21:01:50.690000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:11125",
+        "timestamp": "2017-05-14T21:01:50.475000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2127",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:27:00Z",
+    "window_end": "2017-05-14T21:28:00Z",
+    "metric_name": "sequence",
+    "observed": 1.4999,
+    "expected": 0.6554,
+    "score": 9.154,
+    "severity": "CRITICAL",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 1.50 vs threshold 0.66 (score=9.2) at 21:27",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:14626",
+        "timestamp": "2017-05-14T21:27:54.158000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.91 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:14625",
+        "timestamp": "2017-05-14T21:27:54.128000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:14624",
+        "timestamp": "2017-05-14T21:27:54.126000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:14623",
+        "timestamp": "2017-05-14T21:27:54.014000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.16 seconds to spawn the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:14622",
+        "timestamp": "2017-05-14T21:27:54.013000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2134",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:34:00Z",
+    "window_end": "2017-05-14T21:35:00Z",
+    "metric_name": "sequence",
+    "observed": 1.2974,
+    "expected": 0.6554,
+    "score": 7.919,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T7",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22"
+    ],
+    "summary": "nova-compute sequence surprise 1.30 vs threshold 0.66 (score=7.9) at 21:34",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:15574",
+        "timestamp": "2017-05-14T21:34:54.250000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.00 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:15573",
+        "timestamp": "2017-05-14T21:34:54.145000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/a9b135ae-af39-4c74-9413-97481bc5bf1f_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:15572",
+        "timestamp": "2017-05-14T21:34:54.143000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/a9b135ae-af39-4c74-9413-97481bc5bf1f_del"
+      },
+      {
+        "event_id": "openstack:abnormal:15570",
+        "timestamp": "2017-05-14T21:34:53.459000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:15568",
+        "timestamp": "2017-05-14T21:34:53.241000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2056",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T20:56:00Z",
+    "window_end": "2017-05-14T20:57:00Z",
+    "metric_name": "sequence",
+    "observed": 1.2218,
+    "expected": 0.6554,
+    "score": 7.457,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 1.22 vs threshold 0.66 (score=7.5) at 20:56",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:10458",
+        "timestamp": "2017-05-14T20:56:59.497000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:10456",
+        "timestamp": "2017-05-14T20:56:59.280000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:10442",
+        "timestamp": "2017-05-14T20:56:51.823000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.94 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:10441",
+        "timestamp": "2017-05-14T20:56:51.797000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:10440",
+        "timestamp": "2017-05-14T20:56:51.796000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2054",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T20:54:00Z",
+    "window_end": "2017-05-14T20:55:00Z",
+    "metric_name": "sequence",
+    "observed": 1.1861,
+    "expected": 0.6554,
+    "score": 7.239,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T15",
+      "openstack_T14",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 1.19 vs threshold 0.66 (score=7.2) at 20:54",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:10181",
+        "timestamp": "2017-05-14T20:54:56.421000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/b3718a37-1a9f-48df-89f7-8c42661ec3a8_del"
+      },
+      {
+        "event_id": "openstack:abnormal:10179",
+        "timestamp": "2017-05-14T20:54:55.752000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:10177",
+        "timestamp": "2017-05-14T20:54:55.537000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:10157",
+        "timestamp": "2017-05-14T20:54:47.901000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.82 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:10156",
+        "timestamp": "2017-05-14T20:54:47.880000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2129",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:29:00Z",
+    "window_end": "2017-05-14T21:30:00Z",
+    "metric_name": "sequence",
+    "observed": 1.1861,
+    "expected": 0.6554,
+    "score": 7.239,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T15",
+      "openstack_T14",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 1.19 vs threshold 0.66 (score=7.2) at 21:29",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:14909",
+        "timestamp": "2017-05-14T21:29:58.202000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.84 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:14908",
+        "timestamp": "2017-05-14T21:29:58.181000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:14907",
+        "timestamp": "2017-05-14T21:29:58.180000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:14905",
+        "timestamp": "2017-05-14T21:29:58.073000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:14906",
+        "timestamp": "2017-05-14T21:29:58.073000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.11 seconds to spawn the instance on the hypervisor."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2140",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:40:00Z",
+    "window_end": "2017-05-14T21:41:00Z",
+    "metric_name": "sequence",
+    "observed": 1.1861,
+    "expected": 0.6554,
+    "score": 7.239,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T15",
+      "openstack_T14",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 1.19 vs threshold 0.66 (score=7.2) at 21:40",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:16391",
+        "timestamp": "2017-05-14T21:40:57.775000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.61 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:16389",
+        "timestamp": "2017-05-14T21:40:57.755000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:16390",
+        "timestamp": "2017-05-14T21:40:57.755000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:16387",
+        "timestamp": "2017-05-14T21:40:57.641000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:16388",
+        "timestamp": "2017-05-14T21:40:57.641000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 18.87 seconds to spawn the instance on the hypervisor."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2118",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:18:00Z",
+    "window_end": "2017-05-14T21:19:00Z",
+    "metric_name": "sequence",
+    "observed": 1.1751,
+    "expected": 0.6554,
+    "score": 7.172,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 1.18 vs threshold 0.66 (score=7.2) at 21:18",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:13380",
+        "timestamp": "2017-05-14T21:18:52.409000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.39 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:13378",
+        "timestamp": "2017-05-14T21:18:52.371000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:13379",
+        "timestamp": "2017-05-14T21:18:52.371000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:13376",
+        "timestamp": "2017-05-14T21:18:52.255000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.61 seconds to spawn the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:13375",
+        "timestamp": "2017-05-14T21:18:52.254000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2120",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:20:00Z",
+    "window_end": "2017-05-14T21:21:00Z",
+    "metric_name": "sequence",
+    "observed": 1.1751,
+    "expected": 0.6554,
+    "score": 7.172,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 1.18 vs threshold 0.66 (score=7.2) at 21:20",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:13663",
+        "timestamp": "2017-05-14T21:20:56.620000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.77 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:13662",
+        "timestamp": "2017-05-14T21:20:56.600000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:13661",
+        "timestamp": "2017-05-14T21:20:56.598000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:13660",
+        "timestamp": "2017-05-14T21:20:56.466000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.96 seconds to spawn the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:13659",
+        "timestamp": "2017-05-14T21:20:56.465000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2052",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T20:52:00Z",
+    "window_end": "2017-05-14T20:53:00Z",
+    "metric_name": "sequence",
+    "observed": 1.1589,
+    "expected": 0.6554,
+    "score": 7.073,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T7",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22"
+    ],
+    "summary": "nova-compute sequence surprise 1.16 vs threshold 0.66 (score=7.1) at 20:52",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:9904",
+        "timestamp": "2017-05-14T20:52:52.490000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.01 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:9903",
+        "timestamp": "2017-05-14T20:52:52.377000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/0ab0fcd4-1a88-46f1-b007-e0e07b9399a3_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:9902",
+        "timestamp": "2017-05-14T20:52:52.375000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/0ab0fcd4-1a88-46f1-b007-e0e07b9399a3_del"
+      },
+      {
+        "event_id": "openstack:abnormal:9900",
+        "timestamp": "2017-05-14T20:52:51.691000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:9898",
+        "timestamp": "2017-05-14T20:52:51.474000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2103",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:03:00Z",
+    "window_end": "2017-05-14T21:04:00Z",
+    "metric_name": "sequence",
+    "observed": 1.1589,
+    "expected": 0.6554,
+    "score": 7.073,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T7",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22"
+    ],
+    "summary": "nova-compute sequence surprise 1.16 vs threshold 0.66 (score=7.1) at 21:03",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:11416",
+        "timestamp": "2017-05-14T21:03:55.412000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.01 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:11415",
+        "timestamp": "2017-05-14T21:03:55.287000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/58da1c37-c65a-4240-8ad8-9223470084f1_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:11414",
+        "timestamp": "2017-05-14T21:03:55.286000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/58da1c37-c65a-4240-8ad8-9223470084f1_del"
+      },
+      {
+        "event_id": "openstack:abnormal:11412",
+        "timestamp": "2017-05-14T21:03:54.615000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:11410",
+        "timestamp": "2017-05-14T21:03:54.398000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2114",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:14:00Z",
+    "window_end": "2017-05-14T21:15:00Z",
+    "metric_name": "sequence",
+    "observed": 1.1589,
+    "expected": 0.6554,
+    "score": 7.073,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T7",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22"
+    ],
+    "summary": "nova-compute sequence surprise 1.16 vs threshold 0.66 (score=7.1) at 21:14",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:12837",
+        "timestamp": "2017-05-14T21:14:50.410000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.00 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:12836",
+        "timestamp": "2017-05-14T21:14:50.293000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/96d9b9d1-5b9b-47f4-a693-f752a845c2db_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:12835",
+        "timestamp": "2017-05-14T21:14:50.291000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/96d9b9d1-5b9b-47f4-a693-f752a845c2db_del"
+      },
+      {
+        "event_id": "openstack:abnormal:12833",
+        "timestamp": "2017-05-14T21:14:49.616000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:12831",
+        "timestamp": "2017-05-14T21:14:49.400000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2116",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:16:00Z",
+    "window_end": "2017-05-14T21:17:00Z",
+    "metric_name": "sequence",
+    "observed": 1.1589,
+    "expected": 0.6554,
+    "score": 7.073,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T7",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22"
+    ],
+    "summary": "nova-compute sequence surprise 1.16 vs threshold 0.66 (score=7.1) at 21:16",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:13126",
+        "timestamp": "2017-05-14T21:16:54.556000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.02 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:13125",
+        "timestamp": "2017-05-14T21:16:54.430000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/bdce6493-3038-467b-af24-871c889464dc_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:13124",
+        "timestamp": "2017-05-14T21:16:54.429000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/bdce6493-3038-467b-af24-871c889464dc_del"
+      },
+      {
+        "event_id": "openstack:abnormal:13121",
+        "timestamp": "2017-05-14T21:16:53.752000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:13120",
+        "timestamp": "2017-05-14T21:16:53.534000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2123",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:23:00Z",
+    "window_end": "2017-05-14T21:24:00Z",
+    "metric_name": "sequence",
+    "observed": 1.1589,
+    "expected": 0.6554,
+    "score": 7.073,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T7",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22"
+    ],
+    "summary": "nova-compute sequence surprise 1.16 vs threshold 0.66 (score=7.1) at 21:23",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:14086",
+        "timestamp": "2017-05-14T21:23:54.450000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.04 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:14085",
+        "timestamp": "2017-05-14T21:23:54.339000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/ce6a597a-f627-437f-bb1f-dfd3170c1634_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:14084",
+        "timestamp": "2017-05-14T21:23:54.337000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/ce6a597a-f627-437f-bb1f-dfd3170c1634_del"
+      },
+      {
+        "event_id": "openstack:abnormal:14082",
+        "timestamp": "2017-05-14T21:23:53.621000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:14080",
+        "timestamp": "2017-05-14T21:23:53.405000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2132",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:32:00Z",
+    "window_end": "2017-05-14T21:33:00Z",
+    "metric_name": "sequence",
+    "observed": 1.1589,
+    "expected": 0.6554,
+    "score": 7.073,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T7",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22"
+    ],
+    "summary": "nova-compute sequence surprise 1.16 vs threshold 0.66 (score=7.1) at 21:32",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:15292",
+        "timestamp": "2017-05-14T21:32:50.325000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 1.12 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:15288",
+        "timestamp": "2017-05-14T21:32:50.109000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/5043956c-a09d-4431-8391-452ec5582ee0_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:15287",
+        "timestamp": "2017-05-14T21:32:50.108000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/5043956c-a09d-4431-8391-452ec5582ee0_del"
+      },
+      {
+        "event_id": "openstack:abnormal:15285",
+        "timestamp": "2017-05-14T21:32:49.414000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:15283",
+        "timestamp": "2017-05-14T21:32:49.198000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2148",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:48:00Z",
+    "window_end": "2017-05-14T21:49:00Z",
+    "metric_name": "sequence",
+    "observed": 1.1589,
+    "expected": 0.6554,
+    "score": 7.073,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T7",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20",
+      "openstack_T21",
+      "openstack_T22"
+    ],
+    "summary": "nova-compute sequence surprise 1.16 vs threshold 0.66 (score=7.1) at 21:48",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:17439",
+        "timestamp": "2017-05-14T21:48:52.257000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T22",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 0.99 seconds to destroy the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:17438",
+        "timestamp": "2017-05-14T21:48:52.149000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T21",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deletion of /var/lib/nova/instances/06bcdfd1-249b-46bb-9d5c-fb1553e4e341_del complete"
+      },
+      {
+        "event_id": "openstack:abnormal:17437",
+        "timestamp": "2017-05-14T21:48:52.146000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/06bcdfd1-249b-46bb-9d5c-fb1553e4e341_del"
+      },
+      {
+        "event_id": "openstack:abnormal:17435",
+        "timestamp": "2017-05-14T21:48:51.480000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:17432",
+        "timestamp": "2017-05-14T21:48:51.262000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2156",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:56:00Z",
+    "window_end": "2017-05-14T21:57:00Z",
+    "metric_name": "sequence",
+    "observed": 1.0601,
+    "expected": 0.6554,
+    "score": 6.47,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T2",
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16"
+    ],
+    "summary": "nova-compute sequence surprise 1.06 vs threshold 0.66 (score=6.5) at 21:56",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:18430",
+        "timestamp": "2017-05-14T21:56:20.169000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.52 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:18427",
+        "timestamp": "2017-05-14T21:56:20.132000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:18426",
+        "timestamp": "2017-05-14T21:56:20.003000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.74 seconds to spawn the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:18425",
+        "timestamp": "2017-05-14T21:56:20.002000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:18424",
+        "timestamp": "2017-05-14T21:56:19.992000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2100",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:00:00Z",
+    "window_end": "2017-05-14T21:01:00Z",
+    "metric_name": "sequence",
+    "observed": 1.0179,
+    "expected": 0.6554,
+    "score": 6.213,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T44",
+      "openstack_T36",
+      "openstack_T37",
+      "openstack_T38",
+      "openstack_T39",
+      "openstack_T8",
+      "openstack_T9",
+      "openstack_T10",
+      "openstack_T25",
+      "openstack_T26"
+    ],
+    "summary": "nova-compute sequence surprise 1.02 vs threshold 0.66 (score=6.2) at 21:00",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:10950",
+        "timestamp": "2017-05-14T21:00:30.347000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T25",
+        "level": "WARNING",
+        "snippet": "Unknown base file: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742"
+      },
+      {
+        "event_id": "openstack:abnormal:10990",
+        "timestamp": "2017-05-14T21:00:55.373000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T10",
+        "level": "INFO",
+        "snippet": "Active base files: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742"
+      },
+      {
+        "event_id": "openstack:abnormal:10988",
+        "timestamp": "2017-05-14T21:00:55.193000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T9",
+        "level": "INFO",
+        "snippet": "image <UUID> at (/var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742): in use: on this node 1 local, 0 on other nodes sharing this instance storage"
+      },
+      {
+        "event_id": "openstack:abnormal:10987",
+        "timestamp": "2017-05-14T21:00:55.192000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T8",
+        "level": "INFO",
+        "snippet": "image <UUID> at (/var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742): checking"
+      },
+      {
+        "event_id": "openstack:abnormal:10951",
+        "timestamp": "2017-05-14T21:00:30.348000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T26",
+        "level": "INFO",
+        "snippet": "Removable base files: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2058",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T20:58:00Z",
+    "window_end": "2017-05-14T20:59:00Z",
+    "metric_name": "sequence",
+    "observed": 0.9849,
+    "expected": 0.6554,
+    "score": 6.011,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 0.98 vs threshold 0.66 (score=6.0) at 20:58",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:10726",
+        "timestamp": "2017-05-14T20:58:58.061000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.15 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:10725",
+        "timestamp": "2017-05-14T20:58:58.049000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:10724",
+        "timestamp": "2017-05-14T20:58:57.929000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:10723",
+        "timestamp": "2017-05-14T20:58:57.928000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:10722",
+        "timestamp": "2017-05-14T20:58:57.813000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.30 seconds to spawn the instance on the hypervisor."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2105",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:05:00Z",
+    "window_end": "2017-05-14T21:06:00Z",
+    "metric_name": "sequence",
+    "observed": 0.9849,
+    "expected": 0.6554,
+    "score": 6.011,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 0.98 vs threshold 0.66 (score=6.0) at 21:05",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:11695",
+        "timestamp": "2017-05-14T21:05:59.822000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:11677",
+        "timestamp": "2017-05-14T21:05:51.641000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.22 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:11676",
+        "timestamp": "2017-05-14T21:05:51.623000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:11675",
+        "timestamp": "2017-05-14T21:05:51.622000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:11673",
+        "timestamp": "2017-05-14T21:05:51.505000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2107",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:07:00Z",
+    "window_end": "2017-05-14T21:08:00Z",
+    "metric_name": "sequence",
+    "observed": 0.9849,
+    "expected": 0.6554,
+    "score": 6.011,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 0.98 vs threshold 0.66 (score=6.0) at 21:07",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:11888",
+        "timestamp": "2017-05-14T21:07:24.716000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/d7c7b763-9427-47d2-ace3-08035a001514_del"
+      },
+      {
+        "event_id": "openstack:abnormal:11886",
+        "timestamp": "2017-05-14T21:07:24.039000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:11884",
+        "timestamp": "2017-05-14T21:07:23.821000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:11868",
+        "timestamp": "2017-05-14T21:07:16.683000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.00 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:11867",
+        "timestamp": "2017-05-14T21:07:16.608000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2111",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:11:00Z",
+    "window_end": "2017-05-14T21:12:00Z",
+    "metric_name": "sequence",
+    "observed": 0.9849,
+    "expected": 0.6554,
+    "score": 6.011,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 0.98 vs threshold 0.66 (score=6.0) at 21:11",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:12457",
+        "timestamp": "2017-05-14T21:11:56.758000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 21.18 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:12456",
+        "timestamp": "2017-05-14T21:11:56.728000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:12455",
+        "timestamp": "2017-05-14T21:11:56.727000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:12453",
+        "timestamp": "2017-05-14T21:11:56.619000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:12454",
+        "timestamp": "2017-05-14T21:11:56.619000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.41 seconds to spawn the instance on the hypervisor."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2113",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:13:00Z",
+    "window_end": "2017-05-14T21:14:00Z",
+    "metric_name": "sequence",
+    "observed": 0.9849,
+    "expected": 0.6554,
+    "score": 6.011,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 0.98 vs threshold 0.66 (score=6.0) at 21:13",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:12709",
+        "timestamp": "2017-05-14T21:13:54.638000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:12708",
+        "timestamp": "2017-05-14T21:13:54.400000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T6",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Paused (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:12707",
+        "timestamp": "2017-05-14T21:13:54.329000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T5",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Started (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:12663",
+        "timestamp": "2017-05-14T21:13:28.437000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/9a99a4d5-4276-47ae-be46-04130b669f84_del"
+      },
+      {
+        "event_id": "openstack:abnormal:12658",
+        "timestamp": "2017-05-14T21:13:27.748000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2125",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:25:00Z",
+    "window_end": "2017-05-14T21:26:00Z",
+    "metric_name": "sequence",
+    "observed": 0.9849,
+    "expected": 0.6554,
+    "score": 6.011,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 0.98 vs threshold 0.66 (score=6.0) at 21:25",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:14368",
+        "timestamp": "2017-05-14T21:25:58.130000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/67b8547d-ec40-4a9f-a264-5dcb7af6de7e_del"
+      },
+      {
+        "event_id": "openstack:abnormal:14365",
+        "timestamp": "2017-05-14T21:25:57.494000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:14364",
+        "timestamp": "2017-05-14T21:25:57.276000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:14347",
+        "timestamp": "2017-05-14T21:25:50.175000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.65 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:14344",
+        "timestamp": "2017-05-14T21:25:50.131000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2136",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:36:00Z",
+    "window_end": "2017-05-14T21:37:00Z",
+    "metric_name": "sequence",
+    "observed": 0.9849,
+    "expected": 0.6554,
+    "score": 6.011,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 0.98 vs threshold 0.66 (score=6.0) at 21:36",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:15854",
+        "timestamp": "2017-05-14T21:36:58.194000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/f1d7ad04-445d-4973-a194-3526ca488c25_del"
+      },
+      {
+        "event_id": "openstack:abnormal:15852",
+        "timestamp": "2017-05-14T21:36:57.495000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:15850",
+        "timestamp": "2017-05-14T21:36:57.277000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:15828",
+        "timestamp": "2017-05-14T21:36:49.817000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 21.08 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:15826",
+        "timestamp": "2017-05-14T21:36:49.799000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2138",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:38:00Z",
+    "window_end": "2017-05-14T21:39:00Z",
+    "metric_name": "sequence",
+    "observed": 0.9849,
+    "expected": 0.6554,
+    "score": 6.011,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 0.98 vs threshold 0.66 (score=6.0) at 21:38",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:16099",
+        "timestamp": "2017-05-14T21:38:53.697000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 21.17 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:16098",
+        "timestamp": "2017-05-14T21:38:53.686000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:16097",
+        "timestamp": "2017-05-14T21:38:53.558000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 20.37 seconds to spawn the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:16096",
+        "timestamp": "2017-05-14T21:38:53.557000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:16095",
+        "timestamp": "2017-05-14T21:38:53.549000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2144",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:44:00Z",
+    "window_end": "2017-05-14T21:45:00Z",
+    "metric_name": "sequence",
+    "observed": 0.9849,
+    "expected": 0.6554,
+    "score": 6.011,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 0.98 vs threshold 0.66 (score=6.0) at 21:44",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:16917",
+        "timestamp": "2017-05-14T21:44:57.819000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:16916",
+        "timestamp": "2017-05-14T21:44:57.698000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T6",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Paused (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:16915",
+        "timestamp": "2017-05-14T21:44:57.626000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T5",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Started (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:16861",
+        "timestamp": "2017-05-14T21:44:24.372000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/6bdd55a4-bfe0-45b8-86c2-3af3e994e240_del"
+      },
+      {
+        "event_id": "openstack:abnormal:16859",
+        "timestamp": "2017-05-14T21:44:23.687000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2150",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:50:00Z",
+    "window_end": "2017-05-14T21:51:00Z",
+    "metric_name": "sequence",
+    "observed": 0.9849,
+    "expected": 0.6554,
+    "score": 6.011,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 0.98 vs threshold 0.66 (score=6.0) at 21:50",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:17722",
+        "timestamp": "2017-05-14T21:50:57.509000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T20",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/faa8166b-cfbd-4b24-a694-1179d0b04302_del"
+      },
+      {
+        "event_id": "openstack:abnormal:17720",
+        "timestamp": "2017-05-14T21:50:56.830000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T19",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance destroyed successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:17718",
+        "timestamp": "2017-05-14T21:50:56.613000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T18",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Terminating instance"
+      },
+      {
+        "event_id": "openstack:abnormal:17698",
+        "timestamp": "2017-05-14T21:50:49.448000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 21.21 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:17697",
+        "timestamp": "2017-05-14T21:50:49.442000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2152",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:52:00Z",
+    "window_end": "2017-05-14T21:53:00Z",
+    "metric_name": "sequence",
+    "observed": 0.9849,
+    "expected": 0.6554,
+    "score": 6.011,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 0.98 vs threshold 0.66 (score=6.0) at 21:52",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:17983",
+        "timestamp": "2017-05-14T21:52:53.410000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.87 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:17982",
+        "timestamp": "2017-05-14T21:52:53.391000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:17981",
+        "timestamp": "2017-05-14T21:52:53.390000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:17980",
+        "timestamp": "2017-05-14T21:52:53.277000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 18.98 seconds to spawn the instance on the hypervisor."
+      },
+      {
+        "event_id": "openstack:abnormal:17979",
+        "timestamp": "2017-05-14T21:52:53.275000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2154",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:54:00Z",
+    "window_end": "2017-05-14T21:55:00Z",
+    "metric_name": "sequence",
+    "observed": 0.9849,
+    "expected": 0.6554,
+    "score": 6.011,
+    "severity": "HIGH",
+    "template_ids": [
+      "openstack_T5",
+      "openstack_T6",
+      "openstack_T7",
+      "openstack_T13",
+      "openstack_T14",
+      "openstack_T15",
+      "openstack_T16",
+      "openstack_T18",
+      "openstack_T19",
+      "openstack_T20"
+    ],
+    "summary": "nova-compute sequence surprise 0.98 vs threshold 0.66 (score=6.0) at 21:54",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:18266",
+        "timestamp": "2017-05-14T21:54:57.608000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T16",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.98 seconds to build instance."
+      },
+      {
+        "event_id": "openstack:abnormal:18265",
+        "timestamp": "2017-05-14T21:54:57.584000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T13",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] VM Resumed (Lifecycle Event)"
+      },
+      {
+        "event_id": "openstack:abnormal:18264",
+        "timestamp": "2017-05-14T21:54:57.583000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T7",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] During sync_power_state the instance has a pending task (spawning). Skip."
+      },
+      {
+        "event_id": "openstack:abnormal:18262",
+        "timestamp": "2017-05-14T21:54:57.468000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T14",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Instance spawned successfully."
+      },
+      {
+        "event_id": "openstack:abnormal:18263",
+        "timestamp": "2017-05-14T21:54:57.468000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T15",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Took 19.20 seconds to spawn the instance on the hypervisor."
+      }
+    ]
+  },
+  {
+    "anomaly_id": "openstack:sequence_surprise:nova-compute:20170514T2135",
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "detector": "sequence_surprise",
+    "window_start": "2017-05-14T21:35:00Z",
+    "window_end": "2017-05-14T21:36:00Z",
+    "metric_name": "sequence",
+    "observed": 0.7547,
+    "expected": 0.6554,
+    "score": 4.606,
+    "severity": "MEDIUM",
+    "template_ids": [
+      "openstack_T28",
+      "openstack_T29",
+      "openstack_T30",
+      "openstack_T32",
+      "openstack_T31",
+      "openstack_T33",
+      "openstack_T34",
+      "openstack_T35",
+      "openstack_T2"
+    ],
+    "summary": "nova-compute sequence surprise 0.75 vs threshold 0.66 (score=4.6) at 21:35",
+    "evidence": [
+      {
+        "event_id": "openstack:abnormal:15695",
+        "timestamp": "2017-05-14T21:35:49.103000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T2",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Creating image"
+      },
+      {
+        "event_id": "openstack:abnormal:15692",
+        "timestamp": "2017-05-14T21:35:48.525000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T35",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Claim successful"
+      },
+      {
+        "event_id": "openstack:abnormal:15690",
+        "timestamp": "2017-05-14T21:35:48.490000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T33",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Total vcpu: 16 VCPU, used: 0.00 VCPU"
+      },
+      {
+        "event_id": "openstack:abnormal:15691",
+        "timestamp": "2017-05-14T21:35:48.490000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T34",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] vcpu limit not specified, defaulting to unlimited"
+      },
+      {
+        "event_id": "openstack:abnormal:15688",
+        "timestamp": "2017-05-14T21:35:48.489000Z",
+        "component": "nova-compute",
+        "template_id": "openstack_T31",
+        "level": "INFO",
+        "snippet": "[instance: <UUID>] Total disk: 15 GB, used: 0.00 GB"
+      }
+    ]
+  }
+]

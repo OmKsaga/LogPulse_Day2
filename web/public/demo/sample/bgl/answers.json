@@ -1,0 +1,113 @@
+[
+  {
+    "question": "Why is R03 at risk and what should I do?",
+    "answer": "R03 has the highest risk (95%, HIGH). R03: risk 95% (HIGH). Failure DNA fp:001 3/3 steps matched (historically 86% ended in failure). 8 confirmed anomalies (8 CRITICAL). Expected failure in 0\u20138 min (90% range). [bgl:4295527]\n\nRecommended: Isolate the failing compute nodes and move their jobs (R03). First step: Take the compute nodes that report kernel interrupts out of the job pool. [bgl:4295525]",
+    "agents_consulted": [
+      "sentinel",
+      "skeptic",
+      "oracle",
+      "advisor"
+    ],
+    "cited_event_ids": [
+      "bgl:4295527",
+      "bgl:4295526",
+      "bgl:4295525"
+    ],
+    "recommendations": [
+      {
+        "recommendation_id": "rec:pred:bgl:R03:20051127T2350:0",
+        "target_id": "pred:bgl:R03:20051127T2350",
+        "title": "Isolate the failing compute nodes and move their jobs (R03)",
+        "steps": [
+          "Take the compute nodes that report kernel interrupts out of the job pool",
+          "Collect the core dumps and register dumps for the vendor ticket",
+          "Restart the affected jobs on another rack",
+          "Watch the rack for repeat interrupts for 30 minutes before returning nodes"
+        ],
+        "rationale": "R03 risk 95% (HIGH), failure expected in 0\u20138 min; root cause R03 (score 0.76). Evidence: [bgl:4295527] [bgl:4295526]",
+        "expected_impact": "Stops repeated kernel faults from killing more jobs on this rack",
+        "expected_recovery_minutes": 30,
+        "risk": "HIGH",
+        "confidence": 0.87,
+        "requires_human_approval": true,
+        "blocked": false,
+        "blocked_reason": null,
+        "evidence": [
+          {
+            "event_id": "bgl:4295527",
+            "timestamp": "2005-11-27T02:50:41.085221Z",
+            "component": "R03",
+            "template_id": "bgl_T208",
+            "level": "FATAL",
+            "snippet": "fpr27=0xffffffff ffffffff 211a6973 3eda90b7"
+          },
+          {
+            "event_id": "bgl:4295526",
+            "timestamp": "2005-11-27T02:50:40.949643Z",
+            "component": "R03",
+            "template_id": "bgl_T207",
+            "level": "FATAL",
+            "snippet": "fpr26=0xffffffff ffffffff 00000000 bfe00000"
+          },
+          {
+            "event_id": "bgl:4295525",
+            "timestamp": "2005-11-27T02:50:40.816020Z",
+            "component": "R03",
+            "template_id": "bgl_T206",
+            "level": "FATAL",
+            "snippet": "fpr25=0xffffffff ffffffff aa82f4e3 3f36fdae"
+          },
+          {
+            "event_id": "bgl:4299479",
+            "timestamp": "2005-11-27T23:46:26.515890Z",
+            "component": "R03",
+            "template_id": "bgl_T205",
+            "level": "FATAL",
+            "snippet": "fpr24=0xffffffff ffffffff bc6a7efa bf489374"
+          }
+        ]
+      }
+    ],
+    "unsupported_claims_removed": 0
+  },
+  {
+    "question": "What will fail next?",
+    "answer": "R03 (95%, failure in 0\u20138 min) [bgl:4295527]. R06 (84%, failure in 6\u201322 min) [bgl:4295402]. R20 (78%, failure in 11\u201332 min) [bgl:4295336].",
+    "agents_consulted": [
+      "oracle"
+    ],
+    "cited_event_ids": [
+      "bgl:4295527",
+      "bgl:4295402",
+      "bgl:4295336"
+    ],
+    "recommendations": [],
+    "unsupported_claims_removed": 0
+  },
+  {
+    "question": "Which alerts were false alarms?",
+    "answer": "The Skeptic dismissed 20 of 233 alerts. R06 sequence surprise 3.38 vs threshold 1.13 (score=11.9) at 02:40: Seasonality checks show similar event count levels at this hour on previous days, suggesting a scheduled job. [bgl:4295406]. R72 sequence surprise 2.04 vs threshold 1.13 (score=7.2) at 07:45: Only 84 of 327 similar occurrence(s) of template bgl_T75, bgl_T9 in the training period (26%) preceded an incident within 60 min (need \u226530%) \u2192 weak precedent [bgl:4299202]. R33 event_count 7 vs typical 0 (z=7.0) at 03:40: Historical precedent is weak, with only 27% of similar spikes preceding an incident. [bgl:4297805].",
+    "agents_consulted": [
+      "skeptic"
+    ],
+    "cited_event_ids": [
+      "bgl:4295406",
+      "bgl:4299202",
+      "bgl:4297805"
+    ],
+    "recommendations": [],
+    "unsupported_claims_removed": 0
+  },
+  {
+    "question": "What caused the R03 incident? root cause",
+    "answer": "Root cause: R03 (score 0.76). R03 shows its first anomaly at 03:35; 2 of 60 anomalies in this incident; strongest: R03 event_count 139 vs typical 0 (z=139.0) at 03:35. [bgl:4296701]",
+    "agents_consulted": [
+      "oracle"
+    ],
+    "cited_event_ids": [
+      "bgl:4296701"
+    ],
+    "recommendations": [],
+    "unsupported_claims_removed": 0
+  }
+]

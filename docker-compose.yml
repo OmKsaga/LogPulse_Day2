@@ -1,0 +1,19 @@
+services:
+  api:
+    build: .
+    command: ["python", "-m", "uvicorn", "logpulse.api.server:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports: ["127.0.0.1:8000:8000"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      LOGPULSE_DATA_DIR: /app/data
+      LOGPULSE_OUTPUT_DIR: /app/outputs
+    volumes:
+      - ./data:/app/data
+      - ./outputs:/app/outputs
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3).close()"]
+      interval: 5s
+      timeout: 4s
+      retries: 10

@@ -1,0 +1,12 @@
+[
+  {
+    "at_node": "advisor_route",
+    "next_node": "sentinel",
+    "reason": "Alerts needing more evidence: 13. Ask Sentinel to widen the lookback by 60 minutes."
+  },
+  {
+    "at_node": "advisor_route",
+    "next_node": "oracle",
+    "reason": "Skeptic confirmed 212 alert(s). Send them to Oracle for correlation."
+  }
+]

@@ -1,0 +1,211 @@
+[
+  {
+    "recommendation_id": "rec:pred:bgl:R03:20051127T2350:0",
+    "target_id": "pred:bgl:R03:20051127T2350",
+    "title": "Isolate the failing compute nodes and move their jobs (R03)",
+    "steps": [
+      "Take the compute nodes that report kernel interrupts out of the job pool",
+      "Collect the core dumps and register dumps for the vendor ticket",
+      "Restart the affected jobs on another rack",
+      "Watch the rack for repeat interrupts for 30 minutes before returning nodes"
+    ],
+    "rationale": "R03 risk 95% (HIGH), failure expected in 0\u20138 min; root cause R03 (score 0.76). Evidence: [bgl:4295527] [bgl:4295526]",
+    "expected_impact": "Stops repeated kernel faults from killing more jobs on this rack",
+    "expected_recovery_minutes": 30,
+    "risk": "HIGH",
+    "confidence": 0.87,
+    "requires_human_approval": true,
+    "blocked": false,
+    "blocked_reason": null,
+    "evidence": [
+      {
+        "event_id": "bgl:4295527",
+        "timestamp": "2005-11-27T02:50:41.085221Z",
+        "component": "R03",
+        "template_id": "bgl_T208",
+        "level": "FATAL",
+        "snippet": "fpr27=0xffffffff ffffffff 211a6973 3eda90b7"
+      },
+      {
+        "event_id": "bgl:4295526",
+        "timestamp": "2005-11-27T02:50:40.949643Z",
+        "component": "R03",
+        "template_id": "bgl_T207",
+        "level": "FATAL",
+        "snippet": "fpr26=0xffffffff ffffffff 00000000 bfe00000"
+      },
+      {
+        "event_id": "bgl:4295525",
+        "timestamp": "2005-11-27T02:50:40.816020Z",
+        "component": "R03",
+        "template_id": "bgl_T206",
+        "level": "FATAL",
+        "snippet": "fpr25=0xffffffff ffffffff aa82f4e3 3f36fdae"
+      },
+      {
+        "event_id": "bgl:4299479",
+        "timestamp": "2005-11-27T23:46:26.515890Z",
+        "component": "R03",
+        "template_id": "bgl_T205",
+        "level": "FATAL",
+        "snippet": "fpr24=0xffffffff ffffffff bc6a7efa bf489374"
+      }
+    ]
+  },
+  {
+    "recommendation_id": "rec:pred:bgl:R06:20051127T2350:1",
+    "target_id": "pred:bgl:R06:20051127T2350",
+    "title": "Restart the I/O daemon on the affected rack (R06)",
+    "steps": [
+      "Check the link between the I/O node and its compute nodes",
+      "Restart the ciod I/O daemon on the rack's I/O nodes",
+      "Confirm compute nodes reconnect and jobs resume reading input"
+    ],
+    "rationale": "R06 risk 84% (HIGH), failure expected in 6\u201322 min; root cause R03 (score 0.76). Evidence: [bgl:4295402] [bgl:4295382]",
+    "expected_impact": "Restores job I/O on the rack before jobs time out",
+    "expected_recovery_minutes": 15,
+    "risk": "HIGH",
+    "confidence": 0.82,
+    "requires_human_approval": true,
+    "blocked": false,
+    "blocked_reason": null,
+    "evidence": [
+      {
+        "event_id": "bgl:4295402",
+        "timestamp": "2005-11-27T00:43:33.097985Z",
+        "component": "R06",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54275, Link has been severed"
+      },
+      {
+        "event_id": "bgl:4295382",
+        "timestamp": "2005-11-27T00:43:24.161908Z",
+        "component": "R06",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54278, Link has been severed"
+      },
+      {
+        "event_id": "bgl:4295371",
+        "timestamp": "2005-11-27T00:43:20.501802Z",
+        "component": "R06",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54273, Link has been severed"
+      },
+      {
+        "event_id": "bgl:4296600",
+        "timestamp": "2005-11-27T02:53:45.367064Z",
+        "component": "R06",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:52441, Link has been severed"
+      }
+    ]
+  },
+  {
+    "recommendation_id": "rec:pred:bgl:R20:20051127T2350:2",
+    "target_id": "pred:bgl:R20:20051127T2350",
+    "title": "Restart the I/O daemon on the affected rack (R20)",
+    "steps": [
+      "Check the link between the I/O node and its compute nodes",
+      "Restart the ciod I/O daemon on the rack's I/O nodes",
+      "Confirm compute nodes reconnect and jobs resume reading input"
+    ],
+    "rationale": "R20 risk 78% (HIGH), failure expected in 11\u201332 min; root cause R03 (score 0.76). Evidence: [bgl:4295336] [bgl:4295093]",
+    "expected_impact": "Restores job I/O on the rack before jobs time out",
+    "expected_recovery_minutes": 15,
+    "risk": "HIGH",
+    "confidence": 0.79,
+    "requires_human_approval": true,
+    "blocked": false,
+    "blocked_reason": null,
+    "evidence": [
+      {
+        "event_id": "bgl:4295336",
+        "timestamp": "2005-11-27T00:43:10.317494Z",
+        "component": "R20",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54375, Link has been severed"
+      },
+      {
+        "event_id": "bgl:4295093",
+        "timestamp": "2005-11-27T00:42:27.623954Z",
+        "component": "R20",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54373, Link has been severed"
+      },
+      {
+        "event_id": "bgl:4295092",
+        "timestamp": "2005-11-27T00:42:27.472355Z",
+        "component": "R20",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54371, Link has been severed"
+      },
+      {
+        "event_id": "bgl:4296442",
+        "timestamp": "2005-11-27T02:53:12.473375Z",
+        "component": "R20",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:52523, Link has been severed"
+      }
+    ]
+  },
+  {
+    "recommendation_id": "rec:pred:bgl:R34:20051127T2350:3",
+    "target_id": "pred:bgl:R34:20051127T2350",
+    "title": "Restart the I/O daemon on the affected rack (R34)",
+    "steps": [
+      "Check the link between the I/O node and its compute nodes",
+      "Restart the ciod I/O daemon on the rack's I/O nodes",
+      "Confirm compute nodes reconnect and jobs resume reading input"
+    ],
+    "rationale": "R34 risk 73% (HIGH), failure expected in 21\u201352 min; root cause R03 (score 0.76). Evidence: [bgl:4295386] [bgl:4295345]",
+    "expected_impact": "Restores job I/O on the rack before jobs time out",
+    "expected_recovery_minutes": 15,
+    "risk": "HIGH",
+    "confidence": 0.76,
+    "requires_human_approval": true,
+    "blocked": false,
+    "blocked_reason": null,
+    "evidence": [
+      {
+        "event_id": "bgl:4295386",
+        "timestamp": "2005-11-27T00:43:27.387969Z",
+        "component": "R34",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54687, Link has been severed"
+      },
+      {
+        "event_id": "bgl:4295345",
+        "timestamp": "2005-11-27T00:43:12.896999Z",
+        "component": "R34",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54683, Link has been severed"
+      },
+      {
+        "event_id": "bgl:4295130",
+        "timestamp": "2005-11-27T00:42:34.144437Z",
+        "component": "R34",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54684, Link has been severed"
+      },
+      {
+        "event_id": "bgl:4296437",
+        "timestamp": "2005-11-27T02:53:11.621549Z",
+        "component": "R34",
+        "template_id": "bgl_T88",
+        "level": "FATAL",
+        "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:52463, Link has been severed"
+      }
+    ]
+  }
+]

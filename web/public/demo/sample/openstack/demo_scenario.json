@@ -1,0 +1,10 @@
+{
+  "dataset": "openstack",
+  "source": "sample",
+  "incident_id": "gt:openstack:a445709b-6ad0-40ec-8860-bec60b6ca0c2",
+  "component": "nova-compute",
+  "incident_start": "2017-05-14T21:42:42.319000Z",
+  "replay_start": "2017-05-14T21:02:42.319000Z",
+  "replay_end": "2017-05-14T21:52:42.319000Z",
+  "reason": "Test-period incident on nova-compute with confirmed anomalies 10\u201345 min before it started (25 alert lines): a visible precursor to forecast."
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "dataset": "openstack",
+    "component": "nova-compute",
+    "as_of": "2017-05-14T21:57:00Z",
+    "status": "critical",
+    "risk_score": 0.947,
+    "risk_level": "HIGH",
+    "anomalies": 51,
+    "confirmed": 17,
+    "dismissed": 25,
+    "prediction_id": "pred:openstack:nova-compute:20170514T2157",
+    "ttf_lower_minutes": 0.0,
+    "ttf_upper_minutes": 8.4,
+    "summary": "17 confirmed, 25 dismissed, failure DNA 3/3, failure in 0\u20138 min"
+  }
+]

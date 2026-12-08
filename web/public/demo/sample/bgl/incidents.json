@@ -1,0 +1,3352 @@
+[
+  {
+    "incident_id": "inc:bgl:20051127T0335:0",
+    "dataset": "bgl",
+    "start": "2005-11-27T03:35:00Z",
+    "end": "2005-11-27T03:45:00Z",
+    "components": [
+      "R03",
+      "R23",
+      "R20",
+      "R06",
+      "R31",
+      "R16",
+      "R26",
+      "R36",
+      "R27",
+      "R33",
+      "R30",
+      "R37",
+      "R22",
+      "R34",
+      "R15",
+      "R24",
+      "R25",
+      "R35",
+      "R21",
+      "R11",
+      "R14",
+      "R07",
+      "R00",
+      "R10",
+      "R01",
+      "R12",
+      "R13",
+      "R04",
+      "R05",
+      "R17",
+      "R02",
+      "R32"
+    ],
+    "anomaly_ids": [
+      "bgl:rate_spike:R03:20051127T0335",
+      "bgl:rate_spike:R23:20051127T0335",
+      "bgl:rate_spike:R20:20051127T0335",
+      "bgl:rate_spike:R06:20051127T0335",
+      "bgl:rate_spike:R31:20051127T0335",
+      "bgl:rate_spike:R16:20051127T0335",
+      "bgl:rate_spike:R26:20051127T0335",
+      "bgl:rate_spike:R36:20051127T0335",
+      "bgl:rate_spike:R27:20051127T0335",
+      "bgl:rate_spike:R33:20051127T0335",
+      "bgl:rate_spike:R30:20051127T0335",
+      "bgl:rate_spike:R37:20051127T0335",
+      "bgl:rate_spike:R22:20051127T0335",
+      "bgl:rate_spike:R34:20051127T0335",
+      "bgl:rate_spike:R15:20051127T0335",
+      "bgl:rate_spike:R24:20051127T0335",
+      "bgl:rate_spike:R25:20051127T0335",
+      "bgl:rate_spike:R35:20051127T0335",
+      "bgl:rate_spike:R21:20051127T0335",
+      "bgl:rate_spike:R11:20051127T0335",
+      "bgl:rate_spike:R14:20051127T0335",
+      "bgl:rate_spike:R07:20051127T0335",
+      "bgl:rate_spike:R00:20051127T0335",
+      "bgl:rate_spike:R10:20051127T0335",
+      "bgl:rate_spike:R01:20051127T0335",
+      "bgl:rate_spike:R12:20051127T0335",
+      "bgl:rate_spike:R13:20051127T0335",
+      "bgl:rate_spike:R04:20051127T0335",
+      "bgl:rate_spike:R05:20051127T0335",
+      "bgl:rate_spike:R17:20051127T0335",
+      "bgl:rate_spike:R02:20051127T0335",
+      "bgl:rate_spike:R32:20051127T0335",
+      "bgl:rate_spike:R17:20051127T0340",
+      "bgl:rate_spike:R13:20051127T0340",
+      "bgl:rate_spike:R02:20051127T0340",
+      "bgl:rate_spike:R06:20051127T0340",
+      "bgl:rate_spike:R32:20051127T0340",
+      "bgl:rate_spike:R04:20051127T0340",
+      "bgl:rate_spike:R05:20051127T0340",
+      "bgl:rate_spike:R01:20051127T0340",
+      "bgl:rate_spike:R12:20051127T0340",
+      "bgl:rate_spike:R00:20051127T0340",
+      "bgl:rate_spike:R10:20051127T0340",
+      "bgl:rate_spike:R07:20051127T0340",
+      "bgl:rate_spike:R03:20051127T0340",
+      "bgl:rate_spike:R14:20051127T0340",
+      "bgl:rate_spike:R16:20051127T0340",
+      "bgl:rate_spike:R11:20051127T0340",
+      "bgl:rate_spike:R23:20051127T0340",
+      "bgl:rate_spike:R25:20051127T0340",
+      "bgl:rate_spike:R15:20051127T0340",
+      "bgl:rate_spike:R21:20051127T0340",
+      "bgl:rate_spike:R24:20051127T0340",
+      "bgl:rate_spike:R35:20051127T0340",
+      "bgl:rate_spike:R34:20051127T0340",
+      "bgl:rate_spike:R22:20051127T0340",
+      "bgl:rate_spike:R30:20051127T0340",
+      "bgl:rate_spike:R31:20051127T0340",
+      "bgl:rate_spike:R20:20051127T0340",
+      "bgl:rate_spike:R37:20051127T0340"
+    ],
+    "edges": [
+      {
+        "source": "R03",
+        "target": "R23",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R23",
+        "target": "R20",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R20",
+        "target": "R06",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R06",
+        "target": "R31",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R31",
+        "target": "R16",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R16",
+        "target": "R26",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R26",
+        "target": "R36",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R36",
+        "target": "R27",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R27",
+        "target": "R33",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R33",
+        "target": "R30",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R30",
+        "target": "R37",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R37",
+        "target": "R22",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R22",
+        "target": "R34",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R34",
+        "target": "R15",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R15",
+        "target": "R24",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R24",
+        "target": "R25",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R25",
+        "target": "R35",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R35",
+        "target": "R21",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R21",
+        "target": "R11",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R11",
+        "target": "R14",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R14",
+        "target": "R07",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R07",
+        "target": "R00",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R00",
+        "target": "R10",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R10",
+        "target": "R01",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R01",
+        "target": "R12",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R12",
+        "target": "R13",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R13",
+        "target": "R04",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R04",
+        "target": "R05",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R05",
+        "target": "R17",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R17",
+        "target": "R02",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R02",
+        "target": "R32",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      }
+    ],
+    "root_causes": [
+      {
+        "component": "R03",
+        "template_id": "bgl_T140",
+        "score": 0.758,
+        "explanation": "R03 shows its first anomaly at 03:35; 2 of 60 anomalies in this incident; strongest: R03 event_count 139 vs typical 0 (z=139.0) at 03:35.",
+        "evidence": [
+          {
+            "event_id": "bgl:4296701",
+            "timestamp": "2005-11-27T03:38:17.236684Z",
+            "component": "R03",
+            "template_id": "bgl_T149",
+            "level": "FATAL",
+            "snippet": "fpr11=0x7111213b c02aba4c b6976eae bfdc2100"
+          },
+          {
+            "event_id": "bgl:4296700",
+            "timestamp": "2005-11-27T03:38:17.099890Z",
+            "component": "R03",
+            "template_id": "bgl_T148",
+            "level": "FATAL",
+            "snippet": "fpr10=0xdc2ca9d1 bfed5eb3 00000000 401c0000"
+          },
+          {
+            "event_id": "bgl:4296699",
+            "timestamp": "2005-11-27T03:38:16.967960Z",
+            "component": "R03",
+            "template_id": "bgl_T147",
+            "level": "FATAL",
+            "snippet": "fpr9=0xde679f24 c01f68b9 00000000 c01c0000"
+          },
+          {
+            "event_id": "bgl:4296698",
+            "timestamp": "2005-11-27T03:38:16.823231Z",
+            "component": "R03",
+            "template_id": "bgl_T146",
+            "level": "FATAL",
+            "snippet": "fpr8=0x3bb78a50 3fb7c30c 0a92e01c 3fb0b354"
+          }
+        ]
+      },
+      {
+        "component": "R23",
+        "template_id": null,
+        "score": 0.58,
+        "explanation": "R23 shows its first anomaly at 03:35; 2 of 60 anomalies in this incident; strongest: R23 event_count 40 vs typical 0 (z=40.0) at 03:35.",
+        "evidence": [
+          {
+            "event_id": "bgl:4297335",
+            "timestamp": "2005-11-27T03:39:58.597033Z",
+            "component": "R23",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:58796, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4297334",
+            "timestamp": "2005-11-27T03:39:58.459478Z",
+            "component": "R23",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:58795, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4296956",
+            "timestamp": "2005-11-27T03:38:57.057252Z",
+            "component": "R23",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:58794, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4296953",
+            "timestamp": "2005-11-27T03:38:56.608296Z",
+            "component": "R23",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:58784, Link has been severed"
+          }
+        ]
+      },
+      {
+        "component": "R20",
+        "template_id": null,
+        "score": 0.577,
+        "explanation": "R20 shows its first anomaly at 03:35; 2 of 60 anomalies in this incident; strongest: R20 event_count 38 vs typical 0 (z=38.0) at 03:35.",
+        "evidence": [
+          {
+            "event_id": "bgl:4297264",
+            "timestamp": "2005-11-27T03:39:47.451986Z",
+            "component": "R20",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:58619, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4297243",
+            "timestamp": "2005-11-27T03:39:44.060567Z",
+            "component": "R20",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:58609, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4297241",
+            "timestamp": "2005-11-27T03:39:43.763991Z",
+            "component": "R20",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:58621, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4296864",
+            "timestamp": "2005-11-27T03:38:42.313594Z",
+            "component": "R20",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:58613, Link has been severed"
+          }
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "timestamp": "2005-11-27T03:35:00Z",
+        "component": "R03",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R03:20051127T0335",
+        "label": "[CRITICAL] R03 event_count 139 vs typical 0 (z=139.0) at 03:35"
+      },
+      {
+        "timestamp": "2005-11-27T03:35:00Z",
+        "component": "R23",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R23:20051127T0335",
+        "label": "[CRITICAL] R23 event_count 40 vs typical 0 (z=40.0) at 03:35"
+      },
+      {
+        "timestamp": "2005-11-27T03:35:00Z",
+        "component": "R20",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R20:20051127T0335",
+        "label": "[CRITICAL] R20 event_count 38 vs typical 0 (z=38.0) at 03:35"
+      },
+      {
+        "timestamp": "2005-11-27T03:35:00Z",
+        "component": "R06",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R06:20051127T0335",
+        "label": "[CRITICAL] R06 event_count 37 vs typical 0 (z=37.0) at 03:35"
+      },
+      {
+        "timestamp": "2005-11-27T03:35:00Z",
+        "component": "R31",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R31:20051127T0335",
+        "label": "[CRITICAL] R31 event_count 30 vs typical 0 (z=30.0) at 03:35"
+      },
+      {
+        "timestamp": "2005-11-27T03:35:00Z",
+        "component": "R16",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R16:20051127T0335",
+        "label": "[CRITICAL] R16 event_count 27 vs typical 0 (z=27.0) at 03:35"
+      },
+      {
+        "timestamp": "2005-11-27T03:35:00Z",
+        "component": "R26",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R26:20051127T0335",
+        "label": "[CRITICAL] R26 event_count 27 vs typical 0 (z=27.0) at 03:35"
+      },
+      {
+        "timestamp": "2005-11-27T03:35:00Z",
+        "component": "R36",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R36:20051127T0335",
+        "label": "[CRITICAL] R36 event_count 27 vs typical 0 (z=27.0) at 03:35"
+      },
+      {
+        "timestamp": "2005-11-27T03:35:00Z",
+        "component": "R27",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R27:20051127T0335",
+        "label": "[CRITICAL] R27 event_count 26 vs typical 0 (z=26.0) at 03:35"
+      },
+      {
+        "timestamp": "2005-11-27T03:35:00Z",
+        "component": "R33",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R33:20051127T0335",
+        "label": "[CRITICAL] R33 event_count 25 vs typical 0 (z=25.0) at 03:35"
+      },
+      {
+        "timestamp": "2005-11-27T03:35:00Z",
+        "component": "R30",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R30:20051127T0335",
+        "label": "[CRITICAL] R30 event_count 24 vs typical 0 (z=24.0) at 03:35"
+      },
+      {
+        "timestamp": "2005-11-27T03:35:00Z",
+        "component": "R37",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R37:20051127T0335",
+        "label": "[CRITICAL] R37 event_count 23 vs typical 0 (z=23.0) at 03:35"
+      },
+      {
+        "timestamp": "2005-11-27T03:35:00Z",
+        "component": "R22",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R22:20051127T0335",
+        "label": "[CRITICAL] R22 event_count 21 vs typical 0 (z=21.0) at 03:35"
+      },
+      {
+        "timestamp": "2005-11-27T03:35:00Z",
+        "component": "R34",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R34:20051127T0335",
+        "label": "[CRITICAL] R34 event_count 20 vs typical 0 (z=20.0) at 03:35"
+      },
+      {
+        "timestamp": "2005-11-27T03:38:17.236684Z",
+        "component": "R03",
+        "kind": "log",
+        "ref_id": "bgl:4296701",
+        "label": "FATAL fpr11=0x7111213b c02aba4c b6976eae bfdc2100"
+      },
+      {
+        "timestamp": "2005-11-27T03:39:12.644088Z",
+        "component": "R16",
+        "kind": "log",
+        "ref_id": "bgl:4297050",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:58729, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T03:39:27.342980Z",
+        "component": "R06",
+        "kind": "log",
+        "ref_id": "bgl:4297141",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:58529, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T03:39:47.105990Z",
+        "component": "R37",
+        "kind": "log",
+        "ref_id": "bgl:4297262",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:58603, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T03:39:47.451986Z",
+        "component": "R20",
+        "kind": "log",
+        "ref_id": "bgl:4297264",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:58619, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T03:39:52.500735Z",
+        "component": "R27",
+        "kind": "log",
+        "ref_id": "bgl:4297295",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:58861, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T03:39:53.110660Z",
+        "component": "R26",
+        "kind": "log",
+        "ref_id": "bgl:4297299",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:58843, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T03:39:55.356999Z",
+        "component": "R36",
+        "kind": "log",
+        "ref_id": "bgl:4297313",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:58583, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T03:39:56.228528Z",
+        "component": "R31",
+        "kind": "log",
+        "ref_id": "bgl:4297319",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:58887, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T03:39:57.420890Z",
+        "component": "R33",
+        "kind": "log",
+        "ref_id": "bgl:4297327",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:58914, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T03:39:58.163759Z",
+        "component": "R22",
+        "kind": "log",
+        "ref_id": "bgl:4297332",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:58774, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T03:39:58.597033Z",
+        "component": "R23",
+        "kind": "log",
+        "ref_id": "bgl:4297335",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:58796, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T03:39:59.222796Z",
+        "component": "R34",
+        "kind": "log",
+        "ref_id": "bgl:4297339",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:58551, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T03:39:59.508294Z",
+        "component": "R30",
+        "kind": "log",
+        "ref_id": "bgl:4297341",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:58873, Link has been severed"
+      }
+    ]
+  },
+  {
+    "incident_id": "inc:bgl:20051127T0430:1",
+    "dataset": "bgl",
+    "start": "2005-11-27T04:30:00Z",
+    "end": "2005-11-27T04:40:00Z",
+    "components": [
+      "R03",
+      "R20",
+      "R06",
+      "R26",
+      "R16",
+      "R36",
+      "R27",
+      "R31",
+      "R35",
+      "R24",
+      "R30",
+      "R34",
+      "R23",
+      "R13",
+      "R00",
+      "R01",
+      "R02",
+      "R04",
+      "R05",
+      "R07",
+      "R10",
+      "R11",
+      "R12",
+      "R14",
+      "R15",
+      "R17",
+      "R21",
+      "R32",
+      "R37",
+      "R25",
+      "R22",
+      "R33"
+    ],
+    "anomaly_ids": [
+      "bgl:rate_spike:R03:20051127T0430",
+      "bgl:rate_spike:R20:20051127T0430",
+      "bgl:rate_spike:R06:20051127T0430",
+      "bgl:rate_spike:R26:20051127T0430",
+      "bgl:rate_spike:R16:20051127T0430",
+      "bgl:rate_spike:R36:20051127T0430",
+      "bgl:rate_spike:R27:20051127T0430",
+      "bgl:rate_spike:R31:20051127T0430",
+      "bgl:sequence_surprise:R35:20051127T0430",
+      "bgl:sequence_surprise:R24:20051127T0430",
+      "bgl:sequence_surprise:R30:20051127T0430",
+      "bgl:sequence_surprise:R34:20051127T0430",
+      "bgl:rate_spike:R23:20051127T0435",
+      "bgl:rate_spike:R03:20051127T0435",
+      "bgl:rate_spike:R06:20051127T0435",
+      "bgl:rate_spike:R13:20051127T0435",
+      "bgl:rate_spike:R00:20051127T0435",
+      "bgl:rate_spike:R01:20051127T0435",
+      "bgl:rate_spike:R02:20051127T0435",
+      "bgl:rate_spike:R04:20051127T0435",
+      "bgl:rate_spike:R05:20051127T0435",
+      "bgl:rate_spike:R07:20051127T0435",
+      "bgl:rate_spike:R10:20051127T0435",
+      "bgl:rate_spike:R11:20051127T0435",
+      "bgl:rate_spike:R12:20051127T0435",
+      "bgl:rate_spike:R14:20051127T0435",
+      "bgl:rate_spike:R15:20051127T0435",
+      "bgl:rate_spike:R16:20051127T0435",
+      "bgl:rate_spike:R17:20051127T0435",
+      "bgl:rate_spike:R21:20051127T0435",
+      "bgl:rate_spike:R32:20051127T0435",
+      "bgl:rate_spike:R37:20051127T0435",
+      "bgl:rate_spike:R31:20051127T0435",
+      "bgl:rate_spike:R35:20051127T0435",
+      "bgl:rate_spike:R30:20051127T0435",
+      "bgl:rate_spike:R34:20051127T0435",
+      "bgl:rate_spike:R24:20051127T0435",
+      "bgl:rate_spike:R25:20051127T0435",
+      "bgl:rate_spike:R22:20051127T0435",
+      "bgl:rate_spike:R33:20051127T0435",
+      "bgl:rate_spike:R20:20051127T0435",
+      "bgl:rate_spike:R27:20051127T0435",
+      "bgl:rate_spike:R36:20051127T0435",
+      "bgl:rate_spike:R26:20051127T0435"
+    ],
+    "edges": [
+      {
+        "source": "R03",
+        "target": "R20",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R20",
+        "target": "R06",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R06",
+        "target": "R26",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R26",
+        "target": "R16",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R16",
+        "target": "R36",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R36",
+        "target": "R27",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R27",
+        "target": "R31",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R31",
+        "target": "R35",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R35",
+        "target": "R24",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R24",
+        "target": "R30",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R30",
+        "target": "R34",
+        "lag_seconds": 0.0,
+        "strength": 0.65,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R34",
+        "target": "R23",
+        "lag_seconds": 300.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R23",
+        "target": "R13",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R13",
+        "target": "R00",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R00",
+        "target": "R01",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R01",
+        "target": "R02",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R02",
+        "target": "R04",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R04",
+        "target": "R05",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R05",
+        "target": "R07",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R07",
+        "target": "R10",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R10",
+        "target": "R11",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R11",
+        "target": "R12",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R12",
+        "target": "R14",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R14",
+        "target": "R15",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R15",
+        "target": "R17",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R17",
+        "target": "R21",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R21",
+        "target": "R32",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R32",
+        "target": "R37",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R37",
+        "target": "R25",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R25",
+        "target": "R22",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R22",
+        "target": "R33",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      }
+    ],
+    "root_causes": [
+      {
+        "component": "R03",
+        "template_id": null,
+        "score": 0.761,
+        "explanation": "R03 shows its first anomaly at 04:30, before R23, R13, R00; 2 of 44 anomalies in this incident; strongest: R03 event_count 120 vs typical 0 (z=120.0) at 04:30.",
+        "evidence": [
+          {
+            "event_id": "bgl:4297974",
+            "timestamp": "2005-11-27T04:34:38.016570Z",
+            "component": "R03",
+            "template_id": "bgl_T63",
+            "level": "FATAL",
+            "snippet": "rts panic! - stopping execution"
+          },
+          {
+            "event_id": "bgl:4297973",
+            "timestamp": "2005-11-27T04:34:37.879045Z",
+            "component": "R03",
+            "template_id": "bgl_T212",
+            "level": "FATAL",
+            "snippet": "fpr31=0xffffffff ffffffff 00000000 00000000"
+          },
+          {
+            "event_id": "bgl:4297972",
+            "timestamp": "2005-11-27T04:34:37.742747Z",
+            "component": "R03",
+            "template_id": "bgl_T211",
+            "level": "FATAL",
+            "snippet": "fpr30=0xffffffff ffffffff 00000000 3ff00000"
+          },
+          {
+            "event_id": "bgl:4297971",
+            "timestamp": "2005-11-27T04:34:37.607043Z",
+            "component": "R03",
+            "template_id": "bgl_T210",
+            "level": "FATAL",
+            "snippet": "fpr29=0xffffffff ffffffff 00000000 408f4000"
+          }
+        ]
+      },
+      {
+        "component": "R06",
+        "template_id": null,
+        "score": 0.584,
+        "explanation": "R06 shows its first anomaly at 04:30, before R23, R13, R00; 2 of 44 anomalies in this incident; strongest: R06 event_count 35 vs typical 0 (z=35.0) at 04:35.",
+        "evidence": [
+          {
+            "event_id": "bgl:4299075",
+            "timestamp": "2005-11-27T04:37:44.421783Z",
+            "component": "R06",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:39280, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4299009",
+            "timestamp": "2005-11-27T04:37:29.589564Z",
+            "component": "R06",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:39272, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4299007",
+            "timestamp": "2005-11-27T04:37:29.200442Z",
+            "component": "R06",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:39276, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4298962",
+            "timestamp": "2005-11-27T04:37:21.220731Z",
+            "component": "R06",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:39271, Link has been severed"
+          }
+        ]
+      },
+      {
+        "component": "R16",
+        "template_id": null,
+        "score": 0.578,
+        "explanation": "R16 shows its first anomaly at 04:30, before R23, R13, R00; 2 of 44 anomalies in this incident; strongest: R16 event_count 32 vs typical 0 (z=32.0) at 04:35.",
+        "evidence": [
+          {
+            "event_id": "bgl:4299056",
+            "timestamp": "2005-11-27T04:37:40.200873Z",
+            "component": "R16",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:39476, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4298952",
+            "timestamp": "2005-11-27T04:37:19.354427Z",
+            "component": "R16",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:39480, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4298937",
+            "timestamp": "2005-11-27T04:37:16.532454Z",
+            "component": "R16",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:39477, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4298929",
+            "timestamp": "2005-11-27T04:37:15.125654Z",
+            "component": "R16",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:39470, Link has been severed"
+          }
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "timestamp": "2005-11-27T04:30:00Z",
+        "component": "R03",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R03:20051127T0430",
+        "label": "[CRITICAL] R03 event_count 120 vs typical 0 (z=120.0) at 04:30"
+      },
+      {
+        "timestamp": "2005-11-27T04:30:00Z",
+        "component": "R20",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R20:20051127T0430",
+        "label": "[CRITICAL] R20 event_count 20 vs typical 0 (z=20.0) at 04:30"
+      },
+      {
+        "timestamp": "2005-11-27T04:30:00Z",
+        "component": "R06",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R06:20051127T0430",
+        "label": "[CRITICAL] R06 event_count 15 vs typical 0 (z=15.0) at 04:30"
+      },
+      {
+        "timestamp": "2005-11-27T04:30:00Z",
+        "component": "R26",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R26:20051127T0430",
+        "label": "[CRITICAL] R26 event_count 13 vs typical 0 (z=13.0) at 04:30"
+      },
+      {
+        "timestamp": "2005-11-27T04:30:00Z",
+        "component": "R16",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R16:20051127T0430",
+        "label": "[CRITICAL] R16 event_count 11 vs typical 0 (z=11.0) at 04:30"
+      },
+      {
+        "timestamp": "2005-11-27T04:30:00Z",
+        "component": "R36",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R36:20051127T0430",
+        "label": "[CRITICAL] R36 event_count 10 vs typical 0 (z=10.0) at 04:30"
+      },
+      {
+        "timestamp": "2005-11-27T04:30:00Z",
+        "component": "R27",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R27:20051127T0430",
+        "label": "[CRITICAL] R27 event_count 9 vs typical 0 (z=9.0) at 04:30"
+      },
+      {
+        "timestamp": "2005-11-27T04:30:00Z",
+        "component": "R31",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R31:20051127T0430",
+        "label": "[CRITICAL] R31 event_count 8 vs typical 0 (z=8.0) at 04:30"
+      },
+      {
+        "timestamp": "2005-11-27T04:30:00Z",
+        "component": "R35",
+        "kind": "anomaly",
+        "ref_id": "bgl:sequence_surprise:R35:20051127T0430",
+        "label": "[HIGH] R35 sequence surprise 1.64 vs threshold 1.13 (score=5.8) at 04:30"
+      },
+      {
+        "timestamp": "2005-11-27T04:30:00Z",
+        "component": "R24",
+        "kind": "anomaly",
+        "ref_id": "bgl:sequence_surprise:R24:20051127T0430",
+        "label": "[HIGH] R24 sequence surprise 1.50 vs threshold 1.13 (score=5.3) at 04:30"
+      },
+      {
+        "timestamp": "2005-11-27T04:30:00Z",
+        "component": "R30",
+        "kind": "anomaly",
+        "ref_id": "bgl:sequence_surprise:R30:20051127T0430",
+        "label": "[HIGH] R30 sequence surprise 1.47 vs threshold 1.13 (score=5.2) at 04:30"
+      },
+      {
+        "timestamp": "2005-11-27T04:30:00Z",
+        "component": "R34",
+        "kind": "anomaly",
+        "ref_id": "bgl:sequence_surprise:R34:20051127T0430",
+        "label": "[HIGH] R34 sequence surprise 1.47 vs threshold 1.13 (score=5.2) at 04:30"
+      },
+      {
+        "timestamp": "2005-11-27T04:34:38.016570Z",
+        "component": "R03",
+        "kind": "log",
+        "ref_id": "bgl:4297974",
+        "label": "FATAL rts panic! - stopping execution"
+      },
+      {
+        "timestamp": "2005-11-27T04:34:43.264179Z",
+        "component": "R06",
+        "kind": "log",
+        "ref_id": "bgl:4298007",
+        "label": "INFO total of 8 ddr error(s) detected and corrected over 1591 seconds"
+      },
+      {
+        "timestamp": "2005-11-27T04:34:45.758236Z",
+        "component": "R16",
+        "kind": "log",
+        "ref_id": "bgl:4298025",
+        "label": "INFO total of 9 ddr error(s) detected and corrected over 1591 seconds"
+      },
+      {
+        "timestamp": "2005-11-27T04:34:53.761111Z",
+        "component": "R20",
+        "kind": "log",
+        "ref_id": "bgl:4298073",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:39364, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T04:34:54.221277Z",
+        "component": "R27",
+        "kind": "log",
+        "ref_id": "bgl:4298076",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:39613, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T04:34:54.844250Z",
+        "component": "R26",
+        "kind": "log",
+        "ref_id": "bgl:4298080",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:39594, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T04:34:55.652462Z",
+        "component": "R35",
+        "kind": "log",
+        "ref_id": "bgl:4298085",
+        "label": "INFO ciod: Received signal 15, code=0, errno=0, address=0x000001f2"
+      },
+      {
+        "timestamp": "2005-11-27T04:34:55.966598Z",
+        "component": "R24",
+        "kind": "log",
+        "ref_id": "bgl:4298087",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:39560, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T04:34:57.011197Z",
+        "component": "R36",
+        "kind": "log",
+        "ref_id": "bgl:4298092",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:39334, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T04:34:57.458041Z",
+        "component": "R31",
+        "kind": "log",
+        "ref_id": "bgl:4298095",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:39640, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T04:34:58.175367Z",
+        "component": "R30",
+        "kind": "log",
+        "ref_id": "bgl:4298099",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:39626, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T04:34:59.688998Z",
+        "component": "R34",
+        "kind": "log",
+        "ref_id": "bgl:4298108",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:39307, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T04:35:00Z",
+        "component": "R23",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R23:20051127T0435",
+        "label": "[CRITICAL] R23 event_count 48 vs typical 0 (z=48.0) at 04:35"
+      },
+      {
+        "timestamp": "2005-11-27T04:35:00Z",
+        "component": "R03",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R03:20051127T0435",
+        "label": "[CRITICAL] R03 event_count 37 vs typical 0 (z=37.0) at 04:35"
+      },
+      {
+        "timestamp": "2005-11-27T04:37:24.330069Z",
+        "component": "R03",
+        "kind": "log",
+        "ref_id": "bgl:4298979",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:39224, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T04:37:37.850507Z",
+        "component": "R23",
+        "kind": "log",
+        "ref_id": "bgl:4299046",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:39536, Link has been severed"
+      }
+    ]
+  },
+  {
+    "incident_id": "inc:bgl:20051127T0035:2",
+    "dataset": "bgl",
+    "start": "2005-11-27T00:35:00Z",
+    "end": "2005-11-27T00:45:00Z",
+    "components": [
+      "R03",
+      "R06",
+      "R23",
+      "R20",
+      "R16",
+      "R34",
+      "R01",
+      "R11",
+      "R14",
+      "R31",
+      "R05",
+      "R10",
+      "R13",
+      "R17",
+      "R25",
+      "R35",
+      "R00",
+      "R02",
+      "R04",
+      "R07",
+      "R12",
+      "R15",
+      "R21",
+      "R22",
+      "R24",
+      "R26",
+      "R27",
+      "R30",
+      "R32",
+      "R33",
+      "R36",
+      "R37"
+    ],
+    "anomaly_ids": [
+      "bgl:rate_spike:R03:20051127T0035",
+      "bgl:rate_spike:R03:20051127T0040",
+      "bgl:rate_spike:R06:20051127T0040",
+      "bgl:rate_spike:R23:20051127T0040",
+      "bgl:rate_spike:R20:20051127T0040",
+      "bgl:rate_spike:R16:20051127T0040",
+      "bgl:rate_spike:R34:20051127T0040",
+      "bgl:rate_spike:R01:20051127T0040",
+      "bgl:rate_spike:R11:20051127T0040",
+      "bgl:rate_spike:R14:20051127T0040",
+      "bgl:rate_spike:R31:20051127T0040",
+      "bgl:rate_spike:R05:20051127T0040",
+      "bgl:rate_spike:R10:20051127T0040",
+      "bgl:rate_spike:R13:20051127T0040",
+      "bgl:rate_spike:R17:20051127T0040",
+      "bgl:rate_spike:R25:20051127T0040",
+      "bgl:rate_spike:R35:20051127T0040",
+      "bgl:rate_spike:R00:20051127T0040",
+      "bgl:rate_spike:R02:20051127T0040",
+      "bgl:rate_spike:R04:20051127T0040",
+      "bgl:rate_spike:R07:20051127T0040",
+      "bgl:rate_spike:R12:20051127T0040",
+      "bgl:rate_spike:R15:20051127T0040",
+      "bgl:rate_spike:R21:20051127T0040",
+      "bgl:rate_spike:R22:20051127T0040",
+      "bgl:rate_spike:R24:20051127T0040",
+      "bgl:rate_spike:R26:20051127T0040",
+      "bgl:rate_spike:R27:20051127T0040",
+      "bgl:rate_spike:R30:20051127T0040",
+      "bgl:rate_spike:R32:20051127T0040",
+      "bgl:rate_spike:R33:20051127T0040",
+      "bgl:rate_spike:R36:20051127T0040",
+      "bgl:rate_spike:R37:20051127T0040"
+    ],
+    "edges": [
+      {
+        "source": "R03",
+        "target": "R06",
+        "lag_seconds": 300.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R06",
+        "target": "R23",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R23",
+        "target": "R20",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R20",
+        "target": "R16",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R16",
+        "target": "R34",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R34",
+        "target": "R01",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R01",
+        "target": "R11",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R11",
+        "target": "R14",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R14",
+        "target": "R31",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R31",
+        "target": "R05",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R05",
+        "target": "R10",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R10",
+        "target": "R13",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R13",
+        "target": "R17",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R17",
+        "target": "R25",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R25",
+        "target": "R35",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R35",
+        "target": "R00",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R00",
+        "target": "R02",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R02",
+        "target": "R04",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R04",
+        "target": "R07",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R07",
+        "target": "R12",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R12",
+        "target": "R15",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R15",
+        "target": "R21",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R21",
+        "target": "R22",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R22",
+        "target": "R24",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R24",
+        "target": "R26",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R26",
+        "target": "R27",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R27",
+        "target": "R30",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R30",
+        "target": "R32",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R32",
+        "target": "R33",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R33",
+        "target": "R36",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R36",
+        "target": "R37",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      }
+    ],
+    "root_causes": [
+      {
+        "component": "R03",
+        "template_id": null,
+        "score": 0.765,
+        "explanation": "R03 shows its first anomaly at 00:35, before R06, R23, R20; 2 of 33 anomalies in this incident; strongest: R03 event_count 109 vs typical 0 (z=109.0) at 00:40.",
+        "evidence": [
+          {
+            "event_id": "bgl:4295399",
+            "timestamp": "2005-11-27T00:43:31.747411Z",
+            "component": "R03",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54228, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4295370",
+            "timestamp": "2005-11-27T00:43:20.209191Z",
+            "component": "R03",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54229, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4295369",
+            "timestamp": "2005-11-27T00:43:19.959472Z",
+            "component": "R03",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54230, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4295280",
+            "timestamp": "2005-11-27T00:42:59.799700Z",
+            "component": "R03",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54227, Link has been severed"
+          }
+        ]
+      },
+      {
+        "component": "R06",
+        "template_id": null,
+        "score": 0.339,
+        "explanation": "R06 shows its first anomaly at 00:40; 1 of 33 anomalies in this incident; strongest: R06 event_count 79 vs typical 0 (z=79.0) at 00:40.",
+        "evidence": [
+          {
+            "event_id": "bgl:4295402",
+            "timestamp": "2005-11-27T00:43:33.097985Z",
+            "component": "R06",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54275, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4295382",
+            "timestamp": "2005-11-27T00:43:24.161908Z",
+            "component": "R06",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54278, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4295371",
+            "timestamp": "2005-11-27T00:43:20.501802Z",
+            "component": "R06",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54273, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4294991",
+            "timestamp": "2005-11-27T00:42:11.700241Z",
+            "component": "R06",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54277, Link has been severed"
+          }
+        ]
+      },
+      {
+        "component": "R23",
+        "template_id": null,
+        "score": 0.309,
+        "explanation": "R23 shows its first anomaly at 00:40; 1 of 33 anomalies in this incident; strongest: R23 event_count 66 vs typical 0 (z=66.0) at 00:40.",
+        "evidence": [
+          {
+            "event_id": "bgl:4295352",
+            "timestamp": "2005-11-27T00:43:15.278784Z",
+            "component": "R23",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54545, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4295171",
+            "timestamp": "2005-11-27T00:42:41.110857Z",
+            "component": "R23",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54547, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4295168",
+            "timestamp": "2005-11-27T00:42:40.543509Z",
+            "component": "R23",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54552, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4295062",
+            "timestamp": "2005-11-27T00:42:21.683565Z",
+            "component": "R23",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:54551, Link has been severed"
+          }
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "timestamp": "2005-11-27T00:35:00Z",
+        "component": "R03",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R03:20051127T0035",
+        "label": "[CRITICAL] R03 event_count 66 vs typical 0 (z=66.0) at 00:35"
+      },
+      {
+        "timestamp": "2005-11-27T00:39:59.886433Z",
+        "component": "R03",
+        "kind": "log",
+        "ref_id": "bgl:4294125",
+        "label": "FATAL minus normalized number..................0"
+      },
+      {
+        "timestamp": "2005-11-27T00:40:00Z",
+        "component": "R03",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R03:20051127T0040",
+        "label": "[CRITICAL] R03 event_count 109 vs typical 0 (z=109.0) at 00:40"
+      },
+      {
+        "timestamp": "2005-11-27T00:40:00Z",
+        "component": "R06",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R06:20051127T0040",
+        "label": "[CRITICAL] R06 event_count 79 vs typical 0 (z=79.0) at 00:40"
+      },
+      {
+        "timestamp": "2005-11-27T00:40:00Z",
+        "component": "R23",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R23:20051127T0040",
+        "label": "[CRITICAL] R23 event_count 66 vs typical 0 (z=66.0) at 00:40"
+      },
+      {
+        "timestamp": "2005-11-27T00:40:00Z",
+        "component": "R20",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R20:20051127T0040",
+        "label": "[CRITICAL] R20 event_count 57 vs typical 0 (z=57.0) at 00:40"
+      },
+      {
+        "timestamp": "2005-11-27T00:40:00Z",
+        "component": "R16",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R16:20051127T0040",
+        "label": "[CRITICAL] R16 event_count 51 vs typical 0 (z=51.0) at 00:40"
+      },
+      {
+        "timestamp": "2005-11-27T00:40:00Z",
+        "component": "R34",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R34:20051127T0040",
+        "label": "[CRITICAL] R34 event_count 46 vs typical 0 (z=46.0) at 00:40"
+      },
+      {
+        "timestamp": "2005-11-27T00:40:00Z",
+        "component": "R01",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R01:20051127T0040",
+        "label": "[CRITICAL] R01 event_count 40 vs typical 0 (z=40.0) at 00:40"
+      },
+      {
+        "timestamp": "2005-11-27T00:40:00Z",
+        "component": "R11",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R11:20051127T0040",
+        "label": "[CRITICAL] R11 event_count 36 vs typical 0 (z=36.0) at 00:40"
+      },
+      {
+        "timestamp": "2005-11-27T00:40:00Z",
+        "component": "R14",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R14:20051127T0040",
+        "label": "[CRITICAL] R14 event_count 36 vs typical 0 (z=36.0) at 00:40"
+      },
+      {
+        "timestamp": "2005-11-27T00:40:00Z",
+        "component": "R31",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R31:20051127T0040",
+        "label": "[CRITICAL] R31 event_count 36 vs typical 0 (z=36.0) at 00:40"
+      },
+      {
+        "timestamp": "2005-11-27T00:40:00Z",
+        "component": "R05",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R05:20051127T0040",
+        "label": "[CRITICAL] R05 event_count 35 vs typical 0 (z=35.0) at 00:40"
+      },
+      {
+        "timestamp": "2005-11-27T00:40:00Z",
+        "component": "R10",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R10:20051127T0040",
+        "label": "[CRITICAL] R10 event_count 35 vs typical 0 (z=35.0) at 00:40"
+      },
+      {
+        "timestamp": "2005-11-27T00:40:00Z",
+        "component": "R13",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R13:20051127T0040",
+        "label": "[CRITICAL] R13 event_count 35 vs typical 0 (z=35.0) at 00:40"
+      },
+      {
+        "timestamp": "2005-11-27T00:43:09.427160Z",
+        "component": "R31",
+        "kind": "log",
+        "ref_id": "bgl:4295333",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:54634, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T00:43:10.317494Z",
+        "component": "R20",
+        "kind": "log",
+        "ref_id": "bgl:4295336",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:54375, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T00:43:15.278784Z",
+        "component": "R23",
+        "kind": "log",
+        "ref_id": "bgl:4295352",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:54545, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T00:43:23.899871Z",
+        "component": "R13",
+        "kind": "log",
+        "ref_id": "bgl:4295381",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:54429, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T00:43:27.387969Z",
+        "component": "R34",
+        "kind": "log",
+        "ref_id": "bgl:4295386",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:54687, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T00:43:29.228700Z",
+        "component": "R10",
+        "kind": "log",
+        "ref_id": "bgl:4295390",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:54386, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T00:43:29.835068Z",
+        "component": "R16",
+        "kind": "log",
+        "ref_id": "bgl:4295392",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:54488, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T00:43:30.155252Z",
+        "component": "R14",
+        "kind": "log",
+        "ref_id": "bgl:4295394",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:54453, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T00:43:30.474730Z",
+        "component": "R05",
+        "kind": "log",
+        "ref_id": "bgl:4295396",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:54271, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T00:43:31.408306Z",
+        "component": "R01",
+        "kind": "log",
+        "ref_id": "bgl:4295398",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:54197, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T00:43:31.747411Z",
+        "component": "R03",
+        "kind": "log",
+        "ref_id": "bgl:4295399",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:54228, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T00:43:32.533252Z",
+        "component": "R11",
+        "kind": "log",
+        "ref_id": "bgl:4295400",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:54401, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T00:43:33.097985Z",
+        "component": "R06",
+        "kind": "log",
+        "ref_id": "bgl:4295402",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:54275, Link has been severed"
+      }
+    ]
+  },
+  {
+    "incident_id": "inc:bgl:20051127T0250:3",
+    "dataset": "bgl",
+    "start": "2005-11-27T02:50:00Z",
+    "end": "2005-11-27T02:55:00Z",
+    "components": [
+      "R03",
+      "R06",
+      "R16",
+      "R20",
+      "R23",
+      "R07",
+      "R13",
+      "R14",
+      "R30",
+      "R31",
+      "R35",
+      "R36",
+      "R00",
+      "R01",
+      "R02",
+      "R04",
+      "R05",
+      "R10",
+      "R11",
+      "R12",
+      "R15",
+      "R17",
+      "R21",
+      "R22",
+      "R24",
+      "R25",
+      "R26",
+      "R27",
+      "R32",
+      "R33",
+      "R34",
+      "R37"
+    ],
+    "anomaly_ids": [
+      "bgl:rate_spike:R03:20051127T0250",
+      "bgl:rate_spike:R06:20051127T0250",
+      "bgl:rate_spike:R16:20051127T0250",
+      "bgl:rate_spike:R20:20051127T0250",
+      "bgl:rate_spike:R23:20051127T0250",
+      "bgl:rate_spike:R07:20051127T0250",
+      "bgl:rate_spike:R13:20051127T0250",
+      "bgl:rate_spike:R14:20051127T0250",
+      "bgl:rate_spike:R30:20051127T0250",
+      "bgl:rate_spike:R31:20051127T0250",
+      "bgl:rate_spike:R35:20051127T0250",
+      "bgl:rate_spike:R36:20051127T0250",
+      "bgl:rate_spike:R00:20051127T0250",
+      "bgl:rate_spike:R01:20051127T0250",
+      "bgl:rate_spike:R02:20051127T0250",
+      "bgl:rate_spike:R04:20051127T0250",
+      "bgl:rate_spike:R05:20051127T0250",
+      "bgl:rate_spike:R10:20051127T0250",
+      "bgl:rate_spike:R11:20051127T0250",
+      "bgl:rate_spike:R12:20051127T0250",
+      "bgl:rate_spike:R15:20051127T0250",
+      "bgl:rate_spike:R17:20051127T0250",
+      "bgl:rate_spike:R21:20051127T0250",
+      "bgl:rate_spike:R22:20051127T0250",
+      "bgl:rate_spike:R24:20051127T0250",
+      "bgl:rate_spike:R25:20051127T0250",
+      "bgl:rate_spike:R26:20051127T0250",
+      "bgl:rate_spike:R27:20051127T0250",
+      "bgl:rate_spike:R32:20051127T0250",
+      "bgl:rate_spike:R33:20051127T0250",
+      "bgl:rate_spike:R34:20051127T0250",
+      "bgl:rate_spike:R37:20051127T0250"
+    ],
+    "edges": [
+      {
+        "source": "R03",
+        "target": "R06",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R06",
+        "target": "R16",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R16",
+        "target": "R20",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R20",
+        "target": "R23",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R23",
+        "target": "R07",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R07",
+        "target": "R13",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R13",
+        "target": "R14",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R14",
+        "target": "R30",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R30",
+        "target": "R31",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R31",
+        "target": "R35",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R35",
+        "target": "R36",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R36",
+        "target": "R00",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R00",
+        "target": "R01",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R01",
+        "target": "R02",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R02",
+        "target": "R04",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R04",
+        "target": "R05",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R05",
+        "target": "R10",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R10",
+        "target": "R11",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R11",
+        "target": "R12",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R12",
+        "target": "R15",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R15",
+        "target": "R17",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R17",
+        "target": "R21",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R21",
+        "target": "R22",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R22",
+        "target": "R24",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R24",
+        "target": "R25",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R25",
+        "target": "R26",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R26",
+        "target": "R27",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R27",
+        "target": "R32",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R32",
+        "target": "R33",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R33",
+        "target": "R34",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R34",
+        "target": "R37",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      }
+    ],
+    "root_causes": [
+      {
+        "component": "R03",
+        "template_id": "bgl_T199",
+        "score": 0.758,
+        "explanation": "R03 shows its first anomaly at 02:50; 1 of 32 anomalies in this incident; strongest: R03 event_count 155 vs typical 0 (z=155.0) at 02:50.",
+        "evidence": [
+          {
+            "event_id": "bgl:4295527",
+            "timestamp": "2005-11-27T02:50:41.085221Z",
+            "component": "R03",
+            "template_id": "bgl_T208",
+            "level": "FATAL",
+            "snippet": "fpr27=0xffffffff ffffffff 211a6973 3eda90b7"
+          },
+          {
+            "event_id": "bgl:4295526",
+            "timestamp": "2005-11-27T02:50:40.949643Z",
+            "component": "R03",
+            "template_id": "bgl_T207",
+            "level": "FATAL",
+            "snippet": "fpr26=0xffffffff ffffffff 00000000 bfe00000"
+          },
+          {
+            "event_id": "bgl:4295525",
+            "timestamp": "2005-11-27T02:50:40.816020Z",
+            "component": "R03",
+            "template_id": "bgl_T206",
+            "level": "FATAL",
+            "snippet": "fpr25=0xffffffff ffffffff aa82f4e3 3f36fdae"
+          },
+          {
+            "event_id": "bgl:4295524",
+            "timestamp": "2005-11-27T02:50:40.677292Z",
+            "component": "R03",
+            "template_id": "bgl_T205",
+            "level": "FATAL",
+            "snippet": "fpr24=0xffffffff ffffffff bc6a7efa bf489374"
+          }
+        ]
+      },
+      {
+        "component": "R06",
+        "template_id": "bgl_T75",
+        "score": 0.569,
+        "explanation": "R06 shows its first anomaly at 02:50; 1 of 32 anomalies in this incident; strongest: R06 event_count 38 vs typical 0 (z=38.0) at 02:50.",
+        "evidence": [
+          {
+            "event_id": "bgl:4296600",
+            "timestamp": "2005-11-27T02:53:45.367064Z",
+            "component": "R06",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:52441, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4296553",
+            "timestamp": "2005-11-27T02:53:32.816144Z",
+            "component": "R06",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:52429, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4296552",
+            "timestamp": "2005-11-27T02:53:32.661320Z",
+            "component": "R06",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:52430, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4296549",
+            "timestamp": "2005-11-27T02:53:32.166481Z",
+            "component": "R06",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:52440, Link has been severed"
+          }
+        ]
+      },
+      {
+        "component": "R16",
+        "template_id": "bgl_T75",
+        "score": 0.569,
+        "explanation": "R16 shows its first anomaly at 02:50; 1 of 32 anomalies in this incident; strongest: R16 event_count 38 vs typical 0 (z=38.0) at 02:50.",
+        "evidence": [
+          {
+            "event_id": "bgl:4296495",
+            "timestamp": "2005-11-27T02:53:22.211278Z",
+            "component": "R16",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:52636, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4296481",
+            "timestamp": "2005-11-27T02:53:19.578019Z",
+            "component": "R16",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:52633, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4296479",
+            "timestamp": "2005-11-27T02:53:19.093291Z",
+            "component": "R16",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:52635, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4296471",
+            "timestamp": "2005-11-27T02:53:17.657512Z",
+            "component": "R16",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:52626, Link has been severed"
+          }
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "timestamp": "2005-11-27T02:50:00Z",
+        "component": "R03",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R03:20051127T0250",
+        "label": "[CRITICAL] R03 event_count 155 vs typical 0 (z=155.0) at 02:50"
+      },
+      {
+        "timestamp": "2005-11-27T02:50:00Z",
+        "component": "R06",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R06:20051127T0250",
+        "label": "[CRITICAL] R06 event_count 38 vs typical 0 (z=38.0) at 02:50"
+      },
+      {
+        "timestamp": "2005-11-27T02:50:00Z",
+        "component": "R16",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R16:20051127T0250",
+        "label": "[CRITICAL] R16 event_count 38 vs typical 0 (z=38.0) at 02:50"
+      },
+      {
+        "timestamp": "2005-11-27T02:50:00Z",
+        "component": "R20",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R20:20051127T0250",
+        "label": "[CRITICAL] R20 event_count 38 vs typical 0 (z=38.0) at 02:50"
+      },
+      {
+        "timestamp": "2005-11-27T02:50:00Z",
+        "component": "R23",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R23:20051127T0250",
+        "label": "[CRITICAL] R23 event_count 36 vs typical 0 (z=36.0) at 02:50"
+      },
+      {
+        "timestamp": "2005-11-27T02:50:00Z",
+        "component": "R07",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R07:20051127T0250",
+        "label": "[CRITICAL] R07 event_count 35 vs typical 0 (z=35.0) at 02:50"
+      },
+      {
+        "timestamp": "2005-11-27T02:50:00Z",
+        "component": "R13",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R13:20051127T0250",
+        "label": "[CRITICAL] R13 event_count 35 vs typical 0 (z=35.0) at 02:50"
+      },
+      {
+        "timestamp": "2005-11-27T02:50:00Z",
+        "component": "R14",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R14:20051127T0250",
+        "label": "[CRITICAL] R14 event_count 35 vs typical 0 (z=35.0) at 02:50"
+      },
+      {
+        "timestamp": "2005-11-27T02:50:00Z",
+        "component": "R30",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R30:20051127T0250",
+        "label": "[CRITICAL] R30 event_count 35 vs typical 0 (z=35.0) at 02:50"
+      },
+      {
+        "timestamp": "2005-11-27T02:50:00Z",
+        "component": "R31",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R31:20051127T0250",
+        "label": "[CRITICAL] R31 event_count 35 vs typical 0 (z=35.0) at 02:50"
+      },
+      {
+        "timestamp": "2005-11-27T02:50:00Z",
+        "component": "R35",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R35:20051127T0250",
+        "label": "[CRITICAL] R35 event_count 35 vs typical 0 (z=35.0) at 02:50"
+      },
+      {
+        "timestamp": "2005-11-27T02:50:00Z",
+        "component": "R36",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R36:20051127T0250",
+        "label": "[CRITICAL] R36 event_count 35 vs typical 0 (z=35.0) at 02:50"
+      },
+      {
+        "timestamp": "2005-11-27T02:50:00Z",
+        "component": "R00",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R00:20051127T0250",
+        "label": "[CRITICAL] R00 event_count 32 vs typical 0 (z=32.0) at 02:50"
+      },
+      {
+        "timestamp": "2005-11-27T02:50:00Z",
+        "component": "R01",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R01:20051127T0250",
+        "label": "[CRITICAL] R01 event_count 32 vs typical 0 (z=32.0) at 02:50"
+      },
+      {
+        "timestamp": "2005-11-27T02:50:41.085221Z",
+        "component": "R03",
+        "kind": "log",
+        "ref_id": "bgl:4295527",
+        "label": "FATAL fpr27=0xffffffff ffffffff 211a6973 3eda90b7"
+      },
+      {
+        "timestamp": "2005-11-27T02:53:09.661749Z",
+        "component": "R36",
+        "kind": "log",
+        "ref_id": "bgl:4296426",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:52496, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T02:53:12.473375Z",
+        "component": "R20",
+        "kind": "log",
+        "ref_id": "bgl:4296442",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:52523, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T02:53:22.211278Z",
+        "component": "R16",
+        "kind": "log",
+        "ref_id": "bgl:4296495",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:52636, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T02:53:36.640909Z",
+        "component": "R31",
+        "kind": "log",
+        "ref_id": "bgl:4296566",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:52795, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T02:53:38.337152Z",
+        "component": "R30",
+        "kind": "log",
+        "ref_id": "bgl:4296573",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:52772, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T02:53:38.840645Z",
+        "component": "R23",
+        "kind": "log",
+        "ref_id": "bgl:4296575",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:52692, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T02:53:41.138985Z",
+        "component": "R14",
+        "kind": "log",
+        "ref_id": "bgl:4296582",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:52604, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T02:53:41.807571Z",
+        "component": "R35",
+        "kind": "log",
+        "ref_id": "bgl:4296585",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:52466, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T02:53:42.592480Z",
+        "component": "R00",
+        "kind": "log",
+        "ref_id": "bgl:4296589",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:52335, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T02:53:44.017308Z",
+        "component": "R07",
+        "kind": "log",
+        "ref_id": "bgl:4296596",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:52454, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T02:53:44.302810Z",
+        "component": "R01",
+        "kind": "log",
+        "ref_id": "bgl:4296597",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:52356, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T02:53:45.367064Z",
+        "component": "R06",
+        "kind": "log",
+        "ref_id": "bgl:4296600",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:52441, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T02:53:45.716097Z",
+        "component": "R13",
+        "kind": "log",
+        "ref_id": "bgl:4296602",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:52582, Link has been severed"
+      }
+    ]
+  },
+  {
+    "incident_id": "inc:bgl:20051127T2345:4",
+    "dataset": "bgl",
+    "start": "2005-11-27T23:45:00Z",
+    "end": "2005-11-27T23:50:00Z",
+    "components": [
+      "R03",
+      "R32",
+      "R02",
+      "R06",
+      "R30",
+      "R00",
+      "R01",
+      "R04",
+      "R05",
+      "R07",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R20",
+      "R21",
+      "R23",
+      "R24",
+      "R25",
+      "R26",
+      "R27",
+      "R31",
+      "R33",
+      "R34",
+      "R35",
+      "R36",
+      "R37",
+      "R22"
+    ],
+    "anomaly_ids": [
+      "bgl:rate_spike:R03:20051127T2345",
+      "bgl:rate_spike:R32:20051127T2345",
+      "bgl:rate_spike:R02:20051127T2345",
+      "bgl:rate_spike:R06:20051127T2345",
+      "bgl:rate_spike:R30:20051127T2345",
+      "bgl:rate_spike:R00:20051127T2345",
+      "bgl:rate_spike:R01:20051127T2345",
+      "bgl:rate_spike:R04:20051127T2345",
+      "bgl:rate_spike:R05:20051127T2345",
+      "bgl:rate_spike:R07:20051127T2345",
+      "bgl:rate_spike:R10:20051127T2345",
+      "bgl:rate_spike:R11:20051127T2345",
+      "bgl:rate_spike:R12:20051127T2345",
+      "bgl:rate_spike:R13:20051127T2345",
+      "bgl:rate_spike:R14:20051127T2345",
+      "bgl:rate_spike:R15:20051127T2345",
+      "bgl:rate_spike:R16:20051127T2345",
+      "bgl:rate_spike:R17:20051127T2345",
+      "bgl:rate_spike:R20:20051127T2345",
+      "bgl:rate_spike:R21:20051127T2345",
+      "bgl:rate_spike:R23:20051127T2345",
+      "bgl:rate_spike:R24:20051127T2345",
+      "bgl:rate_spike:R25:20051127T2345",
+      "bgl:rate_spike:R26:20051127T2345",
+      "bgl:rate_spike:R27:20051127T2345",
+      "bgl:rate_spike:R31:20051127T2345",
+      "bgl:rate_spike:R33:20051127T2345",
+      "bgl:rate_spike:R34:20051127T2345",
+      "bgl:rate_spike:R35:20051127T2345",
+      "bgl:rate_spike:R36:20051127T2345",
+      "bgl:rate_spike:R37:20051127T2345",
+      "bgl:rate_spike:R22:20051127T2345"
+    ],
+    "edges": [
+      {
+        "source": "R03",
+        "target": "R32",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R32",
+        "target": "R02",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R02",
+        "target": "R06",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R06",
+        "target": "R30",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R30",
+        "target": "R00",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R00",
+        "target": "R01",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R01",
+        "target": "R04",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R04",
+        "target": "R05",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R05",
+        "target": "R07",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R07",
+        "target": "R10",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R10",
+        "target": "R11",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R11",
+        "target": "R12",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R12",
+        "target": "R13",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R13",
+        "target": "R14",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R14",
+        "target": "R15",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R15",
+        "target": "R16",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R16",
+        "target": "R17",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R17",
+        "target": "R20",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R20",
+        "target": "R21",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R21",
+        "target": "R23",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R23",
+        "target": "R24",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R24",
+        "target": "R25",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R25",
+        "target": "R26",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R26",
+        "target": "R27",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R27",
+        "target": "R31",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R31",
+        "target": "R33",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R33",
+        "target": "R34",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R34",
+        "target": "R35",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R35",
+        "target": "R36",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R36",
+        "target": "R37",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R37",
+        "target": "R22",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      }
+    ],
+    "root_causes": [
+      {
+        "component": "R03",
+        "template_id": "bgl_T196",
+        "score": 0.758,
+        "explanation": "R03 shows its first anomaly at 23:45; 1 of 32 anomalies in this incident; strongest: R03 event_count 152 vs typical 0 (z=152.0) at 23:45.",
+        "evidence": [
+          {
+            "event_id": "bgl:4299479",
+            "timestamp": "2005-11-27T23:46:26.515890Z",
+            "component": "R03",
+            "template_id": "bgl_T205",
+            "level": "FATAL",
+            "snippet": "fpr24=0xffffffff ffffffff bc6a7efa bf489374"
+          },
+          {
+            "event_id": "bgl:4299478",
+            "timestamp": "2005-11-27T23:46:26.379925Z",
+            "component": "R03",
+            "template_id": "bgl_T204",
+            "level": "FATAL",
+            "snippet": "fpr23=0xffffffff ffffffff 00000000 3fe00000"
+          },
+          {
+            "event_id": "bgl:4299477",
+            "timestamp": "2005-11-27T23:46:26.252273Z",
+            "component": "R03",
+            "template_id": "bgl_T203",
+            "level": "FATAL",
+            "snippet": "fpr22=0xffffffff ffffffff 00000000 bff00000"
+          },
+          {
+            "event_id": "bgl:4299476",
+            "timestamp": "2005-11-27T23:46:26.128770Z",
+            "component": "R03",
+            "template_id": "bgl_T202",
+            "level": "FATAL",
+            "snippet": "fpr21=0xffffffff ffffffff 00000000 bfd40000"
+          }
+        ]
+      },
+      {
+        "component": "R32",
+        "template_id": "bgl_T75",
+        "score": 0.567,
+        "explanation": "R32 shows its first anomaly at 23:45; 1 of 32 anomalies in this incident; strongest: R32 event_count 36 vs typical 0 (z=36.0) at 23:45.",
+        "evidence": [
+          {
+            "event_id": "bgl:4300484",
+            "timestamp": "2005-11-27T23:49:16.758656Z",
+            "component": "R32",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:41051, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4300482",
+            "timestamp": "2005-11-27T23:49:16.338967Z",
+            "component": "R32",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:41058, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4300356",
+            "timestamp": "2005-11-27T23:48:52.375740Z",
+            "component": "R32",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:41049, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4300355",
+            "timestamp": "2005-11-27T23:48:52.231130Z",
+            "component": "R32",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:41050, Link has been severed"
+          }
+        ]
+      },
+      {
+        "component": "R02",
+        "template_id": "bgl_T75",
+        "score": 0.565,
+        "explanation": "R02 shows its first anomaly at 23:45; 1 of 32 anomalies in this incident; strongest: R02 event_count 35 vs typical 0 (z=35.0) at 23:45.",
+        "evidence": [
+          {
+            "event_id": "bgl:4300511",
+            "timestamp": "2005-11-27T23:49:22.550357Z",
+            "component": "R02",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:40620, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4300497",
+            "timestamp": "2005-11-27T23:49:19.872984Z",
+            "component": "R02",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:40616, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4300434",
+            "timestamp": "2005-11-27T23:49:06.402631Z",
+            "component": "R02",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:40607, Link has been severed"
+          },
+          {
+            "event_id": "bgl:4300426",
+            "timestamp": "2005-11-27T23:49:05.087604Z",
+            "component": "R02",
+            "template_id": "bgl_T88",
+            "level": "FATAL",
+            "snippet": "ciod: Error reading message prefix on CioStream socket to <IP>:40612, Link has been severed"
+          }
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "timestamp": "2005-11-27T23:45:00Z",
+        "component": "R03",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R03:20051127T2345",
+        "label": "[CRITICAL] R03 event_count 152 vs typical 0 (z=152.0) at 23:45"
+      },
+      {
+        "timestamp": "2005-11-27T23:45:00Z",
+        "component": "R32",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R32:20051127T2345",
+        "label": "[CRITICAL] R32 event_count 36 vs typical 0 (z=36.0) at 23:45"
+      },
+      {
+        "timestamp": "2005-11-27T23:45:00Z",
+        "component": "R02",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R02:20051127T2345",
+        "label": "[CRITICAL] R02 event_count 35 vs typical 0 (z=35.0) at 23:45"
+      },
+      {
+        "timestamp": "2005-11-27T23:45:00Z",
+        "component": "R06",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R06:20051127T2345",
+        "label": "[CRITICAL] R06 event_count 35 vs typical 0 (z=35.0) at 23:45"
+      },
+      {
+        "timestamp": "2005-11-27T23:45:00Z",
+        "component": "R30",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R30:20051127T2345",
+        "label": "[CRITICAL] R30 event_count 35 vs typical 0 (z=35.0) at 23:45"
+      },
+      {
+        "timestamp": "2005-11-27T23:45:00Z",
+        "component": "R00",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R00:20051127T2345",
+        "label": "[CRITICAL] R00 event_count 32 vs typical 0 (z=32.0) at 23:45"
+      },
+      {
+        "timestamp": "2005-11-27T23:45:00Z",
+        "component": "R01",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R01:20051127T2345",
+        "label": "[CRITICAL] R01 event_count 32 vs typical 0 (z=32.0) at 23:45"
+      },
+      {
+        "timestamp": "2005-11-27T23:45:00Z",
+        "component": "R04",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R04:20051127T2345",
+        "label": "[CRITICAL] R04 event_count 32 vs typical 0 (z=32.0) at 23:45"
+      },
+      {
+        "timestamp": "2005-11-27T23:45:00Z",
+        "component": "R05",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R05:20051127T2345",
+        "label": "[CRITICAL] R05 event_count 32 vs typical 0 (z=32.0) at 23:45"
+      },
+      {
+        "timestamp": "2005-11-27T23:45:00Z",
+        "component": "R07",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R07:20051127T2345",
+        "label": "[CRITICAL] R07 event_count 32 vs typical 0 (z=32.0) at 23:45"
+      },
+      {
+        "timestamp": "2005-11-27T23:45:00Z",
+        "component": "R10",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R10:20051127T2345",
+        "label": "[CRITICAL] R10 event_count 32 vs typical 0 (z=32.0) at 23:45"
+      },
+      {
+        "timestamp": "2005-11-27T23:45:00Z",
+        "component": "R11",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R11:20051127T2345",
+        "label": "[CRITICAL] R11 event_count 32 vs typical 0 (z=32.0) at 23:45"
+      },
+      {
+        "timestamp": "2005-11-27T23:45:00Z",
+        "component": "R12",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R12:20051127T2345",
+        "label": "[CRITICAL] R12 event_count 32 vs typical 0 (z=32.0) at 23:45"
+      },
+      {
+        "timestamp": "2005-11-27T23:45:00Z",
+        "component": "R13",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R13:20051127T2345",
+        "label": "[CRITICAL] R13 event_count 32 vs typical 0 (z=32.0) at 23:45"
+      },
+      {
+        "timestamp": "2005-11-27T23:46:26.515890Z",
+        "component": "R03",
+        "kind": "log",
+        "ref_id": "bgl:4299479",
+        "label": "FATAL fpr24=0xffffffff ffffffff bc6a7efa bf489374"
+      },
+      {
+        "timestamp": "2005-11-27T23:49:11.827533Z",
+        "component": "R30",
+        "kind": "log",
+        "ref_id": "bgl:4300461",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:41022, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T23:49:15.831255Z",
+        "component": "R10",
+        "kind": "log",
+        "ref_id": "bgl:4300480",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:40781, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T23:49:16.758656Z",
+        "component": "R32",
+        "kind": "log",
+        "ref_id": "bgl:4300484",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:41051, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T23:49:19.487509Z",
+        "component": "R00",
+        "kind": "log",
+        "ref_id": "bgl:4300495",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:40577, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T23:49:20.469923Z",
+        "component": "R12",
+        "kind": "log",
+        "ref_id": "bgl:4300500",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:40819, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T23:49:21.667121Z",
+        "component": "R04",
+        "kind": "log",
+        "ref_id": "bgl:4300506",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:40650, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T23:49:21.856152Z",
+        "component": "R01",
+        "kind": "log",
+        "ref_id": "bgl:4300507",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:40604, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T23:49:22.343381Z",
+        "component": "R11",
+        "kind": "log",
+        "ref_id": "bgl:4300510",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:40805, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T23:49:22.550357Z",
+        "component": "R02",
+        "kind": "log",
+        "ref_id": "bgl:4300511",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:40620, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T23:49:23.194124Z",
+        "component": "R13",
+        "kind": "log",
+        "ref_id": "bgl:4300514",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:40836, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T23:49:23.703080Z",
+        "component": "R07",
+        "kind": "log",
+        "ref_id": "bgl:4300516",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:40694, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T23:49:24.276528Z",
+        "component": "R05",
+        "kind": "log",
+        "ref_id": "bgl:4300518",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:40655, Link has been severed"
+      },
+      {
+        "timestamp": "2005-11-27T23:49:24.898122Z",
+        "component": "R06",
+        "kind": "log",
+        "ref_id": "bgl:4300521",
+        "label": "FATAL ciod: Error reading message prefix on CioStream socket to <IP>:40684, Link has been severed"
+      }
+    ]
+  },
+  {
+    "incident_id": "inc:bgl:20051127T0740:5",
+    "dataset": "bgl",
+    "start": "2005-11-27T07:40:00Z",
+    "end": "2005-11-27T07:45:00Z",
+    "components": [
+      "R72",
+      "R73",
+      "R74",
+      "R75",
+      "R76"
+    ],
+    "anomaly_ids": [
+      "bgl:rate_spike:R72:20051127T0740",
+      "bgl:rate_spike:R73:20051127T0740",
+      "bgl:rate_spike:R74:20051127T0740",
+      "bgl:rate_spike:R75:20051127T0740",
+      "bgl:sequence_surprise:R76:20051127T0740"
+    ],
+    "edges": [
+      {
+        "source": "R72",
+        "target": "R73",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R73",
+        "target": "R74",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R74",
+        "target": "R75",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      },
+      {
+        "source": "R75",
+        "target": "R76",
+        "lag_seconds": 0.0,
+        "strength": 0.55,
+        "method": "co_occurrence"
+      }
+    ],
+    "root_causes": [
+      {
+        "component": "R72",
+        "template_id": null,
+        "score": 0.8,
+        "explanation": "R72 shows its first anomaly at 07:40; 1 of 5 anomalies in this incident; strongest: R72 event_count 59 vs typical 0 (z=59.0) at 07:40.",
+        "evidence": [
+          {
+            "event_id": "bgl:4299151",
+            "timestamp": "2005-11-27T07:43:25.927860Z",
+            "component": "R72",
+            "template_id": "bgl_T76",
+            "level": "INFO",
+            "snippet": "total of 23 ddr error(s) detected and corrected over 51955 seconds"
+          },
+          {
+            "event_id": "bgl:4299150",
+            "timestamp": "2005-11-27T07:43:25.909684Z",
+            "component": "R72",
+            "template_id": "bgl_T9",
+            "level": "INFO",
+            "snippet": "CE sym 24, at 0x18dd2fe0, mask 0x20"
+          },
+          {
+            "event_id": "bgl:4299149",
+            "timestamp": "2005-11-27T07:43:25.891657Z",
+            "component": "R72",
+            "template_id": "bgl_T9",
+            "level": "INFO",
+            "snippet": "CE sym 24, at 0x18dd2fe0, mask 0x20"
+          },
+          {
+            "event_id": "bgl:4299148",
+            "timestamp": "2005-11-27T07:43:25.873984Z",
+            "component": "R72",
+            "template_id": "bgl_T9",
+            "level": "INFO",
+            "snippet": "CE sym 24, at 0x18dd2fe0, mask 0x20"
+          }
+        ]
+      },
+      {
+        "component": "R73",
+        "template_id": null,
+        "score": 0.631,
+        "explanation": "R73 shows its first anomaly at 07:40; 1 of 5 anomalies in this incident; strongest: R73 event_count 19 vs typical 0 (z=19.0) at 07:40.",
+        "evidence": [
+          {
+            "event_id": "bgl:4299188",
+            "timestamp": "2005-11-27T07:43:26.948552Z",
+            "component": "R73",
+            "template_id": "bgl_T76",
+            "level": "INFO",
+            "snippet": "total of 11 ddr error(s) detected and corrected over 51955 seconds"
+          },
+          {
+            "event_id": "bgl:4299187",
+            "timestamp": "2005-11-27T07:43:26.930682Z",
+            "component": "R73",
+            "template_id": "bgl_T9",
+            "level": "INFO",
+            "snippet": "CE sym 9, at 0x10adbe60, mask 0x04"
+          },
+          {
+            "event_id": "bgl:4299186",
+            "timestamp": "2005-11-27T07:43:26.912448Z",
+            "component": "R73",
+            "template_id": "bgl_T9",
+            "level": "INFO",
+            "snippet": "CE sym 9, at 0x10adbe60, mask 0x04"
+          },
+          {
+            "event_id": "bgl:4299185",
+            "timestamp": "2005-11-27T07:43:26.894376Z",
+            "component": "R73",
+            "template_id": "bgl_T9",
+            "level": "INFO",
+            "snippet": "CE sym 9, at 0x10adbe60, mask 0x04"
+          }
+        ]
+      },
+      {
+        "component": "R74",
+        "template_id": null,
+        "score": 0.614,
+        "explanation": "R74 shows its first anomaly at 07:40; 1 of 5 anomalies in this incident; strongest: R74 event_count 15 vs typical 0 (z=15.0) at 07:40.",
+        "evidence": [
+          {
+            "event_id": "bgl:4299166",
+            "timestamp": "2005-11-27T07:43:26.371459Z",
+            "component": "R74",
+            "template_id": "bgl_T76",
+            "level": "INFO",
+            "snippet": "total of 1 ddr error(s) detected and corrected over 51955 seconds"
+          },
+          {
+            "event_id": "bgl:4299165",
+            "timestamp": "2005-11-27T07:43:26.354064Z",
+            "component": "R74",
+            "template_id": "bgl_T9",
+            "level": "INFO",
+            "snippet": "CE sym 30, at 0x042358a0, mask 0x20"
+          },
+          {
+            "event_id": "bgl:4299164",
+            "timestamp": "2005-11-27T07:43:26.279283Z",
+            "component": "R74",
+            "template_id": "bgl_T75",
+            "level": "INFO",
+            "snippet": "1 ddr error(s) detected and corrected on rank 0, symbol 30 over 51955 seconds"
+          },
+          {
+            "event_id": "bgl:4299163",
+            "timestamp": "2005-11-27T07:43:26.239164Z",
+            "component": "R74",
+            "template_id": "bgl_T76",
+            "level": "INFO",
+            "snippet": "total of 10 ddr error(s) detected and corrected over 51955 seconds"
+          }
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "timestamp": "2005-11-27T07:40:00Z",
+        "component": "R72",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R72:20051127T0740",
+        "label": "[CRITICAL] R72 event_count 59 vs typical 0 (z=59.0) at 07:40"
+      },
+      {
+        "timestamp": "2005-11-27T07:40:00Z",
+        "component": "R73",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R73:20051127T0740",
+        "label": "[CRITICAL] R73 event_count 19 vs typical 0 (z=19.0) at 07:40"
+      },
+      {
+        "timestamp": "2005-11-27T07:40:00Z",
+        "component": "R74",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R74:20051127T0740",
+        "label": "[CRITICAL] R74 event_count 15 vs typical 0 (z=15.0) at 07:40"
+      },
+      {
+        "timestamp": "2005-11-27T07:40:00Z",
+        "component": "R75",
+        "kind": "anomaly",
+        "ref_id": "bgl:rate_spike:R75:20051127T0740",
+        "label": "[CRITICAL] R75 event_count 10 vs typical 0 (z=10.0) at 07:40"
+      },
+      {
+        "timestamp": "2005-11-27T07:40:00Z",
+        "component": "R76",
+        "kind": "anomaly",
+        "ref_id": "bgl:sequence_surprise:R76:20051127T0740",
+        "label": "[CRITICAL] R76 sequence surprise 2.58 vs threshold 1.13 (score=9.1) at 07:40"
+      },
+      {
+        "timestamp": "2005-11-27T07:43:25.927860Z",
+        "component": "R72",
+        "kind": "log",
+        "ref_id": "bgl:4299151",
+        "label": "INFO total of 23 ddr error(s) detected and corrected over 51955 seconds"
+      },
+      {
+        "timestamp": "2005-11-27T07:43:26.371459Z",
+        "component": "R74",
+        "kind": "log",
+        "ref_id": "bgl:4299166",
+        "label": "INFO total of 1 ddr error(s) detected and corrected over 51955 seconds"
+      },
+      {
+        "timestamp": "2005-11-27T07:43:26.677665Z",
+        "component": "R76",
+        "kind": "log",
+        "ref_id": "bgl:4299175",
+        "label": "INFO 5 tree receiver 2 in re-synch state event(s) (dcr 0x019a) detected over 51955 seconds"
+      },
+      {
+        "timestamp": "2005-11-27T07:43:26.948552Z",
+        "component": "R73",
+        "kind": "log",
+        "ref_id": "bgl:4299188",
+        "label": "INFO total of 11 ddr error(s) detected and corrected over 51955 seconds"
+      },
+      {
+        "timestamp": "2005-11-27T07:43:27.207729Z",
+        "component": "R75",
+        "kind": "log",
+        "ref_id": "bgl:4299198",
+        "label": "INFO total of 8 ddr error(s) detected and corrected over 51955 seconds"
+      }
+    ]
+  }
+]

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 440" width="1160" height="440" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>LogPulse overview</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#333" stroke-width="1.6"/>
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#999" stroke-width="1.6"/>
+    </marker>
+    <style>
+      .box { fill: #fff; stroke: #333; stroke-width: 1.3; }
+      .agent { fill: #fff; stroke: #222; stroke-width: 2; }
+      .lead { fill: #EEF3F8; stroke: #2B5A87; stroke-width: 2; }
+      .soft { fill: #fff; stroke: #999; stroke-width: 1.2; stroke-dasharray: 4 3; }
+      .group { fill: #FAFAFA; stroke: #CCC; stroke-width: 1; }
+      .name { font-size: 15px; font-weight: 600; fill: #222; }
+      .sub { font-size: 12.5px; fill: #666; }
+      .lbl { font-size: 12px; fill: #555; }
+      .cap { font-size: 12px; fill: #888; }
+      .line { stroke: #333; stroke-width: 1.3; fill: none; }
+      .grey { stroke: #999; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+    </style>
+  </defs>
+
+  <rect width="1160" height="440" fill="#fff"/>
+
+  <text x="30" y="38" font-size="18" font-weight="600" fill="#222">LogPulse</text>
+  <text x="114" y="38" font-size="14" fill="#888">system overview</text>
+
+  <!-- logs -->
+  <rect x="30" y="170" width="130" height="70" rx="4" class="box"/>
+  <text x="95" y="198" text-anchor="middle" class="name">Logs</text>
+  <text x="95" y="219" text-anchor="middle" class="sub">BGL, OpenStack</text>
+
+  <path d="M160 205 H196" class="line" marker-end="url(#a)"/>
+
+  <!-- data layer -->
+  <rect x="200" y="170" width="150" height="70" rx="4" class="box"/>
+  <text x="275" y="198" text-anchor="middle" class="name">Data layer</text>
+  <text x="275" y="219" text-anchor="middle" class="sub">parse, metrics, store</text>
+
+  <path d="M350 205 H386" class="line" marker-end="url(#a)"/>
+
+  <!-- agents group -->
+  <rect x="390" y="62" width="520" height="330" rx="6" class="group"/>
+  <text x="406" y="86" class="cap">agents (LangGraph)</text>
+
+  <!-- retry loop -->
+  <path d="M815 175 V128 H480 V171" class="grey" marker-end="url(#ag)"/>
+  <text x="647" y="120" text-anchor="middle" class="lbl">not sure yet: look at a wider window</text>
+
+  <rect x="415" y="175" width="130" height="60" rx="4" class="agent"/>
+  <text x="480" y="200" text-anchor="middle" class="name">Sentinel</text>
+  <text x="480" y="220" text-anchor="middle" class="sub">spots anomalies</text>
+
+  <rect x="580" y="175" width="130" height="60" rx="4" class="agent"/>
+  <text x="645" y="200" text-anchor="middle" class="name">Skeptic</text>
+  <text x="645" y="220" text-anchor="middle" class="sub">real or noise?</text>
+
+  <rect x="745" y="175" width="140" height="60" rx="4" class="lead"/>
+  <text x="815" y="200" text-anchor="middle" class="name">Advisor</text>
+  <text x="815" y="220" text-anchor="middle" class="sub">routes, recommends</text>
+
+  <rect x="745" y="305" width="140" height="60" rx="4" class="agent"/>
+  <text x="815" y="330" text-anchor="middle" class="name">Oracle</text>
+  <text x="815" y="350" text-anchor="middle" class="sub">root cause, forecast</text>
+
+  <path d="M545 205 H576" class="line" marker-end="url(#a)"/>
+  <path d="M710 205 H741" class="line" marker-end="url(#a)"/>
+
+  <path d="M795 235 V301" class="line" marker-end="url(#a)"/>
+  <text x="787" y="274" text-anchor="end" class="lbl">confirmed</text>
+  <path d="M835 305 V239" class="line" marker-end="url(#a)"/>
+  <text x="843" y="274" class="lbl">risk</text>
+
+  <!-- gemini -->
+  <rect x="580" y="305" width="130" height="60" rx="4" class="soft"/>
+  <text x="645" y="330" text-anchor="middle" class="name" fill="#555" style="fill:#555">Gemini</text>
+  <text x="645" y="350" text-anchor="middle" class="sub">explains, answers</text>
+  <path d="M645 305 V239" class="grey" marker-end="url(#ag)"/>
+
+  <!-- dashboard -->
+  <path d="M885 196 H956" class="line" marker-end="url(#a)"/>
+  <text x="920" y="188" text-anchor="middle" class="lbl">results</text>
+  <path d="M960 216 H889" class="line" marker-end="url(#a)"/>
+  <text x="924" y="232" text-anchor="middle" class="lbl">questions</text>
+
+  <rect x="960" y="170" width="170" height="70" rx="4" class="box"/>
+  <text x="1045" y="198" text-anchor="middle" class="name">Dashboard</text>
+  <text x="1045" y="219" text-anchor="middle" class="sub">alerts, risk, chat</text>
+
+  <text x="30" y="420" class="cap">Every alert, verdict and prediction links back to the exact log lines it came from.</text>
+</svg>

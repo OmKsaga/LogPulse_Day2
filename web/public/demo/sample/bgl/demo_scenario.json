@@ -1,0 +1,10 @@
+{
+  "dataset": "bgl",
+  "source": "sample",
+  "incident_id": "gt:bgl:R03:20051127T0434",
+  "component": "R03",
+  "incident_start": "2005-11-27T04:34:20.634641Z",
+  "replay_start": "2005-11-27T03:54:20.634641Z",
+  "replay_end": "2005-11-27T04:44:20.634641Z",
+  "reason": "Test-period incident on R03 with confirmed anomalies 10\u201345 min before it started (18 alert lines): a visible precursor to forecast."
+}

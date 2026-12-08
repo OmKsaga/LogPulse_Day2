@@ -1,0 +1,891 @@
+[
+  {
+    "incident_id": "inc:openstack:20170514T2139:0",
+    "dataset": "openstack",
+    "nodes": [
+      {
+        "node_id": "nova-compute",
+        "kind": "component",
+        "label": "nova-compute (root, 1.00)",
+        "component": "nova-compute",
+        "severity": null,
+        "is_root": true
+      },
+      {
+        "node_id": "openstack:latency_spike:nova-compute:20170514T2143",
+        "kind": "anomaly",
+        "label": "latency spike 51 vs 21",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:16757",
+        "kind": "event",
+        "label": "INFO openstack_T20 21:43:42",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:16755",
+        "kind": "event",
+        "label": "INFO openstack_T19 21:43:41",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:latency_spike:nova-compute:20170514T2147",
+        "kind": "anomaly",
+        "label": "latency spike 32 vs 21",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:17298",
+        "kind": "event",
+        "label": "INFO openstack_T7 21:47:55",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:17297",
+        "kind": "event",
+        "label": "INFO openstack_T6 21:47:54",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:latency_spike:nova-compute:20170514T2145",
+        "kind": "anomaly",
+        "label": "latency spike 27 vs 21",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:17057",
+        "kind": "event",
+        "label": "INFO openstack_T22 21:45:54",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:17056",
+        "kind": "event",
+        "label": "INFO openstack_T21 21:45:54",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:sequence_surprise:nova-compute:20170514T2139",
+        "kind": "anomaly",
+        "label": "sequence surprise 2 vs 1",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:16244",
+        "kind": "event",
+        "label": "INFO openstack_T3 21:39:57",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:16220",
+        "kind": "event",
+        "label": "INFO openstack_T23 21:39:44",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:sequence_surprise:nova-compute:20170514T2141",
+        "kind": "anomaly",
+        "label": "sequence surprise 2 vs 1",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:16514",
+        "kind": "event",
+        "label": "INFO openstack_T23 21:41:48",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:16512",
+        "kind": "event",
+        "label": "INFO openstack_T22 21:41:47",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:sequence_surprise:nova-compute:20170514T2153",
+        "kind": "anomaly",
+        "label": "sequence surprise 2 vs 1",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:18130",
+        "kind": "event",
+        "label": "INFO openstack_T3 21:53:57",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:18104",
+        "kind": "event",
+        "label": "INFO openstack_T23 21:53:43",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:sequence_surprise:nova-compute:20170514T2155",
+        "kind": "anomaly",
+        "label": "sequence surprise 2 vs 1",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:18382",
+        "kind": "event",
+        "label": "INFO openstack_T23 21:55:47",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:18380",
+        "kind": "event",
+        "label": "INFO openstack_T22 21:55:47",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:openstack:nova-compute:20170514T2157",
+        "kind": "prediction",
+        "label": "risk 95%, 0\u20138 min",
+        "component": "nova-compute",
+        "severity": "HIGH",
+        "is_root": false
+      }
+    ],
+    "edges": [
+      {
+        "source": "openstack:latency_spike:nova-compute:20170514T2143",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:16757",
+        "target": "openstack:latency_spike:nova-compute:20170514T2143",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:16755",
+        "target": "openstack:latency_spike:nova-compute:20170514T2143",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:latency_spike:nova-compute:20170514T2147",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:17298",
+        "target": "openstack:latency_spike:nova-compute:20170514T2147",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:17297",
+        "target": "openstack:latency_spike:nova-compute:20170514T2147",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:latency_spike:nova-compute:20170514T2145",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:17057",
+        "target": "openstack:latency_spike:nova-compute:20170514T2145",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:17056",
+        "target": "openstack:latency_spike:nova-compute:20170514T2145",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:sequence_surprise:nova-compute:20170514T2139",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:16244",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2139",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:16220",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2139",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:sequence_surprise:nova-compute:20170514T2141",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:16514",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2141",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:16512",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2141",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:sequence_surprise:nova-compute:20170514T2153",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:18130",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2153",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:18104",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2153",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:sequence_surprise:nova-compute:20170514T2155",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:18382",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2155",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:18380",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2155",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:openstack:nova-compute:20170514T2157",
+        "target": "nova-compute",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "incident_id": "inc:openstack:20170514T2101:1",
+    "dataset": "openstack",
+    "nodes": [
+      {
+        "node_id": "nova-compute",
+        "kind": "component",
+        "label": "nova-compute (root, 1.00)",
+        "component": "nova-compute",
+        "severity": null,
+        "is_root": true
+      },
+      {
+        "node_id": "openstack:latency_spike:nova-compute:20170514T2108",
+        "kind": "anomaly",
+        "label": "latency spike 43 vs 21",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:12009",
+        "kind": "event",
+        "label": "INFO openstack_T20 21:08:28",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:12007",
+        "kind": "event",
+        "label": "INFO openstack_T19 21:08:27",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:latency_spike:nova-compute:20170514T2109",
+        "kind": "anomaly",
+        "label": "latency spike 30 vs 21",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:12179",
+        "kind": "event",
+        "label": "INFO openstack_T16 21:09:52",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:12178",
+        "kind": "event",
+        "label": "INFO openstack_T13 21:09:52",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:sequence_surprise:nova-compute:20170514T2106",
+        "kind": "anomaly",
+        "label": "sequence surprise 2 vs 1",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:11829",
+        "kind": "event",
+        "label": "INFO openstack_T3 21:06:58",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:11807",
+        "kind": "event",
+        "label": "INFO openstack_T23 21:06:44",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:sequence_surprise:nova-compute:20170514T2110",
+        "kind": "anomaly",
+        "label": "sequence surprise 2 vs 1",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:12330",
+        "kind": "event",
+        "label": "INFO openstack_T3 21:10:57",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:12308",
+        "kind": "event",
+        "label": "INFO openstack_T23 21:10:43",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:sequence_surprise:nova-compute:20170514T2112",
+        "kind": "anomaly",
+        "label": "sequence surprise 2 vs 1",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:12570",
+        "kind": "event",
+        "label": "INFO openstack_T23 21:12:47",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:12568",
+        "kind": "event",
+        "label": "INFO openstack_T22 21:12:46",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:sequence_surprise:nova-compute:20170514T2101",
+        "kind": "anomaly",
+        "label": "sequence surprise 2 vs 1",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:11134",
+        "kind": "event",
+        "label": "INFO openstack_T22 21:01:51",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:11132",
+        "kind": "event",
+        "label": "INFO openstack_T21 21:01:51",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:openstack:nova-compute:20170514T2157",
+        "kind": "prediction",
+        "label": "risk 95%, 0\u20138 min",
+        "component": "nova-compute",
+        "severity": "HIGH",
+        "is_root": false
+      }
+    ],
+    "edges": [
+      {
+        "source": "openstack:latency_spike:nova-compute:20170514T2108",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:12009",
+        "target": "openstack:latency_spike:nova-compute:20170514T2108",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:12007",
+        "target": "openstack:latency_spike:nova-compute:20170514T2108",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:latency_spike:nova-compute:20170514T2109",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:12179",
+        "target": "openstack:latency_spike:nova-compute:20170514T2109",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:12178",
+        "target": "openstack:latency_spike:nova-compute:20170514T2109",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:sequence_surprise:nova-compute:20170514T2106",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:11829",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2106",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:11807",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2106",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:sequence_surprise:nova-compute:20170514T2110",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:12330",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2110",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:12308",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2110",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:sequence_surprise:nova-compute:20170514T2112",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:12570",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2112",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:12568",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2112",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:sequence_surprise:nova-compute:20170514T2101",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:11134",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2101",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:11132",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2101",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:openstack:nova-compute:20170514T2157",
+        "target": "nova-compute",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "incident_id": "inc:openstack:20170514T2119:2",
+    "dataset": "openstack",
+    "nodes": [
+      {
+        "node_id": "nova-compute",
+        "kind": "component",
+        "label": "nova-compute (root, 1.00)",
+        "component": "nova-compute",
+        "severity": null,
+        "is_root": true
+      },
+      {
+        "node_id": "openstack:sequence_surprise:nova-compute:20170514T2119",
+        "kind": "anomaly",
+        "label": "sequence surprise 2 vs 1",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:13529",
+        "kind": "event",
+        "label": "INFO openstack_T3 21:19:56",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:13504",
+        "kind": "event",
+        "label": "INFO openstack_T23 21:19:42",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:sequence_surprise:nova-compute:20170514T2121",
+        "kind": "anomaly",
+        "label": "sequence surprise 2 vs 1",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:13796",
+        "kind": "event",
+        "label": "INFO openstack_T23 21:21:47",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:13794",
+        "kind": "event",
+        "label": "INFO openstack_T22 21:21:47",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:openstack:nova-compute:20170514T2157",
+        "kind": "prediction",
+        "label": "risk 95%, 0\u20138 min",
+        "component": "nova-compute",
+        "severity": "HIGH",
+        "is_root": false
+      }
+    ],
+    "edges": [
+      {
+        "source": "openstack:sequence_surprise:nova-compute:20170514T2119",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:13529",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2119",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:13504",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2119",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:sequence_surprise:nova-compute:20170514T2121",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:13796",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2121",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:13794",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2121",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:openstack:nova-compute:20170514T2157",
+        "target": "nova-compute",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "incident_id": "inc:openstack:20170514T2128:3",
+    "dataset": "openstack",
+    "nodes": [
+      {
+        "node_id": "nova-compute",
+        "kind": "component",
+        "label": "nova-compute (root, 1.00)",
+        "component": "nova-compute",
+        "severity": null,
+        "is_root": true
+      },
+      {
+        "node_id": "openstack:sequence_surprise:nova-compute:20170514T2128",
+        "kind": "anomaly",
+        "label": "sequence surprise 2 vs 1",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:14767",
+        "kind": "event",
+        "label": "INFO openstack_T3 21:28:58",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:14741",
+        "kind": "event",
+        "label": "INFO openstack_T23 21:28:44",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:sequence_surprise:nova-compute:20170514T2130",
+        "kind": "anomaly",
+        "label": "sequence surprise 2 vs 1",
+        "component": "nova-compute",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:15021",
+        "kind": "event",
+        "label": "INFO openstack_T23 21:30:48",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "openstack:abnormal:15020",
+        "kind": "event",
+        "label": "INFO openstack_T22 21:30:48",
+        "component": "nova-compute",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:openstack:nova-compute:20170514T2157",
+        "kind": "prediction",
+        "label": "risk 95%, 0\u20138 min",
+        "component": "nova-compute",
+        "severity": "HIGH",
+        "is_root": false
+      }
+    ],
+    "edges": [
+      {
+        "source": "openstack:sequence_surprise:nova-compute:20170514T2128",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:14767",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2128",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:14741",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2128",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:sequence_surprise:nova-compute:20170514T2130",
+        "target": "nova-compute",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:15021",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2130",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "openstack:abnormal:15020",
+        "target": "openstack:sequence_surprise:nova-compute:20170514T2130",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:openstack:nova-compute:20170514T2157",
+        "target": "nova-compute",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      }
+    ]
+  }
+]

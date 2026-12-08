@@ -1,8 +1,34 @@
 # Person 1 — Day 2 Plan: Web Dashboard, Replay, Evaluation Scorecard (+ CLI)
 
-**Branch:** `person1` · **You own:** `logpulse/data/` (Day 1, keep), `logpulse/data/replay.py`, `logpulse/data/evaluate.py`, `logpulse/data/chaos.py`, **`dashboard/`** (moved from P4), **`logpulse/cli.py`** + `logpulse/__main__.py`, `tests/data/`, `tests/ui/`, `scripts/p1_*`, `notebooks/p1_*`
+**Branch:** `person1` · **You own:** `logpulse/data/` (Day 1, keep), `logpulse/data/replay.py`, `logpulse/data/evaluate.py`, `logpulse/data/chaos.py`, **`web/`** (React dashboard, replaces the Streamlit `dashboard/`), **`logpulse/cli.py`** + `logpulse/__main__.py`, `tests/data/`, `tests/ui/`, `scripts/p1_*`, `notebooks/p1_*`
 **Changed from Day 1:** you now also own the **web dashboard and the CLI** (the presentation layer). P4 keeps the API you read from. Your Day 1 data-and-evaluation role continues: replay engine, scorecard, demo scenario.
 **Milestone:** M4 (complete multi-agent workflow; anomalies, predicted incident and risk; evidence and recommended actions; simple and intuitive dashboard). **Stretch:** interactive dashboard with service health and risk, evidence graph, NL query box, report view/download.
+
+> ## Stack change: React web app instead of Streamlit
+>
+> The dashboard is now a real web app in **`web/`**, not Streamlit. The phases below still describe *what* each page shows;
+> where they name a `dashboard/...py` file, use the `web/src/...` file from this table instead. Plotly/Streamlit helper
+> signatures in the phases are superseded by the React components listed here.
+>
+> | Streamlit plan | Web app file | What it is |
+> |---|---|---|
+> | `dashboard/app.py`, `state.py` | `web/src/main.tsx`, `web/src/state/scope.tsx`, `web/src/components/Layout.tsx` | Router, sidebar, top bar (dataset · source · Live/Demo toggle · Run agents), global component filter |
+> | `dashboard/api_client.py` | `web/src/api/client.ts`, `hooks.ts`, `types.ts` | Typed client for P4's routes; missing artifact → "Waiting for X, produced by Person N" |
+> | `dashboard/components.py` | `web/src/components/ui.tsx`, `evidence.tsx`, `risk.tsx`, `EvidenceGraphView.tsx` | Cards, pills, gauge, forecast card, TTF chart, evidence list, citation chips, React Flow evidence graph |
+> | `views/overview.py`, `workflow.py` | `web/src/pages/Overview.tsx`, `Workflow.tsx` | KPIs, health grid, anomaly chart; React Flow agent pipeline + route log |
+> | `views/anomalies.py`, `incidents.py` | `web/src/pages/Anomalies.tsx`, `Incidents.tsx` | Skeptic trial view; root cause + evidence graph + timeline |
+> | `views/predictions.py`, `recommendations.py` | `web/src/pages/Predictions.tsx`, `Recommendations.tsx` | Forecast cards, Failure DNA chain, TTF ranges; action cards |
+> | `views/replay.py` | `web/src/pages/Replay.tsx` | Time-travel player, "predicted N minutes early" banner |
+> | `views/ask.py`, `report.py` | `web/src/pages/Ask.tsx`, `Report.tsx` | NL chat; scorecard tiles + markdown report + download |
+> | — | `scripts/p1_make_demo_data.py` → `web/public/demo/{source}/{dataset}/*.json` | Demo fixtures: Day 1 files are real, Day 2 files illustrative (labelled in the UI) until P2–P4 land |
+>
+> **Run locally:** `cd web && npm install && npm run dev` (http://localhost:5173), with `uvicorn logpulse.api.server:app --port 8000`
+> running for Live mode (Vite proxies `/api` → :8000; override with `LOGPULSE_API_URL`). Production: `npm run build` → `web/dist/`.
+>
+> **Asks for Person 4 (API + Docker):**
+> - Serve the built app: mount `web/dist` with FastAPI `StaticFiles(html=True)` at `/` (after the `/api` routes), or a small nginx stage in Docker. Replace the Streamlit service in `docker compose`.
+> - Routes the web app calls that Day 1 lacks: `GET /api/{dataset}/{health|failure_patterns|evidence_graphs|replay|scorecard|demo_scenario|backtest_predictions}?source=`, `GET /api/{dataset}/report?source=` (text/markdown), `POST /api/{dataset}/replay` `{source, incident_id}`. Return 404 when a file does not exist yet; the UI shows a waiting state.
+> - `POST /api/{dataset}/ask` should return `AdvisorAnswer` at D6 (the UI also handles the Day 1 `{agents, reason}` routing reply).
 
 Read first: [person4_plan_day2.md](person4_plan_day2.md) **Phase 1 (Day 2 shared contracts)** and **Phase 2 (API routes)**; [architecture.md](architecture.md) §9.
 
@@ -16,7 +42,7 @@ Read first: [person4_plan_day2.md](person4_plan_day2.md) **Phase 1 (Day 2 shared
 | Replay frames | `replay.json` | `list[ReplayFrame]` (new, D0) |
 | Scorecard | `scorecard.json` | `Scorecard` (new, D0) |
 | Chaos test (stretch) | `chaos.json` | dict |
-| Dashboard | `dashboard/` (Streamlit, reads the API, falls back to files) | — |
+| Dashboard | `web/` (Vite + React + TypeScript; reads the API, or demo fixtures in `web/public/demo/`) | — |
 | CLI | `python -m logpulse …` | — |
 
 | You read | Owner | Arrives |
@@ -107,7 +133,7 @@ def risk_trend_figure(frames: list[ReplayFrame]) -> go.Figure
 
 Colors (one palette everywhere): healthy/DISMISSED green, watch/NEEDS_MORE_EVIDENCE amber, at_risk orange, critical/CONFIRMED red.
 
-Done when: `streamlit run dashboard/app.py` shows 9 pages; each says what it is waiting for.
+Done when: `npm run dev` in `web/` shows 9 pages; each says what it is waiting for (Live) or shows demo data (Demo).
 
 ---
 
@@ -257,7 +283,7 @@ def inject_precursor(events: pd.DataFrame, pattern_steps: list[str], at: datetim
 def run_chaos_test(dataset: str, source: str, n: int = 5, seed: int = 7) -> dict     # writes chaos.json
 ```
 
-`inject_precursor` copies real lines of each step template (new `event_id`s `"{dataset}:chaos:{k}"`) onto a quiet component before `at`. `run_chaos_test` injects the top `n` Failure DNA patterns at random quiet times in the test period, runs P2's `match_patterns` + `predict_failures`, and reports `injected`, `caught` (risk ≥ MEDIUM before `at`) → `Scorecard.chaos_injected/chaos_caught`.
+`inject_precursor` copies real lines of each step template (new `event_id`s `"{dataset}:chaos:{k}"`) onto a quiet component before `at`. `run_chaos_test` injects the top `n` Failure DNA patterns at random quiet times in the test period, runs P2's `match_patterns` + `predict_failures` (a control run without the injected lines at the same moment shows the catch is not luck), and reports `injected`, `caught` (risk ≥ MEDIUM before `at`) → `Scorecard.chaos_injected/chaos_caught`. Quiet = no ground-truth incident on that component from lookback before to horizon after `at`; reading ground truth for this is allowed (evaluation only, never fed to the agents).
 
 Polish: page load < 3 s on sample (cache everything), empty states everywhere, the same component filter across pages, no raw IPs (always `redact_evidence`). `tests/ui/test_api_client.py`: file fallback works with the API down. Run `pytest tests/data tests/ui`, push, post the hash for D8. Then rehearse driving the demo with P4.
 
@@ -269,8 +295,8 @@ Overview (health grid) → Replay: T-40 clear → T-32 spike dismissed (verdict 
 
 ## Day 2 definition of done (Person 1)
 
-- [ ] 9-page dashboard works with the API **and** with files only; `docker compose up` (P4) serves it
+- [ ] 9-page web dashboard works with the API (Live) **and** with demo fixtures (Demo); `npm run build` is clean; `docker compose up` (P4) serves `web/dist`
 - [ ] Shows the full agent workflow, anomalies + verdicts, incidents + root cause + evidence graph, predictions with risk and TTF ranges, recommendations with evidence, Q&A, report download
 - [ ] `demo_scenario.json`, `replay.json`, `scorecard.json` produced; replay shows the early prediction
 - [ ] CLI has `incidents`, `predict`, `recommend`, `replay`, `scorecard`, `report`
-- [ ] Tests green; no leaky columns used outside `evaluate.py` / `select_demo_incident`
+- [ ] Tests green; no leaky columns used outside `evaluate.py` / `select_demo_incident` / `chaos.py` (chaos reads ground-truth incidents only to pick quiet moments to inject into; evaluation, not detection)

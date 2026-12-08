@@ -1,0 +1,4958 @@
+[
+  {
+    "incident_id": "inc:bgl:20051127T0335:0",
+    "dataset": "bgl",
+    "nodes": [
+      {
+        "node_id": "R03",
+        "kind": "component",
+        "label": "R03 (root, 0.76)",
+        "component": "R03",
+        "severity": null,
+        "is_root": true
+      },
+      {
+        "node_id": "R23",
+        "kind": "component",
+        "label": "R23 (0.58)",
+        "component": "R23",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R20",
+        "kind": "component",
+        "label": "R20 (0.58)",
+        "component": "R20",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R06",
+        "kind": "component",
+        "label": "R06",
+        "component": "R06",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R31",
+        "kind": "component",
+        "label": "R31",
+        "component": "R31",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R16",
+        "kind": "component",
+        "label": "R16",
+        "component": "R16",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R26",
+        "kind": "component",
+        "label": "R26",
+        "component": "R26",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R36",
+        "kind": "component",
+        "label": "R36",
+        "component": "R36",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R27",
+        "kind": "component",
+        "label": "R27",
+        "component": "R27",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R33",
+        "kind": "component",
+        "label": "R33",
+        "component": "R33",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R30",
+        "kind": "component",
+        "label": "R30",
+        "component": "R30",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R37",
+        "kind": "component",
+        "label": "R37",
+        "component": "R37",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R22",
+        "kind": "component",
+        "label": "R22",
+        "component": "R22",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R34",
+        "kind": "component",
+        "label": "R34",
+        "component": "R34",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R15",
+        "kind": "component",
+        "label": "R15",
+        "component": "R15",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R24",
+        "kind": "component",
+        "label": "R24",
+        "component": "R24",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R25",
+        "kind": "component",
+        "label": "R25",
+        "component": "R25",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R35",
+        "kind": "component",
+        "label": "R35",
+        "component": "R35",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R21",
+        "kind": "component",
+        "label": "R21",
+        "component": "R21",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R11",
+        "kind": "component",
+        "label": "R11",
+        "component": "R11",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R14",
+        "kind": "component",
+        "label": "R14",
+        "component": "R14",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R07",
+        "kind": "component",
+        "label": "R07",
+        "component": "R07",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R00",
+        "kind": "component",
+        "label": "R00",
+        "component": "R00",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R10",
+        "kind": "component",
+        "label": "R10",
+        "component": "R10",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R01",
+        "kind": "component",
+        "label": "R01",
+        "component": "R01",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R12",
+        "kind": "component",
+        "label": "R12",
+        "component": "R12",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R13",
+        "kind": "component",
+        "label": "R13",
+        "component": "R13",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R04",
+        "kind": "component",
+        "label": "R04",
+        "component": "R04",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R05",
+        "kind": "component",
+        "label": "R05",
+        "component": "R05",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R17",
+        "kind": "component",
+        "label": "R17",
+        "component": "R17",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R02",
+        "kind": "component",
+        "label": "R02",
+        "component": "R02",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R32",
+        "kind": "component",
+        "label": "R32",
+        "component": "R32",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R03:20051127T0335",
+        "kind": "anomaly",
+        "label": "rate spike 139 vs 0",
+        "component": "R03",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296701",
+        "kind": "event",
+        "label": "FATAL bgl_T149 03:38:17",
+        "component": "R03",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296700",
+        "kind": "event",
+        "label": "FATAL bgl_T148 03:38:17",
+        "component": "R03",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R23:20051127T0335",
+        "kind": "anomaly",
+        "label": "rate spike 40 vs 0",
+        "component": "R23",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4297335",
+        "kind": "event",
+        "label": "FATAL bgl_T88 03:39:58",
+        "component": "R23",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4297334",
+        "kind": "event",
+        "label": "FATAL bgl_T88 03:39:58",
+        "component": "R23",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R20:20051127T0335",
+        "kind": "anomaly",
+        "label": "rate spike 38 vs 0",
+        "component": "R20",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4297264",
+        "kind": "event",
+        "label": "FATAL bgl_T88 03:39:47",
+        "component": "R20",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4297243",
+        "kind": "event",
+        "label": "FATAL bgl_T88 03:39:44",
+        "component": "R20",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R06:20051127T0335",
+        "kind": "anomaly",
+        "label": "rate spike 37 vs 0",
+        "component": "R06",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4297141",
+        "kind": "event",
+        "label": "FATAL bgl_T88 03:39:27",
+        "component": "R06",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4297069",
+        "kind": "event",
+        "label": "FATAL bgl_T88 03:39:15",
+        "component": "R06",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R31:20051127T0335",
+        "kind": "anomaly",
+        "label": "rate spike 30 vs 0",
+        "component": "R31",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4297319",
+        "kind": "event",
+        "label": "FATAL bgl_T88 03:39:56",
+        "component": "R31",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4297316",
+        "kind": "event",
+        "label": "FATAL bgl_T88 03:39:55",
+        "component": "R31",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R16:20051127T0335",
+        "kind": "anomaly",
+        "label": "rate spike 27 vs 0",
+        "component": "R16",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4297050",
+        "kind": "event",
+        "label": "FATAL bgl_T88 03:39:12",
+        "component": "R16",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296985",
+        "kind": "event",
+        "label": "FATAL bgl_T88 03:39:01",
+        "component": "R16",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R26:20051127T0335",
+        "kind": "anomaly",
+        "label": "rate spike 27 vs 0",
+        "component": "R26",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4297299",
+        "kind": "event",
+        "label": "FATAL bgl_T88 03:39:53",
+        "component": "R26",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4297298",
+        "kind": "event",
+        "label": "FATAL bgl_T88 03:39:52",
+        "component": "R26",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R36:20051127T0335",
+        "kind": "anomaly",
+        "label": "rate spike 27 vs 0",
+        "component": "R36",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4297313",
+        "kind": "event",
+        "label": "FATAL bgl_T88 03:39:55",
+        "component": "R36",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4297312",
+        "kind": "event",
+        "label": "FATAL bgl_T88 03:39:55",
+        "component": "R36",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R03:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 95%, 0\u20138 min",
+        "component": "R03",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R06:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 84%, 6\u201322 min",
+        "component": "R06",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R20:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 78%, 11\u201332 min",
+        "component": "R20",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R34:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 73%, 21\u201352 min",
+        "component": "R34",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R16:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 70%, 17\u201344 min",
+        "component": "R16",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R31:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 67%, 20\u201352 min",
+        "component": "R31",
+        "severity": "HIGH",
+        "is_root": false
+      }
+    ],
+    "edges": [
+      {
+        "source": "R03",
+        "target": "R23",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R23",
+        "target": "R20",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R20",
+        "target": "R06",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R06",
+        "target": "R31",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R31",
+        "target": "R16",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R16",
+        "target": "R26",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R26",
+        "target": "R36",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R36",
+        "target": "R27",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R27",
+        "target": "R33",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R33",
+        "target": "R30",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R30",
+        "target": "R37",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R37",
+        "target": "R22",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R22",
+        "target": "R34",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R34",
+        "target": "R15",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R15",
+        "target": "R24",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R24",
+        "target": "R25",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R25",
+        "target": "R35",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R35",
+        "target": "R21",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R21",
+        "target": "R11",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R11",
+        "target": "R14",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R14",
+        "target": "R07",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R07",
+        "target": "R00",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R00",
+        "target": "R10",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R10",
+        "target": "R01",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R01",
+        "target": "R12",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R12",
+        "target": "R13",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R13",
+        "target": "R04",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R04",
+        "target": "R05",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R05",
+        "target": "R17",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R17",
+        "target": "R02",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R02",
+        "target": "R32",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "bgl:rate_spike:R03:20051127T0335",
+        "target": "R03",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296701",
+        "target": "bgl:rate_spike:R03:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296700",
+        "target": "bgl:rate_spike:R03:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R23:20051127T0335",
+        "target": "R23",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4297335",
+        "target": "bgl:rate_spike:R23:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4297334",
+        "target": "bgl:rate_spike:R23:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R20:20051127T0335",
+        "target": "R20",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4297264",
+        "target": "bgl:rate_spike:R20:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4297243",
+        "target": "bgl:rate_spike:R20:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R06:20051127T0335",
+        "target": "R06",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4297141",
+        "target": "bgl:rate_spike:R06:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4297069",
+        "target": "bgl:rate_spike:R06:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R31:20051127T0335",
+        "target": "R31",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4297319",
+        "target": "bgl:rate_spike:R31:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4297316",
+        "target": "bgl:rate_spike:R31:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R16:20051127T0335",
+        "target": "R16",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4297050",
+        "target": "bgl:rate_spike:R16:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296985",
+        "target": "bgl:rate_spike:R16:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R26:20051127T0335",
+        "target": "R26",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4297299",
+        "target": "bgl:rate_spike:R26:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4297298",
+        "target": "bgl:rate_spike:R26:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R36:20051127T0335",
+        "target": "R36",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4297313",
+        "target": "bgl:rate_spike:R36:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4297312",
+        "target": "bgl:rate_spike:R36:20051127T0335",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R03:20051127T2350",
+        "target": "R03",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R06:20051127T2350",
+        "target": "R06",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R20:20051127T2350",
+        "target": "R20",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R34:20051127T2350",
+        "target": "R34",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R16:20051127T2350",
+        "target": "R16",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R31:20051127T2350",
+        "target": "R31",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "incident_id": "inc:bgl:20051127T0430:1",
+    "dataset": "bgl",
+    "nodes": [
+      {
+        "node_id": "R03",
+        "kind": "component",
+        "label": "R03 (root, 0.76)",
+        "component": "R03",
+        "severity": null,
+        "is_root": true
+      },
+      {
+        "node_id": "R20",
+        "kind": "component",
+        "label": "R20",
+        "component": "R20",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R06",
+        "kind": "component",
+        "label": "R06 (0.58)",
+        "component": "R06",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R26",
+        "kind": "component",
+        "label": "R26",
+        "component": "R26",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R16",
+        "kind": "component",
+        "label": "R16 (0.58)",
+        "component": "R16",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R36",
+        "kind": "component",
+        "label": "R36",
+        "component": "R36",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R27",
+        "kind": "component",
+        "label": "R27",
+        "component": "R27",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R31",
+        "kind": "component",
+        "label": "R31",
+        "component": "R31",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R35",
+        "kind": "component",
+        "label": "R35",
+        "component": "R35",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R24",
+        "kind": "component",
+        "label": "R24",
+        "component": "R24",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R30",
+        "kind": "component",
+        "label": "R30",
+        "component": "R30",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R34",
+        "kind": "component",
+        "label": "R34",
+        "component": "R34",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R23",
+        "kind": "component",
+        "label": "R23",
+        "component": "R23",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R13",
+        "kind": "component",
+        "label": "R13",
+        "component": "R13",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R00",
+        "kind": "component",
+        "label": "R00",
+        "component": "R00",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R01",
+        "kind": "component",
+        "label": "R01",
+        "component": "R01",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R02",
+        "kind": "component",
+        "label": "R02",
+        "component": "R02",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R04",
+        "kind": "component",
+        "label": "R04",
+        "component": "R04",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R05",
+        "kind": "component",
+        "label": "R05",
+        "component": "R05",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R07",
+        "kind": "component",
+        "label": "R07",
+        "component": "R07",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R10",
+        "kind": "component",
+        "label": "R10",
+        "component": "R10",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R11",
+        "kind": "component",
+        "label": "R11",
+        "component": "R11",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R12",
+        "kind": "component",
+        "label": "R12",
+        "component": "R12",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R14",
+        "kind": "component",
+        "label": "R14",
+        "component": "R14",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R15",
+        "kind": "component",
+        "label": "R15",
+        "component": "R15",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R17",
+        "kind": "component",
+        "label": "R17",
+        "component": "R17",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R21",
+        "kind": "component",
+        "label": "R21",
+        "component": "R21",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R32",
+        "kind": "component",
+        "label": "R32",
+        "component": "R32",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R37",
+        "kind": "component",
+        "label": "R37",
+        "component": "R37",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R25",
+        "kind": "component",
+        "label": "R25",
+        "component": "R25",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R22",
+        "kind": "component",
+        "label": "R22",
+        "component": "R22",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R33",
+        "kind": "component",
+        "label": "R33",
+        "component": "R33",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R03:20051127T0430",
+        "kind": "anomaly",
+        "label": "rate spike 120 vs 0",
+        "component": "R03",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4297974",
+        "kind": "event",
+        "label": "FATAL bgl_T63 04:34:38",
+        "component": "R03",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4297973",
+        "kind": "event",
+        "label": "FATAL bgl_T212 04:34:37",
+        "component": "R03",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R23:20051127T0435",
+        "kind": "anomaly",
+        "label": "rate spike 48 vs 0",
+        "component": "R23",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299046",
+        "kind": "event",
+        "label": "FATAL bgl_T88 04:37:37",
+        "component": "R23",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299042",
+        "kind": "event",
+        "label": "FATAL bgl_T88 04:37:36",
+        "component": "R23",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R03:20051127T0435",
+        "kind": "anomaly",
+        "label": "rate spike 37 vs 0",
+        "component": "R03",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4298979",
+        "kind": "event",
+        "label": "FATAL bgl_T88 04:37:24",
+        "component": "R03",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4298970",
+        "kind": "event",
+        "label": "FATAL bgl_T88 04:37:22",
+        "component": "R03",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R06:20051127T0435",
+        "kind": "anomaly",
+        "label": "rate spike 35 vs 0",
+        "component": "R06",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299075",
+        "kind": "event",
+        "label": "FATAL bgl_T88 04:37:44",
+        "component": "R06",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299009",
+        "kind": "event",
+        "label": "FATAL bgl_T88 04:37:29",
+        "component": "R06",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R13:20051127T0435",
+        "kind": "anomaly",
+        "label": "rate spike 35 vs 0",
+        "component": "R13",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299081",
+        "kind": "event",
+        "label": "FATAL bgl_T88 04:37:45",
+        "component": "R13",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299078",
+        "kind": "event",
+        "label": "FATAL bgl_T88 04:37:45",
+        "component": "R13",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R00:20051127T0435",
+        "kind": "anomaly",
+        "label": "rate spike 32 vs 0",
+        "component": "R00",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299067",
+        "kind": "event",
+        "label": "FATAL bgl_T88 04:37:42",
+        "component": "R00",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4298972",
+        "kind": "event",
+        "label": "FATAL bgl_T88 04:37:22",
+        "component": "R00",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R01:20051127T0435",
+        "kind": "anomaly",
+        "label": "rate spike 32 vs 0",
+        "component": "R01",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299069",
+        "kind": "event",
+        "label": "FATAL bgl_T88 04:37:42",
+        "component": "R01",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299000",
+        "kind": "event",
+        "label": "FATAL bgl_T88 04:37:27",
+        "component": "R01",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R02:20051127T0435",
+        "kind": "anomaly",
+        "label": "rate spike 32 vs 0",
+        "component": "R02",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299066",
+        "kind": "event",
+        "label": "FATAL bgl_T88 04:37:42",
+        "component": "R02",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299064",
+        "kind": "event",
+        "label": "FATAL bgl_T88 04:37:41",
+        "component": "R02",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R03:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 95%, 0\u20138 min",
+        "component": "R03",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R06:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 84%, 6\u201322 min",
+        "component": "R06",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R20:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 78%, 11\u201332 min",
+        "component": "R20",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R34:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 73%, 21\u201352 min",
+        "component": "R34",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R16:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 70%, 17\u201344 min",
+        "component": "R16",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R31:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 67%, 20\u201352 min",
+        "component": "R31",
+        "severity": "HIGH",
+        "is_root": false
+      }
+    ],
+    "edges": [
+      {
+        "source": "R03",
+        "target": "R20",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R20",
+        "target": "R06",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R06",
+        "target": "R26",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R26",
+        "target": "R16",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R16",
+        "target": "R36",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R36",
+        "target": "R27",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R27",
+        "target": "R31",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R31",
+        "target": "R35",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R35",
+        "target": "R24",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R24",
+        "target": "R30",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R30",
+        "target": "R34",
+        "kind": "correlates",
+        "weight": 0.65,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R34",
+        "target": "R23",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 5 min"
+      },
+      {
+        "source": "R23",
+        "target": "R13",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R13",
+        "target": "R00",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R00",
+        "target": "R01",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R01",
+        "target": "R02",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R02",
+        "target": "R04",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R04",
+        "target": "R05",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R05",
+        "target": "R07",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R07",
+        "target": "R10",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R10",
+        "target": "R11",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R11",
+        "target": "R12",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R12",
+        "target": "R14",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R14",
+        "target": "R15",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R15",
+        "target": "R17",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R17",
+        "target": "R21",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R21",
+        "target": "R32",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R32",
+        "target": "R37",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R37",
+        "target": "R25",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R25",
+        "target": "R22",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R22",
+        "target": "R33",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "bgl:rate_spike:R03:20051127T0430",
+        "target": "R03",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4297974",
+        "target": "bgl:rate_spike:R03:20051127T0430",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4297973",
+        "target": "bgl:rate_spike:R03:20051127T0430",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R23:20051127T0435",
+        "target": "R23",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299046",
+        "target": "bgl:rate_spike:R23:20051127T0435",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299042",
+        "target": "bgl:rate_spike:R23:20051127T0435",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R03:20051127T0435",
+        "target": "R03",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4298979",
+        "target": "bgl:rate_spike:R03:20051127T0435",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4298970",
+        "target": "bgl:rate_spike:R03:20051127T0435",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R06:20051127T0435",
+        "target": "R06",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299075",
+        "target": "bgl:rate_spike:R06:20051127T0435",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299009",
+        "target": "bgl:rate_spike:R06:20051127T0435",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R13:20051127T0435",
+        "target": "R13",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299081",
+        "target": "bgl:rate_spike:R13:20051127T0435",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299078",
+        "target": "bgl:rate_spike:R13:20051127T0435",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R00:20051127T0435",
+        "target": "R00",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299067",
+        "target": "bgl:rate_spike:R00:20051127T0435",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4298972",
+        "target": "bgl:rate_spike:R00:20051127T0435",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R01:20051127T0435",
+        "target": "R01",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299069",
+        "target": "bgl:rate_spike:R01:20051127T0435",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299000",
+        "target": "bgl:rate_spike:R01:20051127T0435",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R02:20051127T0435",
+        "target": "R02",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299066",
+        "target": "bgl:rate_spike:R02:20051127T0435",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299064",
+        "target": "bgl:rate_spike:R02:20051127T0435",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R03:20051127T2350",
+        "target": "R03",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R06:20051127T2350",
+        "target": "R06",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R20:20051127T2350",
+        "target": "R20",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R34:20051127T2350",
+        "target": "R34",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R16:20051127T2350",
+        "target": "R16",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R31:20051127T2350",
+        "target": "R31",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "incident_id": "inc:bgl:20051127T0035:2",
+    "dataset": "bgl",
+    "nodes": [
+      {
+        "node_id": "R03",
+        "kind": "component",
+        "label": "R03 (root, 0.77)",
+        "component": "R03",
+        "severity": null,
+        "is_root": true
+      },
+      {
+        "node_id": "R06",
+        "kind": "component",
+        "label": "R06 (0.34)",
+        "component": "R06",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R23",
+        "kind": "component",
+        "label": "R23 (0.31)",
+        "component": "R23",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R20",
+        "kind": "component",
+        "label": "R20",
+        "component": "R20",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R16",
+        "kind": "component",
+        "label": "R16",
+        "component": "R16",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R34",
+        "kind": "component",
+        "label": "R34",
+        "component": "R34",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R01",
+        "kind": "component",
+        "label": "R01",
+        "component": "R01",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R11",
+        "kind": "component",
+        "label": "R11",
+        "component": "R11",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R14",
+        "kind": "component",
+        "label": "R14",
+        "component": "R14",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R31",
+        "kind": "component",
+        "label": "R31",
+        "component": "R31",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R05",
+        "kind": "component",
+        "label": "R05",
+        "component": "R05",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R10",
+        "kind": "component",
+        "label": "R10",
+        "component": "R10",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R13",
+        "kind": "component",
+        "label": "R13",
+        "component": "R13",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R17",
+        "kind": "component",
+        "label": "R17",
+        "component": "R17",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R25",
+        "kind": "component",
+        "label": "R25",
+        "component": "R25",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R35",
+        "kind": "component",
+        "label": "R35",
+        "component": "R35",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R00",
+        "kind": "component",
+        "label": "R00",
+        "component": "R00",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R02",
+        "kind": "component",
+        "label": "R02",
+        "component": "R02",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R04",
+        "kind": "component",
+        "label": "R04",
+        "component": "R04",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R07",
+        "kind": "component",
+        "label": "R07",
+        "component": "R07",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R12",
+        "kind": "component",
+        "label": "R12",
+        "component": "R12",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R15",
+        "kind": "component",
+        "label": "R15",
+        "component": "R15",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R21",
+        "kind": "component",
+        "label": "R21",
+        "component": "R21",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R22",
+        "kind": "component",
+        "label": "R22",
+        "component": "R22",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R24",
+        "kind": "component",
+        "label": "R24",
+        "component": "R24",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R26",
+        "kind": "component",
+        "label": "R26",
+        "component": "R26",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R27",
+        "kind": "component",
+        "label": "R27",
+        "component": "R27",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R30",
+        "kind": "component",
+        "label": "R30",
+        "component": "R30",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R32",
+        "kind": "component",
+        "label": "R32",
+        "component": "R32",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R33",
+        "kind": "component",
+        "label": "R33",
+        "component": "R33",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R36",
+        "kind": "component",
+        "label": "R36",
+        "component": "R36",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R37",
+        "kind": "component",
+        "label": "R37",
+        "component": "R37",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R03:20051127T0040",
+        "kind": "anomaly",
+        "label": "rate spike 109 vs 0",
+        "component": "R03",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295399",
+        "kind": "event",
+        "label": "FATAL bgl_T88 00:43:31",
+        "component": "R03",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295370",
+        "kind": "event",
+        "label": "FATAL bgl_T88 00:43:20",
+        "component": "R03",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R06:20051127T0040",
+        "kind": "anomaly",
+        "label": "rate spike 79 vs 0",
+        "component": "R06",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295402",
+        "kind": "event",
+        "label": "FATAL bgl_T88 00:43:33",
+        "component": "R06",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295382",
+        "kind": "event",
+        "label": "FATAL bgl_T88 00:43:24",
+        "component": "R06",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R03:20051127T0035",
+        "kind": "anomaly",
+        "label": "rate spike 66 vs 0",
+        "component": "R03",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4294125",
+        "kind": "event",
+        "label": "FATAL bgl_T122 00:39:59",
+        "component": "R03",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4294124",
+        "kind": "event",
+        "label": "FATAL bgl_T121 00:39:59",
+        "component": "R03",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R23:20051127T0040",
+        "kind": "anomaly",
+        "label": "rate spike 66 vs 0",
+        "component": "R23",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295352",
+        "kind": "event",
+        "label": "FATAL bgl_T88 00:43:15",
+        "component": "R23",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295171",
+        "kind": "event",
+        "label": "FATAL bgl_T88 00:42:41",
+        "component": "R23",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R20:20051127T0040",
+        "kind": "anomaly",
+        "label": "rate spike 57 vs 0",
+        "component": "R20",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295336",
+        "kind": "event",
+        "label": "FATAL bgl_T88 00:43:10",
+        "component": "R20",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295093",
+        "kind": "event",
+        "label": "FATAL bgl_T88 00:42:27",
+        "component": "R20",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R16:20051127T0040",
+        "kind": "anomaly",
+        "label": "rate spike 51 vs 0",
+        "component": "R16",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295392",
+        "kind": "event",
+        "label": "FATAL bgl_T88 00:43:29",
+        "component": "R16",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295368",
+        "kind": "event",
+        "label": "FATAL bgl_T88 00:43:19",
+        "component": "R16",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R34:20051127T0040",
+        "kind": "anomaly",
+        "label": "rate spike 46 vs 0",
+        "component": "R34",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295386",
+        "kind": "event",
+        "label": "FATAL bgl_T88 00:43:27",
+        "component": "R34",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295345",
+        "kind": "event",
+        "label": "FATAL bgl_T88 00:43:12",
+        "component": "R34",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R01:20051127T0040",
+        "kind": "anomaly",
+        "label": "rate spike 40 vs 0",
+        "component": "R01",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295398",
+        "kind": "event",
+        "label": "FATAL bgl_T88 00:43:31",
+        "component": "R01",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295377",
+        "kind": "event",
+        "label": "FATAL bgl_T88 00:43:22",
+        "component": "R01",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R03:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 95%, 0\u20138 min",
+        "component": "R03",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R06:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 84%, 6\u201322 min",
+        "component": "R06",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R20:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 78%, 11\u201332 min",
+        "component": "R20",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R34:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 73%, 21\u201352 min",
+        "component": "R34",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R16:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 70%, 17\u201344 min",
+        "component": "R16",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R31:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 67%, 20\u201352 min",
+        "component": "R31",
+        "severity": "HIGH",
+        "is_root": false
+      }
+    ],
+    "edges": [
+      {
+        "source": "R03",
+        "target": "R06",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 5 min"
+      },
+      {
+        "source": "R06",
+        "target": "R23",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R23",
+        "target": "R20",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R20",
+        "target": "R16",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R16",
+        "target": "R34",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R34",
+        "target": "R01",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R01",
+        "target": "R11",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R11",
+        "target": "R14",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R14",
+        "target": "R31",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R31",
+        "target": "R05",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R05",
+        "target": "R10",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R10",
+        "target": "R13",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R13",
+        "target": "R17",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R17",
+        "target": "R25",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R25",
+        "target": "R35",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R35",
+        "target": "R00",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R00",
+        "target": "R02",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R02",
+        "target": "R04",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R04",
+        "target": "R07",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R07",
+        "target": "R12",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R12",
+        "target": "R15",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R15",
+        "target": "R21",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R21",
+        "target": "R22",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R22",
+        "target": "R24",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R24",
+        "target": "R26",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R26",
+        "target": "R27",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R27",
+        "target": "R30",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R30",
+        "target": "R32",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R32",
+        "target": "R33",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R33",
+        "target": "R36",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R36",
+        "target": "R37",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "bgl:rate_spike:R03:20051127T0040",
+        "target": "R03",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295399",
+        "target": "bgl:rate_spike:R03:20051127T0040",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295370",
+        "target": "bgl:rate_spike:R03:20051127T0040",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R06:20051127T0040",
+        "target": "R06",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295402",
+        "target": "bgl:rate_spike:R06:20051127T0040",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295382",
+        "target": "bgl:rate_spike:R06:20051127T0040",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R03:20051127T0035",
+        "target": "R03",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4294125",
+        "target": "bgl:rate_spike:R03:20051127T0035",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4294124",
+        "target": "bgl:rate_spike:R03:20051127T0035",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R23:20051127T0040",
+        "target": "R23",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295352",
+        "target": "bgl:rate_spike:R23:20051127T0040",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295171",
+        "target": "bgl:rate_spike:R23:20051127T0040",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R20:20051127T0040",
+        "target": "R20",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295336",
+        "target": "bgl:rate_spike:R20:20051127T0040",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295093",
+        "target": "bgl:rate_spike:R20:20051127T0040",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R16:20051127T0040",
+        "target": "R16",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295392",
+        "target": "bgl:rate_spike:R16:20051127T0040",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295368",
+        "target": "bgl:rate_spike:R16:20051127T0040",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R34:20051127T0040",
+        "target": "R34",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295386",
+        "target": "bgl:rate_spike:R34:20051127T0040",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295345",
+        "target": "bgl:rate_spike:R34:20051127T0040",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R01:20051127T0040",
+        "target": "R01",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295398",
+        "target": "bgl:rate_spike:R01:20051127T0040",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295377",
+        "target": "bgl:rate_spike:R01:20051127T0040",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R03:20051127T2350",
+        "target": "R03",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R06:20051127T2350",
+        "target": "R06",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R20:20051127T2350",
+        "target": "R20",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R34:20051127T2350",
+        "target": "R34",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R16:20051127T2350",
+        "target": "R16",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R31:20051127T2350",
+        "target": "R31",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "incident_id": "inc:bgl:20051127T0250:3",
+    "dataset": "bgl",
+    "nodes": [
+      {
+        "node_id": "R03",
+        "kind": "component",
+        "label": "R03 (root, 0.76)",
+        "component": "R03",
+        "severity": null,
+        "is_root": true
+      },
+      {
+        "node_id": "R06",
+        "kind": "component",
+        "label": "R06 (0.57)",
+        "component": "R06",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R16",
+        "kind": "component",
+        "label": "R16 (0.57)",
+        "component": "R16",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R20",
+        "kind": "component",
+        "label": "R20",
+        "component": "R20",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R23",
+        "kind": "component",
+        "label": "R23",
+        "component": "R23",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R07",
+        "kind": "component",
+        "label": "R07",
+        "component": "R07",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R13",
+        "kind": "component",
+        "label": "R13",
+        "component": "R13",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R14",
+        "kind": "component",
+        "label": "R14",
+        "component": "R14",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R30",
+        "kind": "component",
+        "label": "R30",
+        "component": "R30",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R31",
+        "kind": "component",
+        "label": "R31",
+        "component": "R31",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R35",
+        "kind": "component",
+        "label": "R35",
+        "component": "R35",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R36",
+        "kind": "component",
+        "label": "R36",
+        "component": "R36",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R00",
+        "kind": "component",
+        "label": "R00",
+        "component": "R00",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R01",
+        "kind": "component",
+        "label": "R01",
+        "component": "R01",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R02",
+        "kind": "component",
+        "label": "R02",
+        "component": "R02",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R04",
+        "kind": "component",
+        "label": "R04",
+        "component": "R04",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R05",
+        "kind": "component",
+        "label": "R05",
+        "component": "R05",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R10",
+        "kind": "component",
+        "label": "R10",
+        "component": "R10",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R11",
+        "kind": "component",
+        "label": "R11",
+        "component": "R11",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R12",
+        "kind": "component",
+        "label": "R12",
+        "component": "R12",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R15",
+        "kind": "component",
+        "label": "R15",
+        "component": "R15",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R17",
+        "kind": "component",
+        "label": "R17",
+        "component": "R17",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R21",
+        "kind": "component",
+        "label": "R21",
+        "component": "R21",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R22",
+        "kind": "component",
+        "label": "R22",
+        "component": "R22",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R24",
+        "kind": "component",
+        "label": "R24",
+        "component": "R24",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R25",
+        "kind": "component",
+        "label": "R25",
+        "component": "R25",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R26",
+        "kind": "component",
+        "label": "R26",
+        "component": "R26",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R27",
+        "kind": "component",
+        "label": "R27",
+        "component": "R27",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R32",
+        "kind": "component",
+        "label": "R32",
+        "component": "R32",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R33",
+        "kind": "component",
+        "label": "R33",
+        "component": "R33",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R34",
+        "kind": "component",
+        "label": "R34",
+        "component": "R34",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R37",
+        "kind": "component",
+        "label": "R37",
+        "component": "R37",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R03:20051127T0250",
+        "kind": "anomaly",
+        "label": "rate spike 155 vs 0",
+        "component": "R03",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295527",
+        "kind": "event",
+        "label": "FATAL bgl_T208 02:50:41",
+        "component": "R03",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4295526",
+        "kind": "event",
+        "label": "FATAL bgl_T207 02:50:40",
+        "component": "R03",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R06:20051127T0250",
+        "kind": "anomaly",
+        "label": "rate spike 38 vs 0",
+        "component": "R06",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296600",
+        "kind": "event",
+        "label": "FATAL bgl_T88 02:53:45",
+        "component": "R06",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296553",
+        "kind": "event",
+        "label": "FATAL bgl_T88 02:53:32",
+        "component": "R06",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R16:20051127T0250",
+        "kind": "anomaly",
+        "label": "rate spike 38 vs 0",
+        "component": "R16",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296495",
+        "kind": "event",
+        "label": "FATAL bgl_T88 02:53:22",
+        "component": "R16",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296481",
+        "kind": "event",
+        "label": "FATAL bgl_T88 02:53:19",
+        "component": "R16",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R20:20051127T0250",
+        "kind": "anomaly",
+        "label": "rate spike 38 vs 0",
+        "component": "R20",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296442",
+        "kind": "event",
+        "label": "FATAL bgl_T88 02:53:12",
+        "component": "R20",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296417",
+        "kind": "event",
+        "label": "FATAL bgl_T88 02:53:07",
+        "component": "R20",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R23:20051127T0250",
+        "kind": "anomaly",
+        "label": "rate spike 36 vs 0",
+        "component": "R23",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296575",
+        "kind": "event",
+        "label": "FATAL bgl_T88 02:53:38",
+        "component": "R23",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296567",
+        "kind": "event",
+        "label": "FATAL bgl_T88 02:53:37",
+        "component": "R23",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R07:20051127T0250",
+        "kind": "anomaly",
+        "label": "rate spike 35 vs 0",
+        "component": "R07",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296596",
+        "kind": "event",
+        "label": "FATAL bgl_T88 02:53:44",
+        "component": "R07",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296580",
+        "kind": "event",
+        "label": "FATAL bgl_T88 02:53:40",
+        "component": "R07",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R13:20051127T0250",
+        "kind": "anomaly",
+        "label": "rate spike 35 vs 0",
+        "component": "R13",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296602",
+        "kind": "event",
+        "label": "FATAL bgl_T88 02:53:45",
+        "component": "R13",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296601",
+        "kind": "event",
+        "label": "FATAL bgl_T88 02:53:45",
+        "component": "R13",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R14:20051127T0250",
+        "kind": "anomaly",
+        "label": "rate spike 35 vs 0",
+        "component": "R14",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296582",
+        "kind": "event",
+        "label": "FATAL bgl_T88 02:53:41",
+        "component": "R14",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4296581",
+        "kind": "event",
+        "label": "FATAL bgl_T88 02:53:40",
+        "component": "R14",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R03:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 95%, 0\u20138 min",
+        "component": "R03",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R06:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 84%, 6\u201322 min",
+        "component": "R06",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R20:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 78%, 11\u201332 min",
+        "component": "R20",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R34:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 73%, 21\u201352 min",
+        "component": "R34",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R16:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 70%, 17\u201344 min",
+        "component": "R16",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R31:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 67%, 20\u201352 min",
+        "component": "R31",
+        "severity": "HIGH",
+        "is_root": false
+      }
+    ],
+    "edges": [
+      {
+        "source": "R03",
+        "target": "R06",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R06",
+        "target": "R16",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R16",
+        "target": "R20",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R20",
+        "target": "R23",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R23",
+        "target": "R07",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R07",
+        "target": "R13",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R13",
+        "target": "R14",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R14",
+        "target": "R30",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R30",
+        "target": "R31",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R31",
+        "target": "R35",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R35",
+        "target": "R36",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R36",
+        "target": "R00",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R00",
+        "target": "R01",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R01",
+        "target": "R02",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R02",
+        "target": "R04",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R04",
+        "target": "R05",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R05",
+        "target": "R10",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R10",
+        "target": "R11",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R11",
+        "target": "R12",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R12",
+        "target": "R15",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R15",
+        "target": "R17",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R17",
+        "target": "R21",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R21",
+        "target": "R22",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R22",
+        "target": "R24",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R24",
+        "target": "R25",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R25",
+        "target": "R26",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R26",
+        "target": "R27",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R27",
+        "target": "R32",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R32",
+        "target": "R33",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R33",
+        "target": "R34",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R34",
+        "target": "R37",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "bgl:rate_spike:R03:20051127T0250",
+        "target": "R03",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295527",
+        "target": "bgl:rate_spike:R03:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4295526",
+        "target": "bgl:rate_spike:R03:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R06:20051127T0250",
+        "target": "R06",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296600",
+        "target": "bgl:rate_spike:R06:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296553",
+        "target": "bgl:rate_spike:R06:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R16:20051127T0250",
+        "target": "R16",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296495",
+        "target": "bgl:rate_spike:R16:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296481",
+        "target": "bgl:rate_spike:R16:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R20:20051127T0250",
+        "target": "R20",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296442",
+        "target": "bgl:rate_spike:R20:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296417",
+        "target": "bgl:rate_spike:R20:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R23:20051127T0250",
+        "target": "R23",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296575",
+        "target": "bgl:rate_spike:R23:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296567",
+        "target": "bgl:rate_spike:R23:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R07:20051127T0250",
+        "target": "R07",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296596",
+        "target": "bgl:rate_spike:R07:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296580",
+        "target": "bgl:rate_spike:R07:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R13:20051127T0250",
+        "target": "R13",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296602",
+        "target": "bgl:rate_spike:R13:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296601",
+        "target": "bgl:rate_spike:R13:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R14:20051127T0250",
+        "target": "R14",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296582",
+        "target": "bgl:rate_spike:R14:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4296581",
+        "target": "bgl:rate_spike:R14:20051127T0250",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R03:20051127T2350",
+        "target": "R03",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R06:20051127T2350",
+        "target": "R06",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R20:20051127T2350",
+        "target": "R20",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R34:20051127T2350",
+        "target": "R34",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R16:20051127T2350",
+        "target": "R16",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R31:20051127T2350",
+        "target": "R31",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "incident_id": "inc:bgl:20051127T2345:4",
+    "dataset": "bgl",
+    "nodes": [
+      {
+        "node_id": "R03",
+        "kind": "component",
+        "label": "R03 (root, 0.76)",
+        "component": "R03",
+        "severity": null,
+        "is_root": true
+      },
+      {
+        "node_id": "R32",
+        "kind": "component",
+        "label": "R32 (0.57)",
+        "component": "R32",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R02",
+        "kind": "component",
+        "label": "R02 (0.56)",
+        "component": "R02",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R06",
+        "kind": "component",
+        "label": "R06",
+        "component": "R06",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R30",
+        "kind": "component",
+        "label": "R30",
+        "component": "R30",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R00",
+        "kind": "component",
+        "label": "R00",
+        "component": "R00",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R01",
+        "kind": "component",
+        "label": "R01",
+        "component": "R01",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R04",
+        "kind": "component",
+        "label": "R04",
+        "component": "R04",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R05",
+        "kind": "component",
+        "label": "R05",
+        "component": "R05",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R07",
+        "kind": "component",
+        "label": "R07",
+        "component": "R07",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R10",
+        "kind": "component",
+        "label": "R10",
+        "component": "R10",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R11",
+        "kind": "component",
+        "label": "R11",
+        "component": "R11",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R12",
+        "kind": "component",
+        "label": "R12",
+        "component": "R12",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R13",
+        "kind": "component",
+        "label": "R13",
+        "component": "R13",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R14",
+        "kind": "component",
+        "label": "R14",
+        "component": "R14",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R15",
+        "kind": "component",
+        "label": "R15",
+        "component": "R15",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R16",
+        "kind": "component",
+        "label": "R16",
+        "component": "R16",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R17",
+        "kind": "component",
+        "label": "R17",
+        "component": "R17",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R20",
+        "kind": "component",
+        "label": "R20",
+        "component": "R20",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R21",
+        "kind": "component",
+        "label": "R21",
+        "component": "R21",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R23",
+        "kind": "component",
+        "label": "R23",
+        "component": "R23",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R24",
+        "kind": "component",
+        "label": "R24",
+        "component": "R24",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R25",
+        "kind": "component",
+        "label": "R25",
+        "component": "R25",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R26",
+        "kind": "component",
+        "label": "R26",
+        "component": "R26",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R27",
+        "kind": "component",
+        "label": "R27",
+        "component": "R27",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R31",
+        "kind": "component",
+        "label": "R31",
+        "component": "R31",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R33",
+        "kind": "component",
+        "label": "R33",
+        "component": "R33",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R34",
+        "kind": "component",
+        "label": "R34",
+        "component": "R34",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R35",
+        "kind": "component",
+        "label": "R35",
+        "component": "R35",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R36",
+        "kind": "component",
+        "label": "R36",
+        "component": "R36",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R37",
+        "kind": "component",
+        "label": "R37",
+        "component": "R37",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R22",
+        "kind": "component",
+        "label": "R22",
+        "component": "R22",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R03:20051127T2345",
+        "kind": "anomaly",
+        "label": "rate spike 152 vs 0",
+        "component": "R03",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299479",
+        "kind": "event",
+        "label": "FATAL bgl_T205 23:46:26",
+        "component": "R03",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299478",
+        "kind": "event",
+        "label": "FATAL bgl_T204 23:46:26",
+        "component": "R03",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R32:20051127T2345",
+        "kind": "anomaly",
+        "label": "rate spike 36 vs 0",
+        "component": "R32",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4300484",
+        "kind": "event",
+        "label": "FATAL bgl_T88 23:49:16",
+        "component": "R32",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4300482",
+        "kind": "event",
+        "label": "FATAL bgl_T88 23:49:16",
+        "component": "R32",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R02:20051127T2345",
+        "kind": "anomaly",
+        "label": "rate spike 35 vs 0",
+        "component": "R02",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4300511",
+        "kind": "event",
+        "label": "FATAL bgl_T88 23:49:22",
+        "component": "R02",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4300497",
+        "kind": "event",
+        "label": "FATAL bgl_T88 23:49:19",
+        "component": "R02",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R06:20051127T2345",
+        "kind": "anomaly",
+        "label": "rate spike 35 vs 0",
+        "component": "R06",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4300521",
+        "kind": "event",
+        "label": "FATAL bgl_T88 23:49:24",
+        "component": "R06",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4300520",
+        "kind": "event",
+        "label": "FATAL bgl_T88 23:49:24",
+        "component": "R06",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R30:20051127T2345",
+        "kind": "anomaly",
+        "label": "rate spike 35 vs 0",
+        "component": "R30",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4300461",
+        "kind": "event",
+        "label": "FATAL bgl_T88 23:49:11",
+        "component": "R30",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4300344",
+        "kind": "event",
+        "label": "FATAL bgl_T88 23:48:50",
+        "component": "R30",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R00:20051127T2345",
+        "kind": "anomaly",
+        "label": "rate spike 32 vs 0",
+        "component": "R00",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4300495",
+        "kind": "event",
+        "label": "FATAL bgl_T88 23:49:19",
+        "component": "R00",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4300491",
+        "kind": "event",
+        "label": "FATAL bgl_T88 23:49:18",
+        "component": "R00",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R01:20051127T2345",
+        "kind": "anomaly",
+        "label": "rate spike 32 vs 0",
+        "component": "R01",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4300507",
+        "kind": "event",
+        "label": "FATAL bgl_T88 23:49:21",
+        "component": "R01",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4300438",
+        "kind": "event",
+        "label": "FATAL bgl_T88 23:49:07",
+        "component": "R01",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R04:20051127T2345",
+        "kind": "anomaly",
+        "label": "rate spike 32 vs 0",
+        "component": "R04",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4300506",
+        "kind": "event",
+        "label": "FATAL bgl_T88 23:49:21",
+        "component": "R04",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4300503",
+        "kind": "event",
+        "label": "FATAL bgl_T88 23:49:21",
+        "component": "R04",
+        "severity": "FATAL",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R03:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 95%, 0\u20138 min",
+        "component": "R03",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R06:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 84%, 6\u201322 min",
+        "component": "R06",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R20:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 78%, 11\u201332 min",
+        "component": "R20",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R34:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 73%, 21\u201352 min",
+        "component": "R34",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R16:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 70%, 17\u201344 min",
+        "component": "R16",
+        "severity": "HIGH",
+        "is_root": false
+      },
+      {
+        "node_id": "pred:bgl:R31:20051127T2350",
+        "kind": "prediction",
+        "label": "risk 67%, 20\u201352 min",
+        "component": "R31",
+        "severity": "HIGH",
+        "is_root": false
+      }
+    ],
+    "edges": [
+      {
+        "source": "R03",
+        "target": "R32",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R32",
+        "target": "R02",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R02",
+        "target": "R06",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R06",
+        "target": "R30",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R30",
+        "target": "R00",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R00",
+        "target": "R01",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R01",
+        "target": "R04",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R04",
+        "target": "R05",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R05",
+        "target": "R07",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R07",
+        "target": "R10",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R10",
+        "target": "R11",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R11",
+        "target": "R12",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R12",
+        "target": "R13",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R13",
+        "target": "R14",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R14",
+        "target": "R15",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R15",
+        "target": "R16",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R16",
+        "target": "R17",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R17",
+        "target": "R20",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R20",
+        "target": "R21",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R21",
+        "target": "R23",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R23",
+        "target": "R24",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R24",
+        "target": "R25",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R25",
+        "target": "R26",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R26",
+        "target": "R27",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R27",
+        "target": "R31",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R31",
+        "target": "R33",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R33",
+        "target": "R34",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R34",
+        "target": "R35",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R35",
+        "target": "R36",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R36",
+        "target": "R37",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R37",
+        "target": "R22",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "bgl:rate_spike:R03:20051127T2345",
+        "target": "R03",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299479",
+        "target": "bgl:rate_spike:R03:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299478",
+        "target": "bgl:rate_spike:R03:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R32:20051127T2345",
+        "target": "R32",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4300484",
+        "target": "bgl:rate_spike:R32:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4300482",
+        "target": "bgl:rate_spike:R32:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R02:20051127T2345",
+        "target": "R02",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4300511",
+        "target": "bgl:rate_spike:R02:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4300497",
+        "target": "bgl:rate_spike:R02:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R06:20051127T2345",
+        "target": "R06",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4300521",
+        "target": "bgl:rate_spike:R06:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4300520",
+        "target": "bgl:rate_spike:R06:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R30:20051127T2345",
+        "target": "R30",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4300461",
+        "target": "bgl:rate_spike:R30:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4300344",
+        "target": "bgl:rate_spike:R30:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R00:20051127T2345",
+        "target": "R00",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4300495",
+        "target": "bgl:rate_spike:R00:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4300491",
+        "target": "bgl:rate_spike:R00:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R01:20051127T2345",
+        "target": "R01",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4300507",
+        "target": "bgl:rate_spike:R01:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4300438",
+        "target": "bgl:rate_spike:R01:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R04:20051127T2345",
+        "target": "R04",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4300506",
+        "target": "bgl:rate_spike:R04:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4300503",
+        "target": "bgl:rate_spike:R04:20051127T2345",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R03:20051127T2350",
+        "target": "R03",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R06:20051127T2350",
+        "target": "R06",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R20:20051127T2350",
+        "target": "R20",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R34:20051127T2350",
+        "target": "R34",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R16:20051127T2350",
+        "target": "R16",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "pred:bgl:R31:20051127T2350",
+        "target": "R31",
+        "kind": "predicts",
+        "weight": 1,
+        "label": ""
+      }
+    ]
+  },
+  {
+    "incident_id": "inc:bgl:20051127T0740:5",
+    "dataset": "bgl",
+    "nodes": [
+      {
+        "node_id": "R72",
+        "kind": "component",
+        "label": "R72 (root, 0.80)",
+        "component": "R72",
+        "severity": null,
+        "is_root": true
+      },
+      {
+        "node_id": "R73",
+        "kind": "component",
+        "label": "R73 (0.63)",
+        "component": "R73",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R74",
+        "kind": "component",
+        "label": "R74 (0.61)",
+        "component": "R74",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R75",
+        "kind": "component",
+        "label": "R75",
+        "component": "R75",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "R76",
+        "kind": "component",
+        "label": "R76",
+        "component": "R76",
+        "severity": null,
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R72:20051127T0740",
+        "kind": "anomaly",
+        "label": "rate spike 59 vs 0",
+        "component": "R72",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299151",
+        "kind": "event",
+        "label": "INFO bgl_T76 07:43:25",
+        "component": "R72",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299150",
+        "kind": "event",
+        "label": "INFO bgl_T9 07:43:25",
+        "component": "R72",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R73:20051127T0740",
+        "kind": "anomaly",
+        "label": "rate spike 19 vs 0",
+        "component": "R73",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299188",
+        "kind": "event",
+        "label": "INFO bgl_T76 07:43:26",
+        "component": "R73",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299187",
+        "kind": "event",
+        "label": "INFO bgl_T9 07:43:26",
+        "component": "R73",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R74:20051127T0740",
+        "kind": "anomaly",
+        "label": "rate spike 15 vs 0",
+        "component": "R74",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299166",
+        "kind": "event",
+        "label": "INFO bgl_T76 07:43:26",
+        "component": "R74",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299165",
+        "kind": "event",
+        "label": "INFO bgl_T9 07:43:26",
+        "component": "R74",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:rate_spike:R75:20051127T0740",
+        "kind": "anomaly",
+        "label": "rate spike 10 vs 0",
+        "component": "R75",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299198",
+        "kind": "event",
+        "label": "INFO bgl_T76 07:43:27",
+        "component": "R75",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299197",
+        "kind": "event",
+        "label": "INFO bgl_T9 07:43:27",
+        "component": "R75",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:sequence_surprise:R76:20051127T0740",
+        "kind": "anomaly",
+        "label": "sequence surprise 3 vs 1",
+        "component": "R76",
+        "severity": "CRITICAL",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299175",
+        "kind": "event",
+        "label": "INFO bgl_T78 07:43:26",
+        "component": "R76",
+        "severity": "INFO",
+        "is_root": false
+      },
+      {
+        "node_id": "bgl:4299174",
+        "kind": "event",
+        "label": "INFO bgl_T78 07:43:26",
+        "component": "R76",
+        "severity": "INFO",
+        "is_root": false
+      }
+    ],
+    "edges": [
+      {
+        "source": "R72",
+        "target": "R73",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R73",
+        "target": "R74",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R74",
+        "target": "R75",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "R75",
+        "target": "R76",
+        "kind": "correlates",
+        "weight": 0.55,
+        "label": "lag 0 min"
+      },
+      {
+        "source": "bgl:rate_spike:R72:20051127T0740",
+        "target": "R72",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299151",
+        "target": "bgl:rate_spike:R72:20051127T0740",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299150",
+        "target": "bgl:rate_spike:R72:20051127T0740",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R73:20051127T0740",
+        "target": "R73",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299188",
+        "target": "bgl:rate_spike:R73:20051127T0740",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299187",
+        "target": "bgl:rate_spike:R73:20051127T0740",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R74:20051127T0740",
+        "target": "R74",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299166",
+        "target": "bgl:rate_spike:R74:20051127T0740",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299165",
+        "target": "bgl:rate_spike:R74:20051127T0740",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:rate_spike:R75:20051127T0740",
+        "target": "R75",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299198",
+        "target": "bgl:rate_spike:R75:20051127T0740",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299197",
+        "target": "bgl:rate_spike:R75:20051127T0740",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:sequence_surprise:R76:20051127T0740",
+        "target": "R76",
+        "kind": "observed_on",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299175",
+        "target": "bgl:sequence_surprise:R76:20051127T0740",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      },
+      {
+        "source": "bgl:4299174",
+        "target": "bgl:sequence_surprise:R76:20051127T0740",
+        "kind": "evidence",
+        "weight": 1,
+        "label": ""
+      }
+    ]
+  }
+]

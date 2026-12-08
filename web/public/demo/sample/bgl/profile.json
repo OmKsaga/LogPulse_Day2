@@ -1,0 +1,601 @@
+{
+  "dataset": "bgl",
+  "source": "sample",
+  "n_events": 69116,
+  "start": "2005-11-21T01:13:32.701253+00:00",
+  "end": "2005-11-27T23:49:25.140831+00:00",
+  "days": 6.9,
+  "components": [
+    {
+      "component": "R26",
+      "events": 15442,
+      "errors": 274,
+      "alerts": 274
+    },
+    {
+      "component": "R03",
+      "events": 1714,
+      "errors": 1119,
+      "alerts": 293
+    },
+    {
+      "component": "R14",
+      "events": 1426,
+      "errors": 267,
+      "alerts": 267
+    },
+    {
+      "component": "R06",
+      "events": 1295,
+      "errors": 280,
+      "alerts": 280
+    },
+    {
+      "component": "R52",
+      "events": 1211,
+      "errors": 205,
+      "alerts": 145
+    },
+    {
+      "component": "R34",
+      "events": 1194,
+      "errors": 268,
+      "alerts": 268
+    },
+    {
+      "component": "R10",
+      "events": 1172,
+      "errors": 276,
+      "alerts": 276
+    },
+    {
+      "component": "R62",
+      "events": 1134,
+      "errors": 289,
+      "alerts": 171
+    },
+    {
+      "component": "R04",
+      "events": 1129,
+      "errors": 301,
+      "alerts": 277
+    },
+    {
+      "component": "R25",
+      "events": 1115,
+      "errors": 273,
+      "alerts": 273
+    },
+    {
+      "component": "R01",
+      "events": 1097,
+      "errors": 278,
+      "alerts": 278
+    },
+    {
+      "component": "R15",
+      "events": 1088,
+      "errors": 263,
+      "alerts": 263
+    },
+    {
+      "component": "R23",
+      "events": 1071,
+      "errors": 392,
+      "alerts": 274
+    },
+    {
+      "component": "R02",
+      "events": 1029,
+      "errors": 405,
+      "alerts": 279
+    },
+    {
+      "component": "R30",
+      "events": 1027,
+      "errors": 266,
+      "alerts": 266
+    },
+    {
+      "component": "R35",
+      "events": 994,
+      "errors": 277,
+      "alerts": 269
+    },
+    {
+      "component": "R20",
+      "events": 982,
+      "errors": 267,
+      "alerts": 267
+    },
+    {
+      "component": "R07",
+      "events": 952,
+      "errors": 283,
+      "alerts": 283
+    },
+    {
+      "component": "R17",
+      "events": 938,
+      "errors": 266,
+      "alerts": 266
+    },
+    {
+      "component": "R13",
+      "events": 932,
+      "errors": 266,
+      "alerts": 266
+    },
+    {
+      "component": "R31",
+      "events": 921,
+      "errors": 277,
+      "alerts": 277
+    },
+    {
+      "component": "R11",
+      "events": 914,
+      "errors": 281,
+      "alerts": 281
+    },
+    {
+      "component": "R22",
+      "events": 900,
+      "errors": 273,
+      "alerts": 273
+    },
+    {
+      "component": "R16",
+      "events": 897,
+      "errors": 263,
+      "alerts": 263
+    },
+    {
+      "component": "R32",
+      "events": 882,
+      "errors": 277,
+      "alerts": 269
+    },
+    {
+      "component": "R36",
+      "events": 875,
+      "errors": 281,
+      "alerts": 281
+    },
+    {
+      "component": "R00",
+      "events": 864,
+      "errors": 285,
+      "alerts": 285
+    },
+    {
+      "component": "R05",
+      "events": 864,
+      "errors": 287,
+      "alerts": 287
+    },
+    {
+      "component": "R37",
+      "events": 856,
+      "errors": 280,
+      "alerts": 272
+    },
+    {
+      "component": "R24",
+      "events": 855,
+      "errors": 268,
+      "alerts": 268
+    },
+    {
+      "component": "R21",
+      "events": 848,
+      "errors": 271,
+      "alerts": 271
+    },
+    {
+      "component": "R27",
+      "events": 843,
+      "errors": 271,
+      "alerts": 271
+    },
+    {
+      "component": "R12",
+      "events": 837,
+      "errors": 264,
+      "alerts": 264
+    },
+    {
+      "component": "R55",
+      "events": 837,
+      "errors": 155,
+      "alerts": 155
+    },
+    {
+      "component": "R33",
+      "events": 825,
+      "errors": 274,
+      "alerts": 274
+    },
+    {
+      "component": "R47",
+      "events": 768,
+      "errors": 174,
+      "alerts": 144
+    },
+    {
+      "component": "R45",
+      "events": 740,
+      "errors": 151,
+      "alerts": 151
+    },
+    {
+      "component": "R77",
+      "events": 726,
+      "errors": 160,
+      "alerts": 160
+    },
+    {
+      "component": "R40",
+      "events": 723,
+      "errors": 200,
+      "alerts": 156
+    },
+    {
+      "component": "R73",
+      "events": 721,
+      "errors": 143,
+      "alerts": 143
+    },
+    {
+      "component": "R65",
+      "events": 705,
+      "errors": 142,
+      "alerts": 142
+    },
+    {
+      "component": "R63",
+      "events": 700,
+      "errors": 188,
+      "alerts": 164
+    },
+    {
+      "component": "R41",
+      "events": 697,
+      "errors": 154,
+      "alerts": 154
+    },
+    {
+      "component": "R64",
+      "events": 693,
+      "errors": 139,
+      "alerts": 139
+    },
+    {
+      "component": "R44",
+      "events": 691,
+      "errors": 158,
+      "alerts": 158
+    },
+    {
+      "component": "R72",
+      "events": 681,
+      "errors": 139,
+      "alerts": 139
+    },
+    {
+      "component": "R61",
+      "events": 680,
+      "errors": 143,
+      "alerts": 143
+    },
+    {
+      "component": "R53",
+      "events": 666,
+      "errors": 160,
+      "alerts": 160
+    },
+    {
+      "component": "R66",
+      "events": 662,
+      "errors": 156,
+      "alerts": 156
+    },
+    {
+      "component": "R50",
+      "events": 661,
+      "errors": 141,
+      "alerts": 141
+    },
+    {
+      "component": "R54",
+      "events": 655,
+      "errors": 150,
+      "alerts": 150
+    },
+    {
+      "component": "R74",
+      "events": 653,
+      "errors": 139,
+      "alerts": 139
+    },
+    {
+      "component": "R67",
+      "events": 650,
+      "errors": 158,
+      "alerts": 158
+    },
+    {
+      "component": "R56",
+      "events": 639,
+      "errors": 150,
+      "alerts": 150
+    },
+    {
+      "component": "R51",
+      "events": 637,
+      "errors": 150,
+      "alerts": 150
+    },
+    {
+      "component": "R46",
+      "events": 634,
+      "errors": 138,
+      "alerts": 138
+    },
+    {
+      "component": "R60",
+      "events": 629,
+      "errors": 138,
+      "alerts": 138
+    },
+    {
+      "component": "R42",
+      "events": 625,
+      "errors": 147,
+      "alerts": 147
+    },
+    {
+      "component": "R70",
+      "events": 598,
+      "errors": 140,
+      "alerts": 140
+    },
+    {
+      "component": "R43",
+      "events": 589,
+      "errors": 148,
+      "alerts": 148
+    },
+    {
+      "component": "R57",
+      "events": 582,
+      "errors": 142,
+      "alerts": 142
+    },
+    {
+      "component": "R71",
+      "events": 579,
+      "errors": 139,
+      "alerts": 139
+    },
+    {
+      "component": "R76",
+      "events": 564,
+      "errors": 141,
+      "alerts": 141
+    },
+    {
+      "component": "R75",
+      "events": 539,
+      "errors": 134,
+      "alerts": 134
+    },
+    {
+      "component": "UNKNOWN",
+      "events": 69,
+      "errors": 5,
+      "alerts": 1
+    }
+  ],
+  "levels": {
+    "INFO": 54193,
+    "WARNING": 34,
+    "ERROR": 31,
+    "FATAL": 14858
+  },
+  "sources": {
+    "KERNEL": 55598,
+    "APP": 13380,
+    "DISCOVERY": 69,
+    "MMCS": 35,
+    "HARDWARE": 19,
+    "BGLMASTER": 12,
+    "CMCS": 3
+  },
+  "top_templates": [
+    {
+      "template_id": "bgl_T72",
+      "template": "ciod: Received signal <*>, code=<*>, errno=<*>, address=<*>",
+      "count": 28173,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "bgl_T82",
+      "template": "MACHINE CHECK DCR read timeout <*> iar <*> lr <*>)",
+      "count": 14481,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "bgl_T88",
+      "template": "ciod: Error reading message prefix on CioStream socket to <*>, Link has been severed",
+      "count": 8173,
+      "dominant_level": "FATAL"
+    },
+    {
+      "template_id": "bgl_T9",
+      "template": "CE sym <*>, at <*>, mask <*>",
+      "count": 5256,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "bgl_T84",
+      "template": "ciod: Error reading message prefix on CioStream socket to <*>, Connection timed out",
+      "count": 1991,
+      "dominant_level": "FATAL"
+    },
+    {
+      "template_id": "bgl_T86",
+      "template": "ciod: Error reading message prefix on CioStream socket to <*>, Connection reset by peer",
+      "count": 1940,
+      "dominant_level": "FATAL"
+    },
+    {
+      "template_id": "bgl_T12",
+      "template": "ciod: generated <*> core files for program <*>",
+      "count": 1747,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "bgl_T80",
+      "template": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <*>: Link has been severed",
+      "count": 1196,
+      "dominant_level": "FATAL"
+    },
+    {
+      "template_id": "bgl_T186",
+      "template": "ciod: pollControlDescriptors: Detected the debugger died.",
+      "count": 909,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "bgl_T75",
+      "template": "<*> ddr error(s) detected and corrected on rank <*>, symbol <*> over <*> seconds",
+      "count": 636,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "bgl_T76",
+      "template": "total of <*> ddr error(s) detected and corrected over <*> seconds",
+      "count": 636,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "bgl_T74",
+      "template": "critical input interrupt (unit=<*> bit=<*>): warning for torus <*> wire, suppressing further interrupts of same type",
+      "count": 498,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "bgl_T78",
+      "template": "<*> tree receiver <*> in re-synch state event(s) (dcr <*>) detected over <*> seconds",
+      "count": 439,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "bgl_T77",
+      "template": "<*> torus receiver <*> input pipe error(s) (dcr <*>) detected and corrected over <*> seconds",
+      "count": 391,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "bgl_T73",
+      "template": "critical input interrupt (unit=<*> bit=<*>): warning for tree <*> wire, suppressing further interrupts of same type",
+      "count": 301,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "bgl_T71",
+      "template": "Lustre mount FAILED : <*> : block_id : location",
+      "count": 161,
+      "dominant_level": "FATAL"
+    },
+    {
+      "template_id": "bgl_T5",
+      "template": "<*> ddr errors(s) detected and corrected on rank <*>, symbol <*>, bit <*>",
+      "count": 153,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "bgl_T10",
+      "template": "total of <*> ddr error(s) detected and corrected",
+      "count": 147,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "bgl_T79",
+      "template": "<*> L3 EDRAM error(s) (dcr <*>) detected and corrected over <*> seconds",
+      "count": 125,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "bgl_T90",
+      "template": "ciod: Error loading <*> invalid or missing program image, No such file or directory",
+      "count": 64,
+      "dominant_level": "FATAL"
+    }
+  ],
+  "alert_share": 0.1952,
+  "alert_types": {
+    "APPSEV": 9369,
+    "APPTO": 1991,
+    "APPRES": 1940,
+    "KERNMNTF": 161,
+    "KERNRTSP": 12,
+    "KERNMC": 10,
+    "KERNSOCK": 4,
+    "MASABNORM": 1,
+    "KERNSTOR": 1,
+    "KERNCON": 1,
+    "KERNDTLB": 1
+  },
+  "incidents": {
+    "total": 928,
+    "train": 480,
+    "test": 448,
+    "median_duration_min": 2.06
+  },
+  "events_per_day": [
+    {
+      "date": "2005-11-21",
+      "events": 28602,
+      "alerts": 5112
+    },
+    {
+      "date": "2005-11-22",
+      "events": 8808,
+      "alerts": 211
+    },
+    {
+      "date": "2005-11-23",
+      "events": 4298,
+      "alerts": 68
+    },
+    {
+      "date": "2005-11-24",
+      "events": 5456,
+      "alerts": 1044
+    },
+    {
+      "date": "2005-11-25",
+      "events": 10499,
+      "alerts": 3068
+    },
+    {
+      "date": "2005-11-26",
+      "events": 4990,
+      "alerts": 1420
+    },
+    {
+      "date": "2005-11-27",
+      "events": 6463,
+      "alerts": 2568
+    }
+  ],
+  "notes": [
+    "sample = contiguous slice: BGL week 2005-11-21..28, OpenStack openstack_abnormal.log (the Loghub 2k files are too sparse for window metrics)",
+    "template ids are numbered per build: do not mix ids between sample and full",
+    "timestamps are UTC from unix_ts (full_time in the raw log is US Pacific local time)",
+    "is_alert/alert_type are ground truth from the BGL label column: evaluation only",
+    "incidents = alert lines per rack, split when quiet for more than 10 min; train 480, test 448"
+  ]
+}

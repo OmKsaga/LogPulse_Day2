@@ -1,0 +1,110 @@
+[
+  {
+    "question": "Why is nova-compute at risk and what should I do?",
+    "answer": "nova-compute has the highest risk (95%, HIGH). nova-compute: risk 95% (HIGH). Failure DNA fp:001 3/3 steps matched (historically 86% ended in failure). 17 confirmed anomalies (17 CRITICAL). Expected failure in 0\u20138 min (90% range). [openstack:abnormal:16757]\n\nRecommended: Inspect the failing VM's host and re-schedule the instance (nova-compute). First step: Open the instance's event history on nova-compute. [openstack:abnormal:16753]",
+    "agents_consulted": [
+      "sentinel",
+      "skeptic",
+      "oracle",
+      "advisor"
+    ],
+    "cited_event_ids": [
+      "openstack:abnormal:16757",
+      "openstack:abnormal:16755",
+      "openstack:abnormal:16753"
+    ],
+    "recommendations": [
+      {
+        "recommendation_id": "rec:pred:openstack:nova-compute:20170514T2157:0",
+        "target_id": "pred:openstack:nova-compute:20170514T2157",
+        "title": "Inspect the failing VM's host and re-schedule the instance (nova-compute)",
+        "steps": [
+          "Open the instance's event history on nova-compute",
+          "Check the hypervisor log on its host for errors at the same time",
+          "Re-schedule the instance to another host if it is stuck"
+        ],
+        "rationale": "nova-compute risk 95% (HIGH), failure expected in 0\u20138 min; root cause nova-compute (score 1.00). Evidence: [openstack:abnormal:16757] [openstack:abnormal:16755]",
+        "expected_impact": "Recovers the affected VM and protects other VMs on the host",
+        "expected_recovery_minutes": 25,
+        "risk": "HIGH",
+        "confidence": 0.87,
+        "requires_human_approval": true,
+        "blocked": false,
+        "blocked_reason": null,
+        "evidence": [
+          {
+            "event_id": "openstack:abnormal:16757",
+            "timestamp": "2017-05-14T21:43:42.454000Z",
+            "component": "nova-compute",
+            "template_id": "openstack_T20",
+            "level": "INFO",
+            "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/a445709b-6ad0-40ec-8860-bec60b6ca0c2_del"
+          },
+          {
+            "event_id": "openstack:abnormal:16755",
+            "timestamp": "2017-05-14T21:43:41.771000Z",
+            "component": "nova-compute",
+            "template_id": "openstack_T19",
+            "level": "INFO",
+            "snippet": "[instance: <UUID>] Instance destroyed successfully."
+          },
+          {
+            "event_id": "openstack:abnormal:16753",
+            "timestamp": "2017-05-14T21:43:41.553000Z",
+            "component": "nova-compute",
+            "template_id": "openstack_T18",
+            "level": "INFO",
+            "snippet": "[instance: <UUID>] Terminating instance"
+          },
+          {
+            "event_id": "openstack:abnormal:12009",
+            "timestamp": "2017-05-14T21:08:28.178000Z",
+            "component": "nova-compute",
+            "template_id": "openstack_T20",
+            "level": "INFO",
+            "snippet": "[instance: <UUID>] Deleting instance files /var/lib/nova/instances/544fd51c-4edc-4780-baae-ba1d80a0acfc_del"
+          }
+        ]
+      }
+    ],
+    "unsupported_claims_removed": 0
+  },
+  {
+    "question": "What will fail next?",
+    "answer": "nova-compute (95%, failure in 0\u20138 min) [openstack:abnormal:16757].",
+    "agents_consulted": [
+      "oracle"
+    ],
+    "cited_event_ids": [
+      "openstack:abnormal:16757"
+    ],
+    "recommendations": [],
+    "unsupported_claims_removed": 0
+  },
+  {
+    "question": "Which alerts were false alarms?",
+    "answer": "The Skeptic dismissed 25 of 51 alerts. nova-compute sequence surprise 1.50 vs threshold 0.66 (score=9.2) at 21:27: Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign [openstack:abnormal:14626]. nova-compute sequence surprise 1.30 vs threshold 0.66 (score=7.9) at 21:34: Similar occurrence(s) of template openstack_T13, openstack_T14 happened 83 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign [openstack:abnormal:15574]. nova-compute sequence surprise 1.19 vs threshold 0.66 (score=7.2) at 21:29: Similar occurrence(s) of template openstack_T5, openstack_T6 happened 82 time(s) in the training period and never preceded an incident within 10 min \u2192 historically benign [openstack:abnormal:14909].",
+    "agents_consulted": [
+      "skeptic"
+    ],
+    "cited_event_ids": [
+      "openstack:abnormal:14626",
+      "openstack:abnormal:15574",
+      "openstack:abnormal:14909"
+    ],
+    "recommendations": [],
+    "unsupported_claims_removed": 0
+  },
+  {
+    "question": "What caused the nova-compute incident? root cause",
+    "answer": "Root cause: nova-compute (score 1.00). nova-compute shows its first anomaly at 21:39; 7 of 7 anomalies in this incident; strongest: nova-compute duration_p95_s 51.46s vs typical 20.61s (z=61.7) at 21:43. [openstack:abnormal:16757]",
+    "agents_consulted": [
+      "oracle"
+    ],
+    "cited_event_ids": [
+      "openstack:abnormal:16757"
+    ],
+    "recommendations": [],
+    "unsupported_claims_removed": 0
+  }
+]

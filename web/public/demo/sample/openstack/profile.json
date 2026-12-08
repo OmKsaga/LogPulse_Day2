@@ -1,0 +1,191 @@
+{
+  "dataset": "openstack",
+  "source": "sample",
+  "n_events": 18434,
+  "start": "2017-05-14T19:39:01.445000+00:00",
+  "end": "2017-05-14T21:56:25.531000+00:00",
+  "days": 0.1,
+  "components": [
+    {
+      "component": "nova-api",
+      "events": 9808,
+      "errors": 0,
+      "alerts": 0
+    },
+    {
+      "component": "nova-compute",
+      "events": 8559,
+      "errors": 0,
+      "alerts": 100
+    },
+    {
+      "component": "nova-scheduler",
+      "events": 67,
+      "errors": 0,
+      "alerts": 0
+    }
+  ],
+  "levels": {
+    "INFO": 18159,
+    "WARNING": 275,
+    "ERROR": 0,
+    "FATAL": 0
+  },
+  "sources": {
+    "nova.osapi_compute.wsgi.server": 7528,
+    "nova.virt.libvirt.imagecache": 3108,
+    "nova.compute.manager": 2360,
+    "nova.metadata.wsgi.server": 1888,
+    "nova.compute.claims": 1568,
+    "nova.virt.libvirt.driver": 983,
+    "nova.compute.resource_tracker": 540,
+    "nova.api.openstack.compute.server_external_events": 196,
+    "nova.api.openstack.wsgi": 196,
+    "nova.scheduler.host_manager": 67
+  },
+  "top_templates": [
+    {
+      "template_id": "openstack_T1",
+      "template": "<*> \"GET <*> HTTP/<*>\" status: <*> len: <*> time: <*>",
+      "count": 8632,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T10",
+      "template": "Active base files: <*>",
+      "count": 766,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T8",
+      "template": "image <*> at (<*>): checking",
+      "count": 766,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T9",
+      "template": "image <*> at (<*>): in use: on this node <*> local, <*> on other nodes sharing this instance storage",
+      "count": 766,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T12",
+      "template": "<*> \"POST <*> HTTP/<*>\" status: <*> len: <*> time: <*>",
+      "count": 588,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T13",
+      "template": "[instance: <*>] VM Resumed (Lifecycle Event)",
+      "count": 394,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T7",
+      "template": "[instance: <*>] During sync_power_state the instance has a pending task (spawning). Skip.",
+      "count": 387,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T25",
+      "template": "Unknown base file: <*>",
+      "count": 270,
+      "dominant_level": "WARNING"
+    },
+    {
+      "template_id": "openstack_T26",
+      "template": "Removable base files: <*>",
+      "count": 270,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T14",
+      "template": "[instance: <*>] Instance spawned successfully.",
+      "count": 197,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T15",
+      "template": "[instance: <*>] Took <*> seconds to spawn the instance on the hypervisor.",
+      "count": 197,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T16",
+      "template": "[instance: <*>] Took <*> seconds to build instance.",
+      "count": 197,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T2",
+      "template": "[instance: <*>] Creating image",
+      "count": 197,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T3",
+      "template": "[instance: <*>] VM Stopped (Lifecycle Event)",
+      "count": 197,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T5",
+      "template": "[instance: <*>] VM Started (Lifecycle Event)",
+      "count": 197,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T6",
+      "template": "[instance: <*>] VM Paused (Lifecycle Event)",
+      "count": 197,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T11",
+      "template": "Creating event network-vif-plugged:<*> for instance <*>",
+      "count": 196,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T17",
+      "template": "<*> \"DELETE <*> HTTP/<*>\" status: <*> len: <*> time: <*>",
+      "count": 196,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T18",
+      "template": "[instance: <*>] Terminating instance",
+      "count": 196,
+      "dominant_level": "INFO"
+    },
+    {
+      "template_id": "openstack_T19",
+      "template": "[instance: <*>] Instance destroyed successfully.",
+      "count": 196,
+      "dominant_level": "INFO"
+    }
+  ],
+  "alert_share": 0.0054,
+  "alert_types": {
+    "injected_failure": 100
+  },
+  "incidents": {
+    "total": 4,
+    "train": 0,
+    "test": 4,
+    "median_duration_min": 1.0
+  },
+  "events_per_day": [
+    {
+      "date": "2017-05-14",
+      "events": 18434,
+      "alerts": 100
+    }
+  ],
+  "notes": [
+    "sample = contiguous slice: BGL week 2005-11-21..28, OpenStack openstack_abnormal.log (the Loghub 2k files are too sparse for window metrics)",
+    "template ids are numbered per build: do not mix ids between sample and full",
+    "4 labelled VM instances (anomaly_labels.txt); all failures are in openstack_abnormal.log",
+    "request_id links nova-api and nova-compute lines; instance_id appears on nova-compute only"
+  ]
+}
