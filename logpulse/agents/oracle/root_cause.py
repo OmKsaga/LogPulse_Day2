@@ -247,10 +247,16 @@ def _build_explanation(
             )
     else:
         delay_s = max(0.0, (first_ts - earliest_ts).total_seconds())
-        timing_clause = (
-            f"{comp} followed {_fmt_lag(delay_s)} after {earliest_comp} "
-            f"({first_ts:%H:%M}; earliest={earliest_score:.2f})"
-        )
+        if delay_s < 0.05:
+            timing_clause = (
+                f"{comp} co-started with {earliest_comp} "
+                f"({first_ts:%H:%M}; earliest={earliest_score:.2f})"
+            )
+        else:
+            timing_clause = (
+                f"{comp} followed {_fmt_lag(delay_s)} after {earliest_comp} "
+                f"({first_ts:%H:%M}; earliest={earliest_score:.2f})"
+            )
 
     # 2. Correlation / PageRank clause
     out_edges = (
@@ -401,7 +407,14 @@ def rank_root_causes(
 
     pr_scores = _reversed_pagerank(graph, candidates)
 
-    ordered_by_time = sorted(candidates, key=lambda c: (active_ts[c], candidates.index(c)))
+    peak_anom_z: dict[str, float] = {
+        c: max((float(a.score) for a in anoms_by_comp.get(c, [])), default=0.0)
+        for c in candidates
+    }
+    ordered_by_time = sorted(
+        candidates,
+        key=lambda c: (active_ts[c], -peak_anom_z[c], candidates.index(c)),
+    )
     earliest_comp = ordered_by_time[0]
     earliest_ts = active_ts[earliest_comp]
     second_comp_ts = (
@@ -457,10 +470,10 @@ def rank_root_causes(
             explanation=explanation,
             evidence=evidence,
         )
-        ranked_items.append((total_score, active_ts[comp], idx, rc))
+        ranked_items.append((total_score, active_ts[comp], -peak_anom_z[comp], idx, rc))
 
-    ranked_items.sort(key=lambda item: (-item[0], item[1], item[2]))
-    return [rc for _, _, _, rc in ranked_items[:top_k]]
+    ranked_items.sort(key=lambda item: (-item[0], item[1], item[2], item[3]))
+    return [rc for _, _, _, _, rc in ranked_items[:top_k]]
 
 
 # --------------------------------------------------------------------------------------

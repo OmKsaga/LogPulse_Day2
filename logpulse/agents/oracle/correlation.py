@@ -75,6 +75,7 @@ def group_into_incidents(
         key=lambda a: (
             _utc_dt(a.window_start),
             _utc_dt(a.window_end),
+            -float(a.score),
             a.component,
             a.anomaly_id,
         ),
@@ -478,11 +479,13 @@ def _co_occurrence_edges(
     inc_anoms = [a for a in anomalies if a.anomaly_id in inc_anom_ids]
 
     first_seen: dict[str, datetime] = {}
+    peak_score: dict[str, float] = defaultdict(float)
     anom_windows: dict[str, set[datetime]] = defaultdict(set)
 
     for anom in inc_anoms:
         ws = _utc_dt(anom.window_start)
         anom_windows[anom.component].add(ws)
+        peak_score[anom.component] = max(peak_score[anom.component], float(anom.score))
         if anom.component not in first_seen or ws < first_seen[anom.component]:
             first_seen[anom.component] = ws
 
@@ -514,7 +517,10 @@ def _co_occurrence_edges(
         all_wins.update(wset)
     n_total_wins = max(1, len(all_wins))
 
-    ordered_comps = sorted(comps, key=lambda c: (first_seen[c], comps.index(c)))
+    ordered_comps = sorted(
+        comps,
+        key=lambda c: (first_seen[c], -peak_score.get(c, 0.0), comps.index(c)),
+    )
     edges: list[CorrelationEdge] = []
     for i, earlier in enumerate(ordered_comps):
         for later in ordered_comps[i + 1 :]:

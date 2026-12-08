@@ -240,3 +240,44 @@ def test_oracle_analyze_caps_llm_explanations_at_top_root_of_top_3_incidents(mon
             assert not inc.root_causes[1].explanation.startswith("LLM: ")
         else:
             assert not inc.root_causes[0].explanation.startswith("LLM: ")
+
+
+def test_run_oracle_ranks_demo_outage_rack_first_even_when_co_starting_with_lower_numbered_rack(
+    tmp_path, monkeypatch
+):
+    """Phase 8 demo scenario regression: R03 (z=120) co-starts with R00 (z=15) before spreading to R23."""
+    monkeypatch.setenv("LOGPULSE_LLM_MODE", "off")
+    a_r00 = _toy_anomaly("R00", offset_min=0, severity=Severity.CRITICAL).model_copy(
+        update={"score": 15.0}
+    )
+    a_r03 = _toy_anomaly("R03", offset_min=0, severity=Severity.CRITICAL).model_copy(
+        update={"score": 120.0}
+    )
+    a_r23 = _toy_anomaly("R23", offset_min=5, severity=Severity.CRITICAL).model_copy(
+        update={"score": 48.0}
+    )
+
+    out = run_oracle(
+        {
+            "dataset": "bgl",
+            "source": "toy_demo",
+            "window_start": BASE - timedelta(minutes=30),
+            "window_end": BASE + timedelta(minutes=15),
+            "anomalies": [a_r00, a_r03, a_r23],
+            "confirmed": [a_r00, a_r03, a_r23],
+        }
+    )
+    assert set(out) == {"incidents", "predictions", "evidence_graphs"}
+    assert len(out["incidents"]) == 1 and len(out["evidence_graphs"]) == 1
+
+    inc = out["incidents"][0]
+    assert inc.root_causes[0].component == "R03"
+    assert all("followed 0.0s" not in rc.explanation for rc in inc.root_causes)
+
+    # Verify both artifacts pass contract load_models round-trip
+    inc_path = tmp_path / "incidents.json"
+    eg_path = tmp_path / "evidence_graphs.json"
+    save_models(inc_path, out["incidents"])
+    save_models(eg_path, out["evidence_graphs"])
+    assert load_models(inc_path, CorrelatedIncident) == out["incidents"]
+    assert load_models(eg_path, EvidenceGraph) == out["evidence_graphs"]
