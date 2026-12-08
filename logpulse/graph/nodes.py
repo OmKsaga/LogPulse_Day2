@@ -31,9 +31,12 @@ def _as_agent(agent: str, node):
 _sentinel_impl = _agent("sentinel.agent", "run_sentinel", stubs.stub_run_sentinel)
 _skeptic_impl = _agent("skeptic.agent", "run_skeptic", stubs.stub_run_skeptic)
 _oracle_impl = _agent("oracle.agent", "run_oracle", stubs.stub_run_oracle)
+_advisor_impl = _agent("advisor.agent", "advisor_recommend", stubs.stub_advisor_recommend)
 
 # run.py compares these with the stubs, so stubs stay unwrapped (no LLM calls in them anyway)
 run_sentinel = _sentinel_impl if _sentinel_impl is stubs.stub_run_sentinel else _as_agent("sentinel", _sentinel_impl)
 run_skeptic = _skeptic_impl if _skeptic_impl is stubs.stub_run_skeptic else _as_agent("skeptic", _skeptic_impl)
 run_oracle = _oracle_impl if _oracle_impl is stubs.stub_run_oracle else _as_agent("oracle", _oracle_impl)
-advisor_recommend = stubs.stub_advisor_recommend
+advisor_recommend = (
+    _advisor_impl if _advisor_impl is stubs.stub_advisor_recommend else _as_agent("advisor", _advisor_impl)
+)

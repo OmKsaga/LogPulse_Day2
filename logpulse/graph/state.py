@@ -19,5 +19,5 @@ def initial_state(
         window_end=end.astimezone(timezone.utc), lookback_minutes=LOOKBACK_MINUTES[dataset],
         anomalies=[], trials=[], confirmed=[], needs_evidence=[], incidents=[],
         predictions=[], recommendations=[], question=question, answer=None,
-        retry_count=0, route_log=[], errors=[],
+        retry_count=0, route_log=[], errors=[], evidence_graphs=[], context={},
     )

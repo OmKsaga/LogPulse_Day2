@@ -1,10 +1,38 @@
 from datetime import datetime, timedelta, timezone
+from types import ModuleType
+import sys
 
 import pytest
 
 from logpulse.contracts import Anomaly, DetectorType, RouteDecision, Severity, TrialResult, Verdict
 from logpulse.graph import nodes, run, stubs
 from logpulse.io import load_models, save_json, save_models
+
+
+def test_save_outputs_writes_available_day2_data(tmp_path, monkeypatch):
+    path = lambda dataset, source, filename: tmp_path / filename
+    monkeypatch.setattr(run, "output_path", path)
+    monkeypatch.setattr(nodes, "run_oracle", lambda state: {})
+    monkeypatch.setattr(nodes, "advisor_recommend", stubs.stub_advisor_recommend)
+    prediction = ModuleType("logpulse.agents.oracle.prediction")
+    end = datetime(2017, 5, 16, tzinfo=timezone.utc)
+    calls = []
+
+    def component_health(*args):
+        calls.append(args)
+        return []
+
+    prediction.component_health = component_health
+    monkeypatch.setitem(sys.modules, prediction.__name__, prediction)
+    state = {"window_end": end, "predictions": [], "evidence_graphs": [], "recommendations": []}
+    assert [p.name for p in run.save_outputs("bgl", "sample", state)] == [
+        "predictions.json", "evidence_graphs.json", "health.json",
+    ]
+    assert calls == [("bgl", "sample", end, [], [], [])]
+    assert [p.name for p in run.save_outputs("bgl", "sample", state, write_health=False)] == [
+        "predictions.json", "evidence_graphs.json",
+    ]
+    assert len(calls) == 1
 
 
 @pytest.mark.parametrize("dataset", ["bgl", "openstack"])

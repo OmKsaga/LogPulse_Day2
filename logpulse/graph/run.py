@@ -3,16 +3,52 @@ from __future__ import annotations
 
 import argparse
 from datetime import datetime, timedelta
+from pathlib import Path
 from typing import cast
 
 from logpulse.config import DATASETS, DEFAULT_SOURCE, SOURCES, output_path, processed_path
-from logpulse.contracts import (
-    Anomaly, CorrelatedIncident, PipelineState, Prediction, Recommendation, TrialResult,
-)
+from logpulse.contracts import PipelineState
 from logpulse.graph import nodes, stubs
 from logpulse.graph.builder import build_monitoring_graph
 from logpulse.graph.state import initial_state
 from logpulse.io import load_json, save_models
+
+
+def save_outputs(
+    dataset: str, source: str, state: PipelineState, *, write_health: bool = True,
+) -> list[Path]:
+    """Persist available graph artifacts and leave stubbed agents' files intact."""
+    if dataset not in DATASETS or source not in SOURCES:
+        raise ValueError(f"Unsupported dataset/source: {dataset}/{source}")
+    keys = ["route_log"]
+    if nodes.run_sentinel is not stubs.stub_run_sentinel:
+        keys.append("anomalies")
+    if nodes.run_skeptic is not stubs.stub_run_skeptic:
+        keys.append("trials")
+    if nodes.run_oracle is not stubs.stub_run_oracle:
+        keys.extend(("incidents", "predictions", "evidence_graphs"))
+    if nodes.advisor_recommend is not stubs.stub_advisor_recommend:
+        keys.append("recommendations")
+
+    artifacts = dict(state)
+    paths = [
+        save_models(output_path(dataset, source, f"{key}.json"), artifacts[key])
+        for key in keys if key in artifacts
+    ]
+    if not write_health or "window_end" not in state:
+        return paths
+    try:
+        from logpulse.agents.oracle.prediction import component_health
+    except ModuleNotFoundError as exc:
+        if exc.name != "logpulse.agents.oracle.prediction":
+            raise
+        return paths
+    health = component_health(
+        dataset, source, state["window_end"], state.get("anomalies", []),
+        state.get("trials", []), state.get("predictions", []),
+    )
+    paths.append(save_models(output_path(dataset, source, "health.json"), health))
+    return paths
 
 
 def run_monitoring(
@@ -33,23 +69,7 @@ def run_monitoring(
 
     initial = initial_state(dataset, source, start, end)
     result = cast(PipelineState, build_monitoring_graph().invoke(initial))
-    save_models(output_path(dataset, source, "route_log.json"), result["route_log"])
-
-    # Replay inputs can contain events outside this invocation's window.
-    if nodes.run_sentinel is not stubs.stub_run_sentinel:
-        anomalies: list[Anomaly] = result["anomalies"]
-        save_models(output_path(dataset, source, "anomalies.json"), anomalies)
-    if nodes.run_skeptic is not stubs.stub_run_skeptic:
-        trials: list[TrialResult] = result["trials"]
-        save_models(output_path(dataset, source, "trials.json"), trials)
-    if nodes.run_oracle is not stubs.stub_run_oracle:
-        incidents: list[CorrelatedIncident] = result["incidents"]
-        predictions: list[Prediction] = result["predictions"]
-        save_models(output_path(dataset, source, "incidents.json"), incidents)
-        save_models(output_path(dataset, source, "predictions.json"), predictions)
-    if nodes.advisor_recommend is not stubs.stub_advisor_recommend:
-        recommendations: list[Recommendation] = result["recommendations"]
-        save_models(output_path(dataset, source, "recommendations.json"), recommendations)
+    save_outputs(dataset, source, result)
     return result
 
 

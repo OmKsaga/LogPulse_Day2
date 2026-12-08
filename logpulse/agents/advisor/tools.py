@@ -10,10 +10,10 @@ from pydantic import BaseModel
 
 from logpulse.config import DATASETS, SOURCES, output_path
 from logpulse.contracts import (
-    LEAKY_COLUMNS, Anomaly, CorrelatedIncident, EarlyWarning, EvidenceRef,
-    Prediction, TrialResult, Verdict,
+    LEAKY_COLUMNS, Anomaly, ComponentHealth, CorrelatedIncident, EarlyWarning, EvidenceRef,
+    FailurePattern, Prediction, Recommendation, Scorecard, TrialResult, Verdict,
 )
-from logpulse.io import load_models
+from logpulse.io import load_json, load_models
 from logpulse.llm.redact import redact_evidence
 
 Model = TypeVar("Model", bound=BaseModel)
@@ -65,6 +65,27 @@ def get_incidents(dataset: str, source: str) -> list[CorrelatedIncident]:
 
 def get_predictions(dataset: str, source: str) -> list[Prediction]:
     return _artifact(dataset, source, "predictions.json", Prediction)
+
+
+def get_health(dataset: str, source: str) -> list[ComponentHealth]:
+    return _artifact(dataset, source, "health.json", ComponentHealth)
+
+
+def get_recommendations(dataset: str, source: str) -> list[Recommendation]:
+    return _artifact(dataset, source, "recommendations.json", Recommendation)
+
+
+def get_failure_patterns(dataset: str, source: str) -> list[FailurePattern]:
+    return _artifact(dataset, source, "failure_patterns.json", FailurePattern)
+
+
+def get_scorecard(dataset: str, source: str) -> Scorecard | None:
+    if dataset not in DATASETS or source not in SOURCES:
+        raise ValueError(f"Unsupported dataset/source: {dataset}/{source}")
+    try:
+        return Scorecard.model_validate(load_json(output_path(dataset, source, "scorecard.json")))
+    except FileNotFoundError:
+        return None
 
 
 def get_events(event_ids: list[str], source: str) -> list[EvidenceRef]:

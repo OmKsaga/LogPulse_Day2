@@ -2,6 +2,7 @@
 from langgraph.graph import END, START, StateGraph
 from langgraph.graph.state import CompiledStateGraph
 
+from logpulse.agents.advisor import qa
 from logpulse.graph import nodes
 from logpulse.graph.state import PipelineState
 
@@ -27,11 +28,11 @@ def build_monitoring_graph() -> CompiledStateGraph:
 
 def build_qa_graph() -> CompiledStateGraph:
     graph = StateGraph(PipelineState)
-    graph.add_node("advisor_answer", _qa_placeholder)
-    graph.add_edge(START, "advisor_answer")
+    graph.add_node("advisor_plan", nodes._as_agent("advisor", qa.plan_question))
+    graph.add_node("advisor_gather", nodes._as_agent("advisor", qa.gather_context))
+    graph.add_node("advisor_answer", nodes._as_agent("advisor", qa.compose_answer))
+    graph.add_edge(START, "advisor_plan")
+    graph.add_edge("advisor_plan", "advisor_gather")
+    graph.add_edge("advisor_gather", "advisor_answer")
     graph.add_edge("advisor_answer", END)
     return graph.compile()
-
-
-def _qa_placeholder(state: PipelineState) -> dict:
-    return {"errors": ["Advisor Q&A is not implemented yet."]}

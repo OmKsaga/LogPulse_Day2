@@ -43,3 +43,18 @@ def processed_path(dataset: str, source: str, name: str) -> Path:
 def output_path(dataset: str, source: str, name: str) -> Path:
     """outputs/{source}/{dataset}/{name}  e.g. output_path('bgl','full','anomalies.json')"""
     return OUTPUT_DIR / source / dataset / name
+
+
+# Day 2
+PREDICTION_HORIZON_MINUTES = {"bgl": 60, "openstack": 10}   # a prediction "hits" if an incident starts within this
+RISK_THRESHOLDS = {"HIGH": 0.66, "MEDIUM": 0.33}           # risk_score -> RiskLevel
+TTF_ALPHA = 0.1                                              # conformal miscoverage: 90% ranges
+REPLAY_STEP = {"bgl": "5min", "openstack": "1min"}
+API_URL = os.environ.get("LOGPULSE_API_URL", "http://127.0.0.1:8000")
+
+
+def risk_level_for(score: float) -> "RiskLevel":
+    from logpulse.contracts import RiskLevel
+    if score >= RISK_THRESHOLDS["HIGH"]:
+        return RiskLevel.HIGH
+    return RiskLevel.MEDIUM if score >= RISK_THRESHOLDS["MEDIUM"] else RiskLevel.LOW

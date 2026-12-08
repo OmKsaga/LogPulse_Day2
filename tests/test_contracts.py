@@ -186,8 +186,26 @@ def test_shared_models_round_trip(tmp_path):
                              agents_consulted=[c.AgentName.ORACLE], cited_event_ids=["bgl:1"],
                              recommendations=[recommendation])
 
+    pattern = c.FailurePattern(pattern_id="fp1", dataset="bgl", steps=["t1", "t2"],
+                               step_labels=["First", "Second"], support=2, failure_rate=0.8,
+                               median_lead_minutes=4, examples=[evidence])
+    health = c.ComponentHealth(dataset="bgl", component="R02", as_of=timestamp, status="at_risk",
+                               risk_score=0.8, risk_level=c.RiskLevel.HIGH, summary="Pattern matched")
+    graph_node = c.GraphNode(node_id="R02", kind="component", label="Rack R02")
+    graph_edge = c.GraphEdge(source="R02", target="a1", kind="evidence")
+    graph = c.EvidenceGraph(incident_id="i1", dataset="bgl", nodes=[graph_node], edges=[graph_edge])
+    frame = c.ReplayFrame(dataset="bgl", incident_id="i1", as_of=timestamp,
+                          minutes_to_incident=-5, predictions=[prediction], headline="Risk rising")
+    scenario = c.DemoScenario(dataset="bgl", source="sample", incident_id="i1", component="R02",
+                              incident_start=timestamp, replay_start=timestamp, replay_end=timestamp,
+                              reason="Precursor visible")
+    scorecard = c.Scorecard(dataset="bgl", source="sample", incidents_in_test=1, predictions=1,
+                            precision=1, recall=1, warned_share=1, false_alarms_sentinel_only=1,
+                            false_alarms_after_skeptic=0, false_alarm_reduction=1,
+                            real_alerts_dismissed=0)
     models = [evidence, anomaly, warning, check, trial, timeline, edge, cause, incident,
-              match, prediction, recommendation, route, answer]
+              match, prediction, recommendation, route, answer, pattern, health, graph_node,
+              graph_edge, graph, frame, scenario, scorecard]
     assert {type(model) for model in models} == {
         value for value in vars(c).values()
         if isinstance(value, type) and issubclass(value, BaseModel) and value is not BaseModel

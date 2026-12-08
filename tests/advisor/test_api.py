@@ -63,5 +63,6 @@ def test_ask_returns_router_selection_offline(api):
     client, _ = api
     response = client.post("/api/bgl/ask", json={"source": "full", "question": "Are the spikes normal?"})
     assert response.status_code == 200
-    assert response.json()["agents"] == ["sentinel", "skeptic"]
+    assert response.json()["agents_consulted"] == ["sentinel", "skeptic"]
+    assert response.json()["cited_event_ids"] == []
     assert client.post("/api/bgl/ask", json={"question": "  "}).status_code == 422

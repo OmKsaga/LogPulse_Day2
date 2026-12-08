@@ -242,3 +242,111 @@ class PipelineState(TypedDict, total=False):
     retry_count: int
     route_log: Annotated[list[RouteDecision], operator.add]
     errors: Annotated[list[str], operator.add]
+    evidence_graphs: list[EvidenceGraph]   # written by run_oracle (P3)
+    context: dict[str, Any]                # Q&A graph scratch space (P4)
+
+
+class FailurePattern(BaseModel):
+    """Produced by Oracle prediction (P2): an ordered precursor sequence ("Failure DNA")."""
+    pattern_id: str                      # f"{dataset}:fp:{n:03d}"
+    dataset: str
+    steps: list[str]                     # template_ids in order, 2..5 steps
+    step_labels: list[str]               # template text per step, <= 80 chars each
+    support: int                         # train incidents preceded by the full pattern
+    failure_rate: float = Field(ge=0, le=1)   # P(incident within lookback | full pattern seen)
+    median_lead_minutes: float           # last step -> incident start
+    components: list[str] = []
+    examples: list[EvidenceRef] = []
+
+
+class ComponentHealth(BaseModel):
+    """Produced by P2 `prediction.component_health`: one tile on the dashboard."""
+    dataset: str
+    component: str
+    as_of: datetime
+    status: Literal["healthy", "watch", "at_risk", "critical"]
+    risk_score: float = Field(ge=0, le=1)
+    risk_level: RiskLevel
+    anomalies: int = 0                   # anomalies in the last lookback window
+    confirmed: int = 0
+    dismissed: int = 0
+    prediction_id: Optional[str] = None
+    ttf_lower_minutes: Optional[float] = None
+    ttf_upper_minutes: Optional[float] = None
+    summary: str
+
+
+class GraphNode(BaseModel):
+    node_id: str                         # component name, anomaly_id, event_id or prediction_id
+    kind: Literal["component", "anomaly", "event", "prediction"]
+    label: str
+    component: Optional[str] = None
+    severity: Optional[str] = None
+    is_root: bool = False
+
+
+class GraphEdge(BaseModel):
+    source: str
+    target: str
+    kind: Literal["correlates", "evidence", "precedes", "predicts", "observed_on"]
+    weight: float = 1.0
+    label: str = ""
+
+
+class EvidenceGraph(BaseModel):
+    """Produced by P3 `root_cause.build_evidence_graph`: incident -> components -> anomalies -> log lines."""
+    incident_id: str
+    dataset: str
+    nodes: list[GraphNode]
+    edges: list[GraphEdge]
+
+
+class ReplayFrame(BaseModel):
+    """Produced by P1 `replay.run_replay`: one step of the time-travel demo."""
+    dataset: str
+    incident_id: str
+    as_of: datetime
+    minutes_to_incident: float           # negative before the incident starts
+    anomaly_ids: list[str] = []
+    confirmed_ids: list[str] = []
+    dismissed_ids: list[str] = []
+    predictions: list[Prediction] = []
+    top_component: Optional[str] = None
+    top_risk: float = 0.0
+    risk_level: RiskLevel = RiskLevel.LOW
+    incident_started: bool = False
+    headline: str                        # e.g. "T-15: R03 risk 72%, failure in 8-19 min"
+
+
+class DemoScenario(BaseModel):
+    """Produced by P1 `replay.select_demo_incident`."""
+    dataset: str
+    source: str
+    incident_id: str                     # ground-truth incident id from incidents.parquet
+    component: str
+    incident_start: datetime
+    replay_start: datetime
+    replay_end: datetime
+    reason: str
+
+
+class Scorecard(BaseModel):
+    """Produced by P1 `evaluate.build_scorecard`."""
+    dataset: str
+    source: str
+    incidents_in_test: int
+    predictions: int
+    precision: float
+    recall: float
+    median_lead_minutes: Optional[float] = None
+    warned_share: float                  # incidents with >= 1 correct prior prediction
+    baseline_median_lead_minutes: Optional[float] = None
+    baseline_warned_share: Optional[float] = None
+    false_alarms_sentinel_only: int
+    false_alarms_after_skeptic: int
+    false_alarm_reduction: float         # 1 - after / sentinel_only
+    real_alerts_dismissed: int
+    interval_coverage: Optional[float] = None
+    chaos_injected: int = 0
+    chaos_caught: int = 0
+    notes: list[str] = []

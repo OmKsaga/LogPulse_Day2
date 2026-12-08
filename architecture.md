@@ -555,6 +555,15 @@ def load_json(path: Path) -> dict | list:
 | `predictions.json` | P2 Oracle | `list[Prediction]` |
 | `recommendations.json` | P4 Advisor | `list[Recommendation]` |
 | `route_log.json` | P4 graph | `list[RouteDecision]` |
+| `failure_patterns.json` | P2 `patterns.save_patterns` | `list[FailurePattern]` |
+| `ttf_model.pkl` | P2 `forecast.save_ttf_model` | `TTFModel` (pickle) |
+| `backtest_predictions.json` | P2 `prediction.backtest` | `list[Prediction]` |
+| `health.json` | `graph.run.save_outputs` (calls P2 `component_health`) | `list[ComponentHealth]` |
+| `evidence_graphs.json` | `graph.run.save_outputs` (from `run_oracle`, P3) | `list[EvidenceGraph]` |
+| `demo_scenario.json` | P1 `replay.select_demo_incident` | `DemoScenario` (`save_json(model.model_dump(mode="json"))`) |
+| `replay.json` | P1 `replay.run_replay` | `list[ReplayFrame]` |
+| `scorecard.json` | P1 `evaluate.build_scorecard` | `Scorecard` (single object) |
+| `report.md` | P4 `advisor.report.write_report` | Markdown |
 
 ---
 

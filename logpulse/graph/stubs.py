@@ -33,7 +33,7 @@ def stub_run_skeptic(state: PipelineState) -> dict:
 
 
 def stub_run_oracle(state: PipelineState) -> dict:
-    return {"incidents": [], "predictions": []}
+    return {"incidents": [], "predictions": [], "evidence_graphs": []}
 
 
 def stub_advisor_recommend(state: PipelineState) -> dict:

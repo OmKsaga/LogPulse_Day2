@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+.venv/
+data/
+outputs/
+*.zip
+*.pkl
+**/__pycache__/
+.pytest_cache/
+*.egg-info/
