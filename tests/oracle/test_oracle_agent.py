@@ -112,7 +112,13 @@ def test_run_oracle_on_toy_state_populates_incidents_and_integrates_predictions(
     out = run_oracle(state)
     assert set(out) == {"incidents", "predictions", "evidence_graphs"}
     assert len(out["incidents"]) == 1
+    assert len(out["evidence_graphs"]) == 1
     assert out["predictions"] == [fake_pred]
+
+    eg0 = out["evidence_graphs"][0]
+    assert sum(1 for n in eg0.nodes if n.is_root) == 1
+    eg_node_ids = {n.node_id for n in eg0.nodes}
+    assert all(e.source in eg_node_ids and e.target in eg_node_ids for e in eg0.edges)
 
     inc = out["incidents"][0]
     assert inc.components == ["R01", "R02"]

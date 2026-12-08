@@ -15,7 +15,7 @@ from pydantic import BaseModel
 
 from logpulse.agents.oracle import root_cause as rc_mod
 from logpulse.agents.oracle.correlation import group_into_incidents, incident_edges
-from logpulse.agents.oracle.root_cause import rank_root_causes
+from logpulse.agents.oracle.root_cause import EvidenceGraph, rank_root_causes
 from logpulse.agents.oracle.timeline import build_timeline
 from logpulse.config import DATASETS, DEFAULT_SOURCE, SOURCES, output_path, processed_path
 from logpulse.contracts import (
@@ -29,32 +29,6 @@ from logpulse.contracts import (
 )
 from logpulse.data import store
 from logpulse.io import load_json, load_models, save_models
-
-# D0 shared contract compatibility before/after D0 is merged onto integration_branch
-try:
-    from logpulse.contracts import EvidenceGraph
-except ImportError:
-
-    class _CompatGraphNode(BaseModel):
-        node_id: str
-        kind: Literal["component", "anomaly", "event", "prediction"]
-        label: str
-        component: Optional[str] = None
-        severity: Optional[str] = None
-        is_root: bool = False
-
-    class _CompatGraphEdge(BaseModel):
-        source: str
-        target: str
-        kind: Literal["correlates", "evidence", "precedes", "predicts", "observed_on"]
-        weight: float = 1.0
-        label: str = ""
-
-    class EvidenceGraph(BaseModel):  # type: ignore[no-redef]
-        incident_id: str
-        dataset: str
-        nodes: list[_CompatGraphNode]
-        edges: list[_CompatGraphEdge]
 
 
 # Person 2's failure prediction hook (D3 / D5), with graceful pre-merge fallback

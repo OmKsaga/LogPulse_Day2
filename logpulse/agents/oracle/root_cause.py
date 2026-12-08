@@ -13,19 +13,46 @@ citations (never reading ground-truth ``LEAKY_COLUMNS``).
 from __future__ import annotations
 
 from datetime import datetime, timezone
-from typing import Optional
+from typing import Literal, Optional
 
 import networkx as nx
 import pandas as pd
+from pydantic import BaseModel
 
 from logpulse.contracts import (
     Anomaly,
     CorrelatedIncident,
     EvidenceRef,
+    Prediction,
     RootCause,
     Severity,
 )
 from logpulse.data import store
+
+try:
+    from logpulse.contracts import EvidenceGraph, GraphEdge, GraphNode
+except ImportError:
+
+    class GraphNode(BaseModel):  # type: ignore[no-redef]
+        node_id: str
+        kind: Literal["component", "anomaly", "event", "prediction"]
+        label: str
+        component: Optional[str] = None
+        severity: Optional[str] = None
+        is_root: bool = False
+
+    class GraphEdge(BaseModel):  # type: ignore[no-redef]
+        source: str
+        target: str
+        kind: Literal["correlates", "evidence", "precedes", "predicts", "observed_on"]
+        weight: float = 1.0
+        label: str = ""
+
+    class EvidenceGraph(BaseModel):  # type: ignore[no-redef]
+        incident_id: str
+        dataset: str
+        nodes: list[GraphNode]
+        edges: list[GraphEdge]
 
 ROOT_WEIGHTS: dict[str, float] = {
     "earliest": 0.40,
@@ -429,3 +456,241 @@ def rank_root_causes(
 
     ranked_items.sort(key=lambda item: (-item[0], item[1], item[2]))
     return [rc for _, _, _, rc in ranked_items[:top_k]]
+
+
+# --------------------------------------------------------------------------------------
+# Phase 6: Evidence graph for root-cause analysis
+# --------------------------------------------------------------------------------------
+
+MAX_GRAPH_ANOMALIES = 10
+MAX_PRECEDES_EDGES = 10
+
+
+def _fmt_num(val: float) -> str:
+    fval = float(val)
+    if abs(fval - round(fval)) < 1e-6:
+        return f"{int(round(fval))}"
+    return f"{fval:.2f}"
+
+
+def _anomaly_node_label(anom: Anomaly) -> str:
+    det = anom.detector.value.replace("_", " ")
+    return f"{det} {_fmt_num(anom.observed)} vs {_fmt_num(anom.expected)}"
+
+
+def _prediction_node_label(pred: Prediction) -> str:
+    if pred.ttf_lower_minutes is not None and pred.ttf_upper_minutes is not None:
+        return (
+            f"risk {pred.risk_score:.0%}, "
+            f"{pred.ttf_lower_minutes:.0f}–{pred.ttf_upper_minutes:.0f} min"
+        )
+    if pred.ttf_minutes is not None:
+        return f"risk {pred.risk_score:.0%}, ~{pred.ttf_minutes:.0f} min"
+    return f"risk {pred.risk_score:.0%} ({pred.risk_level.value})"
+
+
+def build_evidence_graph(
+    incident: CorrelatedIncident,
+    anomalies: list[Anomaly],
+    predictions: Optional[list[Prediction]] = None,
+    max_events_per_anomaly: int = 3,
+) -> EvidenceGraph:
+    """Build a compact, drawable ``EvidenceGraph`` connecting components, anomalies, events, and predictions."""
+    inc_anom_ids = set(incident.anomaly_ids)
+    matched_anoms = [a for a in anomalies if a.anomaly_id in inc_anom_ids]
+    if not matched_anoms and incident.components:
+        comp_filter = set(incident.components)
+        matched_anoms = [
+            a
+            for a in anomalies
+            if a.component in comp_filter
+            and _utc_dt(a.window_start) <= _utc_dt(incident.end)
+            and _utc_dt(a.window_end) >= _utc_dt(incident.start)
+        ]
+
+    # Top 10 anomalies by score (deterministic tie-break)
+    selected_anoms = sorted(
+        matched_anoms,
+        key=lambda a: (-float(a.score), _utc_dt(a.window_start), a.anomaly_id),
+    )[:MAX_GRAPH_ANOMALIES]
+
+    # Gather all relevant component names so every edge endpoint is guaranteed to exist
+    root_score_by_comp = {rc.component: rc.score for rc in incident.root_causes}
+    top_root_comp: Optional[str] = (
+        incident.root_causes[0].component if incident.root_causes else None
+    )
+
+    comp_names = list(
+        dict.fromkeys(
+            [
+                *(rc.component for rc in incident.root_causes),
+                *incident.components,
+                *(a.component for a in selected_anoms),
+                *(node for ce in incident.edges for node in (ce.source, ce.target)),
+            ]
+        )
+    )
+
+    relevant_preds: list[Prediction] = []
+    if predictions:
+        comp_set = set(comp_names)
+        for pred in predictions:
+            if pred.component in comp_set or pred.incident_id == incident.incident_id:
+                relevant_preds.append(pred)
+                if pred.component not in comp_set:
+                    comp_names.append(pred.component)
+                    comp_set.add(pred.component)
+
+    if top_root_comp is None and comp_names:
+        top_root_comp = comp_names[0]
+
+    nodes_by_id: dict[str, GraphNode] = {}
+    edges: list[GraphEdge] = []
+    seen_edges: set[tuple[str, str, str]] = set()
+
+    def _add_edge(source: str, target: str, kind: str, weight: float = 1.0, label: str = "") -> None:
+        key = (source, target, kind)
+        if key in seen_edges:
+            return
+        seen_edges.add(key)
+        edges.append(
+            GraphEdge(
+                source=source,
+                target=target,
+                kind=kind,  # type: ignore[arg-type]
+                weight=round(float(weight), 4),
+                label=label,
+            )
+        )
+
+    # 1. Component nodes (exactly one is_root=True when components exist)
+    for comp in comp_names:
+        is_root = comp == top_root_comp
+        rc_score = root_score_by_comp.get(comp)
+        if is_root and rc_score is not None:
+            lbl = f"{comp} (root, {rc_score:.2f})"
+        elif is_root:
+            lbl = f"{comp} (root)"
+        elif rc_score is not None:
+            lbl = f"{comp} ({rc_score:.2f})"
+        else:
+            lbl = comp
+        nodes_by_id[comp] = GraphNode(
+            node_id=comp,
+            kind="component",
+            label=lbl,
+            component=comp,
+            is_root=is_root,
+        )
+
+    # 2. Component -> Component correlation edges
+    for ce in incident.edges:
+        if ce.source in nodes_by_id and ce.target in nodes_by_id:
+            _add_edge(
+                source=ce.source,
+                target=ce.target,
+                kind="correlates",
+                weight=ce.strength,
+                label=f"lag {_fmt_lag(ce.lag_seconds)}",
+            )
+
+    # 3. Anomaly nodes + observed_on edges + Event nodes + evidence edges
+    ev_cap = max(0, int(max_events_per_anomaly))
+    for anom in selected_anoms:
+        nodes_by_id[anom.anomaly_id] = GraphNode(
+            node_id=anom.anomaly_id,
+            kind="anomaly",
+            label=_anomaly_node_label(anom),
+            component=anom.component,
+            severity=anom.severity.value,
+            is_root=False,
+        )
+        if anom.component in nodes_by_id:
+            _add_edge(
+                source=anom.anomaly_id,
+                target=anom.component,
+                kind="observed_on",
+                weight=1.0,
+            )
+
+        for ref in anom.evidence[:ev_cap]:
+            if ref.event_id not in nodes_by_id:
+                ts = _utc_dt(ref.timestamp)
+                ev_label = f"{ref.level} {ref.template_id} {ts:%H:%M:%S}"
+                nodes_by_id[ref.event_id] = GraphNode(
+                    node_id=ref.event_id,
+                    kind="event",
+                    label=ev_label,
+                    component=ref.component,
+                    severity=ref.level,
+                    is_root=False,
+                )
+            _add_edge(
+                source=ref.event_id,
+                target=anom.anomaly_id,
+                kind="evidence",
+                weight=1.0,
+            )
+
+    # 4. Prediction nodes + predicts edges
+    for pred in relevant_preds:
+        nodes_by_id[pred.prediction_id] = GraphNode(
+            node_id=pred.prediction_id,
+            kind="prediction",
+            label=_prediction_node_label(pred),
+            component=pred.component,
+            severity=pred.risk_level.value,
+            is_root=False,
+        )
+        if pred.component in nodes_by_id:
+            _add_edge(
+                source=pred.prediction_id,
+                target=pred.component,
+                kind="predicts",
+                weight=pred.risk_score,
+                label=f"risk {pred.risk_score:.0%}",
+            )
+
+    # 5. Precedes edges: earlier anomaly -> later anomaly on a different component (max 10)
+    chrono_anoms = sorted(
+        selected_anoms,
+        key=lambda a: (_utc_dt(a.window_start), a.anomaly_id),
+    )
+    precedes_candidates: list[tuple[float, float, str, str]] = []
+    for i, a_early in enumerate(chrono_anoms):
+        t_early = _utc_dt(a_early.window_start)
+        for a_late in chrono_anoms[i + 1 :]:
+            if a_early.component == a_late.component:
+                continue
+            t_late = _utc_dt(a_late.window_start)
+            dt_s = (t_late - t_early).total_seconds()
+            if dt_s > 0:
+                precedes_candidates.append(
+                    (
+                        dt_s,
+                        -(float(a_early.score) + float(a_late.score)),
+                        a_early.anomaly_id,
+                        a_late.anomaly_id,
+                    )
+                )
+
+    precedes_candidates.sort(key=lambda item: (item[0], item[1], item[2], item[3]))
+    for dt_s, _, early_id, late_id in precedes_candidates[:MAX_PRECEDES_EDGES]:
+        if early_id in nodes_by_id and late_id in nodes_by_id:
+            _add_edge(
+                source=early_id,
+                target=late_id,
+                kind="precedes",
+                weight=1.0,
+                label=f"lag {_fmt_lag(dt_s)}",
+            )
+
+    valid_edges = [
+        e for e in edges if e.source in nodes_by_id and e.target in nodes_by_id
+    ]
+    return EvidenceGraph(
+        incident_id=incident.incident_id,
+        dataset=incident.dataset,
+        nodes=list(nodes_by_id.values()),
+        edges=valid_edges,
+    )

@@ -1,4 +1,4 @@
-"""Day 2 Phase 4 tests (Person 3): root-cause ranking in oracle/root_cause.py."""
+"""Day 2 Phase 4 & 6 tests (Person 3): root-cause ranking and evidence graph in oracle/root_cause.py."""
 from __future__ import annotations
 
 from datetime import datetime, timedelta, timezone
@@ -7,9 +7,22 @@ import networkx as nx
 import pandas as pd
 import pytest
 
-from logpulse.agents.oracle.correlation import group_into_incidents
-from logpulse.agents.oracle.root_cause import ROOT_WEIGHTS, rank_root_causes
-from logpulse.contracts import Anomaly, DetectorType, EvidenceRef, RootCause, Severity
+from logpulse.agents.oracle.correlation import graph_to_edges, group_into_incidents
+from logpulse.agents.oracle.root_cause import (
+    EvidenceGraph,
+    ROOT_WEIGHTS,
+    build_evidence_graph,
+    rank_root_causes,
+)
+from logpulse.contracts import (
+    Anomaly,
+    DetectorType,
+    EvidenceRef,
+    Prediction,
+    RiskLevel,
+    RootCause,
+    Severity,
+)
 from logpulse.io import load_models, save_models
 
 BASE = datetime(2005, 11, 22, 2, 50, 0, tzinfo=timezone.utc)
@@ -181,3 +194,122 @@ def test_rank_root_causes_anti_leakage_and_json_round_trip(tmp_path):
     out = tmp_path / "roots.json"
     save_models(out, r_base)
     assert load_models(out, RootCause) == r_base
+
+
+# --------------------------------------------------- Phase 6: evidence graph
+
+def test_build_evidence_graph_nodes_edges_invariants_and_round_trip(tmp_path):
+    a_r03 = _make_anom("R03", offset_min=0, severity=Severity.CRITICAL, template_id="bgl_T199")
+    a_r06 = _make_anom("R06", offset_min=5, severity=Severity.HIGH, template_id="bgl_T55")
+    a_r20 = _make_anom("R20", offset_min=10, severity=Severity.MEDIUM, template_id="bgl_T77")
+    anomalies = [a_r03, a_r06, a_r20]
+
+    graph = nx.DiGraph()
+    graph.add_edge("R03", "R06", lag_seconds=300.0, strength=0.88, method="lagged_xcorr")
+    graph.add_edge("R03", "R20", lag_seconds=600.0, strength=0.82, method="lagged_xcorr")
+
+    raw_inc = group_into_incidents(anomalies)[0]
+    corr_edges = graph_to_edges(graph)
+    roots = rank_root_causes(raw_inc, graph, _make_events(), anomalies, top_k=3)
+    incident = raw_inc.model_copy(update={"edges": corr_edges, "root_causes": roots})
+
+    pred = Prediction(
+        prediction_id="pred:bgl:R03:20051122T0255",
+        dataset="bgl",
+        component="R03",
+        as_of=BASE + timedelta(minutes=5),
+        risk_score=0.72,
+        risk_level=RiskLevel.HIGH,
+        ttf_minutes=12.0,
+        ttf_lower_minutes=8.0,
+        ttf_upper_minutes=19.0,
+        explanation="Failure pattern matched on R03",
+        evidence=a_r03.evidence,
+    )
+
+    eg = build_evidence_graph(incident, anomalies, predictions=[pred], max_events_per_anomaly=3)
+    assert eg.incident_id == incident.incident_id
+    assert eg.dataset == "bgl"
+
+    # Invariant 1: unique node_ids and every edge endpoint is an existing node
+    node_ids = [n.node_id for n in eg.nodes]
+    assert len(node_ids) == len(set(node_ids))
+    node_set = set(node_ids)
+    for edge in eg.edges:
+        assert edge.source in node_set, f"dangling source {edge.source}"
+        assert edge.target in node_set, f"dangling target {edge.target}"
+
+    # Invariant 2: exactly one is_root node, matching the #1 ranked root cause (R03)
+    root_nodes = [n for n in eg.nodes if n.is_root]
+    assert len(root_nodes) == 1
+    assert root_nodes[0].node_id == "R03"
+    assert root_nodes[0].kind == "component"
+    assert "root, 1.00" in root_nodes[0].label
+
+    # All 4 node kinds and all 5 edge kinds present with expected labels
+    assert {n.kind for n in eg.nodes} == {"component", "anomaly", "event", "prediction"}
+    assert {e.kind for e in eg.edges} == {
+        "correlates",
+        "observed_on",
+        "evidence",
+        "predicts",
+        "precedes",
+    }
+    pred_node = next(n for n in eg.nodes if n.kind == "prediction")
+    assert pred_node.label == "risk 72%, 8–19 min"
+    anom_node = next(n for n in eg.nodes if n.node_id == a_r03.anomaly_id)
+    assert anom_node.label == "error burst 155 vs 0" and anom_node.severity == "CRITICAL"
+
+    out = tmp_path / "evidence_graphs.json"
+    save_models(out, [eg])
+    assert load_models(out, EvidenceGraph) == [eg]
+
+
+def test_build_evidence_graph_enforces_small_size_caps():
+    """Caps graph to <= 10 anomalies, <= max_events_per_anomaly events each, and <= 10 precedes edges."""
+    many_anoms: list[Anomaly] = []
+    for idx in range(15):
+        comp = f"R{idx % 4:02d}"
+        ws = BASE + timedelta(minutes=idx)
+        evs = [
+            EvidenceRef(
+                event_id=f"bgl:ev_{idx}_{k}",
+                timestamp=ws + timedelta(seconds=k),
+                component=comp,
+                template_id="bgl_T199",
+                level="FATAL",
+                snippet="err",
+            )
+            for k in range(6)
+        ]
+        many_anoms.append(
+            Anomaly(
+                anomaly_id=f"bgl:error_burst:{comp}:{idx:02d}",
+                dataset="bgl",
+                component=comp,
+                detector=DetectorType.ERROR_BURST,
+                window_start=ws,
+                window_end=ws + timedelta(minutes=5),
+                metric_name="error_count",
+                observed=50.0 + idx,
+                expected=1.0,
+                score=5.0 + idx,
+                severity=Severity.HIGH,
+                summary="burst",
+                evidence=evs,
+            )
+        )
+
+    inc = group_into_incidents(many_anoms, gap_minutes=60)[0]
+    eg = build_evidence_graph(inc, many_anoms, max_events_per_anomaly=2)
+
+    anom_nodes = [n for n in eg.nodes if n.kind == "anomaly"]
+    ev_edges = [e for e in eg.edges if e.kind == "evidence"]
+    prec_edges = [e for e in eg.edges if e.kind == "precedes"]
+
+    assert len(anom_nodes) == 10
+    assert len(ev_edges) <= 10 * 2
+    assert len(prec_edges) <= 10
+    assert sum(1 for n in eg.nodes if n.is_root) == 1
+    node_set = {n.node_id for n in eg.nodes}
+    assert all(e.source in node_set and e.target in node_set for e in eg.edges)
