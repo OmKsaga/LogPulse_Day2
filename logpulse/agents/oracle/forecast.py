@@ -132,7 +132,7 @@ def _features_from_slice(
     ce_slope = 0.0
     if "corrected_error_count" in win_df and "window_start" in win_df and len(win_df) >= 2:
         ws_sorted = win_df.sort_values("window_start")
-        ts_ns = pd.to_datetime(ws_sorted["window_start"], utc=True).astype("int64").to_numpy()
+        ts_ns = pd.DatetimeIndex(pd.to_datetime(ws_sorted["window_start"], utc=True)).as_unit("ns").asi8
         ce_vals = pd.to_numeric(ws_sorted["corrected_error_count"], errors="coerce").fillna(0.0).to_numpy()
         ce_slope = _least_squares_slope(ts_ns, ce_vals)
 
@@ -320,7 +320,7 @@ def build_training_set(
                 med, mad = expected(baseline, comp_str, "error_count", ws_d)
                 ez_arr[idx_w] = _effective_z(float(ec_v), med, mad, "error_count")
             metrics_by_comp[comp_str] = {
-                "ts": grp["window_start"].astype("int64").to_numpy(),
+                "ts": pd.DatetimeIndex(grp["window_start"]).as_unit("ns").asi8,
                 "event_count": pd.to_numeric(grp["event_count"], errors="coerce").fillna(0.0).to_numpy(dtype=float),
                 "error_count": ec_arr,
                 "fatal_count": pd.to_numeric(grp["fatal_count"], errors="coerce").fillna(0.0).to_numpy(dtype=float),
@@ -339,7 +339,7 @@ def build_training_set(
             ev_sub = ev_sub.sort_values("timestamp")
             for comp, grp in ev_sub.groupby("component", sort=False):
                 events_by_comp[str(comp)] = (
-                    grp["timestamp"].astype("int64").to_numpy(),
+                    pd.DatetimeIndex(grp["timestamp"]).as_unit("ns").asi8,
                     grp["template_id"].astype(str).to_numpy(),
                 )
 

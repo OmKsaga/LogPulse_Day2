@@ -191,7 +191,13 @@ def test_graph_nodes_auto_binds_real_run_oracle_and_cli_writes_outputs(
     save_models(cfg_mod.output_path("bgl", "sample", "trials.json"), [t1, t2])
     save_json(
         cfg_mod.processed_path("bgl", "sample", "split.json"),
-        {"end": (BASE + timedelta(hours=1)).isoformat()},
+        {
+            "dataset": "bgl",
+            "source": "sample",
+            "start": (BASE - timedelta(hours=2)).isoformat(),
+            "train_end": (BASE - timedelta(hours=1)).isoformat(),
+            "end": (BASE + timedelta(hours=1)).isoformat(),
+        },
     )
 
     main(["--dataset", "bgl", "--source", "sample"])

@@ -62,7 +62,7 @@ def _prepare_component_streams(
     streams: dict[str, tuple[np.ndarray, np.ndarray, np.ndarray]] = {}
     for comp, grp in df.groupby("component", sort=False):
         streams[str(comp)] = (
-            grp["timestamp"].astype("int64").to_numpy(),
+            pd.DatetimeIndex(grp["timestamp"]).as_unit("ns").asi8,
             grp["template_id"].astype(str).to_numpy(),
             grp["event_id"].astype(str).to_numpy(),
         )
@@ -343,7 +343,7 @@ def mine_failure_patterns(
     inc_by_comp: dict[str, tuple[np.ndarray, list[str]]] = {}
     for comp, grp in inc.sort_values("start_ts").groupby("component", sort=False):
         inc_by_comp[str(comp)] = (
-            grp["start_ts"].astype("int64").to_numpy(),
+            pd.DatetimeIndex(grp["start_ts"]).as_unit("ns").asi8,
             grp["incident_id"].astype(str).tolist(),
         )
 
