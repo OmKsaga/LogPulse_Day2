@@ -145,10 +145,10 @@ def run_skeptic(
     Returns ``{"trials": [...], "confirmed": [...], "needs_evidence": [...]}``.
     On retry (``state["retry_count"] > 0``):
     - Preserves already-decided ``CONFIRMED`` / ``DISMISSED`` trials from the previous pass.
-    - Re-tries only anomalies that were previously ``NEEDS_MORE_EVIDENCE``, using the full
-      widened ``state["anomalies"]`` list in ``TrialContext.all_anomalies`` for corroboration.
-    - Any re-tried anomaly still ``NEEDS_MORE_EVIDENCE`` after widening becomes ``DISMISSED``
-      with defense ``"insufficient evidence after widening"``.
+    - Re-tries anomalies that were previously ``NEEDS_MORE_EVIDENCE`` (converting any still
+      undecided after widening to ``DISMISSED`` with ``"insufficient evidence after widening"``).
+    - Runs a normal first trial on any brand-new anomalies uncovered by Sentinel's widened
+      scan (preserving ``NEEDS_MORE_EVIDENCE`` if a new anomaly comes back undecided).
     """
     dataset = state["dataset"]
     source = state.get("source", DEFAULT_SOURCE)
@@ -178,13 +178,22 @@ def run_skeptic(
     for a in prev_needs_list:
         anom_by_id.setdefault(a.anomaly_id, a)
 
+    new_ids = {a.anomaly_id for a in anomalies} - set(prior_by_id) - prev_needs_ids
     if not prior_by_id and not prev_needs_ids:
         # Standalone invocation with retry_count > 0 and no prior state populated
         target_anomalies = anomalies
+        dismiss_if_undecided_ids = {a.anomaly_id for a in anomalies}
     else:
-        target_anomalies = [
-            anom_by_id[aid] for aid in prev_needs_ids if aid in anom_by_id
+        ordered_prev_needs = [
+            aid
+            for aid in dict.fromkeys(
+                [t.anomaly_id for t in prior_trials] + [a.anomaly_id for a in prev_needs_list]
+            )
+            if aid in prev_needs_ids and aid in anom_by_id
         ]
+        target_anomalies = [anom_by_id[aid] for aid in ordered_prev_needs]
+        target_anomalies += [anom_by_id[aid] for aid in sorted(new_ids)]
+        dismiss_if_undecided_ids = prev_needs_ids
 
     retried_by_id: dict[str, TrialResult] = {}
     if target_anomalies:
@@ -206,21 +215,20 @@ def run_skeptic(
             target_anomalies, dataset, source, use_llm=use_llm, ctx=active_ctx
         )
         for tr in retried_list:
-            if tr.verdict == Verdict.NEEDS_MORE_EVIDENCE:
+            if (
+                tr.verdict == Verdict.NEEDS_MORE_EVIDENCE
+                and tr.anomaly_id in dismiss_if_undecided_ids
+            ):
                 tr = _dismiss_after_retry(tr)
             retried_by_id[tr.anomaly_id] = tr
 
-    if prior_trials:
-        merged_trials: list[TrialResult] = []
-        seen_ids: set[str] = set()
-        for pt in prior_trials:
-            merged_trials.append(retried_by_id.get(pt.anomaly_id, pt))
-            seen_ids.add(pt.anomaly_id)
-        for aid, rt in retried_by_id.items():
-            if aid not in seen_ids:
-                merged_trials.append(rt)
+    trial_map = dict(prior_by_id)
+    trial_map.update(retried_by_id)
+    if anomalies:
+        current_ids = list(dict.fromkeys(a.anomaly_id for a in anomalies))
     else:
-        merged_trials = list(retried_by_id.values())
+        current_ids = list(dict.fromkeys(t.anomaly_id for t in prior_trials))
+    merged_trials = [trial_map[aid] for aid in current_ids if aid in trial_map]
 
     tried_anomalies = [
         anom_by_id[t.anomaly_id] for t in merged_trials if t.anomaly_id in anom_by_id

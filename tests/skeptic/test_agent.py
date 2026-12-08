@@ -144,14 +144,95 @@ def test_run_skeptic_retry_confirms_when_widening_uncovers_corroboration(toy_ctx
     }
     out2 = run_skeptic(state2, ctx=toy_ctx, use_llm=False)
 
-    assert out2["needs_evidence"] == []
-    assert [a.anomaly_id for a in out2["confirmed"]] == [
-        roles["real_spike"].anomaly_id,
-        roles["blip"].anomaly_id,
-    ]
-    assert len(out2["trials"]) == 3  # background widened_neighbour was context, not a Pass-1 trial
+    assert len(out2["trials"]) == len({a.anomaly_id for a in widened_anomalies}) == 4
     trial_by_id = {t.anomaly_id: t for t in out2["trials"]}
     assert trial_by_id[roles["blip"].anomaly_id].verdict == Verdict.CONFIRMED
+    assert widened_neighbour.anomaly_id in trial_by_id
+    assert roles["real_spike"].anomaly_id in {a.anomaly_id for a in out2["confirmed"]}
+    assert roles["blip"].anomaly_id in {a.anomaly_id for a in out2["confirmed"]}
+
+
+def test_run_skeptic_retry_tries_brand_new_widened_anomalies_without_auto_dismissing_them(
+    monkeypatch, toy_ctx
+):
+    """Day 2 Phase 1 fix: new anomalies uncovered on retry get a normal trial (anomalies == trials)."""
+    anomalies = fx.make_toy_anomalies()
+    roles = fx.toy_anomalies_by_role()
+
+    state1: PipelineState = {
+        "dataset": "bgl",
+        "source": "sample",
+        "anomalies": anomalies,
+        "retry_count": 0,
+    }
+    out1 = run_skeptic(state1, ctx=toy_ctx, use_llm=False)
+
+    # Create a brand-new single-window warning blip 45 min earlier (in the widened window,
+    # outside ±15 min so neither blip corroborates the other -> both evaluate to NEEDS_MORE_EVIDENCE)
+    blip = roles["blip"]
+    new_ts = pd.Timestamp(blip.window_start) - pd.Timedelta("45min")
+    # Force metrics at new_ts to match blip's single-window warning spike
+    m_mod = toy_ctx.metrics.copy()
+    quiet_mask = (
+        (m_mod["component"] == blip.component)
+        & (m_mod["window_start"] >= new_ts - 3 * fx.WINDOW)
+        & (m_mod["window_start"] <= new_ts + 3 * fx.WINDOW)
+    )
+    m_mod.loc[quiet_mask, "warning_count"] = int(round(blip.expected))
+    m_mod.loc[
+        (m_mod["component"] == blip.component) & (m_mod["window_start"] == new_ts),
+        "warning_count",
+    ] = int(round(blip.observed))
+    ctx_mod = TrialContext(
+        metrics=m_mod,
+        templates=toy_ctx.templates,
+        incidents_train=toy_ctx.incidents_train,
+        all_anomalies=toy_ctx.all_anomalies,
+        benign_templates=toy_ctx.benign_templates,
+        lookback_minutes=toy_ctx.lookback_minutes,
+        train_end=toy_ctx.train_end,
+        events_train=toy_ctx.events_train,
+    )
+
+    brand_new = blip.model_copy(
+        update={
+            "anomaly_id": "bgl:rate_spike:R01:20050607T1915",
+            "window_start": new_ts.to_pydatetime(),
+            "window_end": (new_ts + fx.WINDOW).to_pydatetime(),
+        }
+    )
+    widened_anomalies = [brand_new, *anomalies]
+
+    tried_on_retry: list[str] = []
+    real_put = put_on_trial
+
+    def spy_put(anom, ctx):
+        tried_on_retry.append(anom.anomaly_id)
+        return real_put(anom, ctx)
+
+    monkeypatch.setattr(agent_mod, "put_on_trial", spy_put)
+
+    state2: PipelineState = {
+        **state1,
+        **out1,
+        "anomalies": widened_anomalies,
+        "retry_count": 1,
+    }
+    out2 = run_skeptic(state2, ctx=ctx_mod, use_llm=False)
+
+    # 1. Only previous NEEDS_MORE_EVIDENCE + brand-new widened anomaly are tried on Pass 2
+    assert set(tried_on_retry) == {blip.anomaly_id, brand_new.anomaly_id}
+
+    # 2. Every unique anomaly in state["anomalies"] now has a TrialResult
+    assert len(out2["trials"]) == len({a.anomaly_id for a in widened_anomalies}) == 4
+    trial_by_id = {t.anomaly_id: t for t in out2["trials"]}
+
+    # 3. Previous NEEDS_MORE_EVIDENCE (still undecided) becomes DISMISSED;
+    #    brand-new anomaly that came back NEEDS_MORE_EVIDENCE keeps NEEDS_MORE_EVIDENCE!
+    assert trial_by_id[blip.anomaly_id].verdict == Verdict.DISMISSED
+    assert RETRY_DEFENSE_NOTE in trial_by_id[blip.anomaly_id].defense
+    assert trial_by_id[brand_new.anomaly_id].verdict == Verdict.NEEDS_MORE_EVIDENCE
+    assert [a.anomaly_id for a in out2["needs_evidence"]] == [brand_new.anomaly_id]
 
 
 def test_summarize_false_alarms_removed_and_cli_end_to_end(tmp_path, monkeypatch, capsys):

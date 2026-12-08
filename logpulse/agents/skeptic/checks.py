@@ -324,7 +324,7 @@ def _template_precedent_windows(
     sub["window_start"] = ts.loc[sub.index].dt.floor(step)
 
     if anomaly.detector == DetectorType.SEQUENCE_SURPRISE and len(target_ids) > 1:
-        counts = sub.groupby(["component", "window_start"], sort=False)["template_id"].nunique()
+        counts = sub.groupby(["component", "window_start"], sort=False, observed=True)["template_id"].nunique()
         matched = counts[counts >= len(target_ids)].index
         return sorted(ts_val for _, ts_val in matched)
 
@@ -350,7 +350,7 @@ def _metric_precedent_windows(
     train_df["window_start"] = ws_all.loc[mask_train]
 
     hit_times: list[pd.Timestamp] = []
-    for _, group in train_df.groupby("component", sort=False):
+    for _, group in train_df.groupby("component", sort=False, observed=True):
         vals = group[column].astype(float).to_numpy()
         valid = vals[~np.isnan(vals)]
         if valid.size == 0:
@@ -588,7 +588,7 @@ def _template_metadata(
             missing_lvl = set(events_train["template_id"].dropna().unique()) - set(level_by_tid)
             if missing_lvl:
                 sub = events_train.loc[events_train["template_id"].isin(missing_lvl), ["template_id", "level"]]
-                for tid, grp in sub.groupby("template_id", sort=False):
+                for tid, grp in sub.groupby("template_id", sort=False, observed=True):
                     modes = grp["level"].dropna().astype(str).str.upper().mode()
                     if not modes.empty:
                         level_by_tid[str(tid)] = str(modes.iloc[0])
@@ -693,7 +693,7 @@ def build_benign_templates(
         "template_id": ev_sub.loc[cand_mask, "template_id"].astype(str),
         "window": ev_win.loc[cand_mask],
     })
-    wins_by_tid = {tid: grp["window"] for tid, grp in cand_df.groupby("template_id", sort=False)}
+    wins_by_tid = {tid: grp["window"] for tid, grp in cand_df.groupby("template_id", sort=False, observed=True)}
 
     benign_ids: list[str] = []
     records: list[dict] = []
