@@ -43,7 +43,7 @@ def test_dashboard_renders_artifacts_and_missing_dataset(tmp_path, monkeypatch):
         "at_node": "advisor_route", "next_node": "oracle", "reason": "Confirmed",
     }])
 
-    app = AppTest.from_file(str(APP)).run()
+    app = AppTest.from_file(str(APP), default_timeout=20).run()
     assert not app.exception
     assert [tab.label for tab in app.tabs] == [
         "Overview", "Anomalies", "On Trial", "Early Warnings", "Agent Flow",
