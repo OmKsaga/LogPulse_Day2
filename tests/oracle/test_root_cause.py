@@ -8,10 +8,13 @@ import pandas as pd
 import pytest
 
 from logpulse.agents.oracle.correlation import graph_to_edges, group_into_incidents
+import logpulse.agents.oracle.root_cause as rc_mod
 from logpulse.agents.oracle.root_cause import (
     EvidenceGraph,
     ROOT_WEIGHTS,
+    RootCauseText,
     build_evidence_graph,
+    explain_root_cause_with_llm,
     rank_root_causes,
 )
 from logpulse.contracts import (
@@ -313,3 +316,63 @@ def test_build_evidence_graph_enforces_small_size_caps():
     assert sum(1 for n in eg.nodes if n.is_root) == 1
     node_set = {n.node_id for n in eg.nodes}
     assert all(e.source in node_set and e.target in node_set for e in eg.edges)
+
+
+# ------------------------------------ Phase 7: LLM root-cause explanation
+
+def test_explain_root_cause_with_llm_off_fallback_redaction_and_citation_guard(monkeypatch):
+    a_r03 = _make_anom("R03", offset_min=0, severity=Severity.CRITICAL)
+    a_r06 = _make_anom("R06", offset_min=5, severity=Severity.HIGH)
+    g = nx.DiGraph()
+    g.add_edge("R03", "R06", lag_seconds=300.0, strength=0.88, method="lagged_xcorr")
+    raw_inc = group_into_incidents([a_r03, a_r06])[0]
+    roots = rank_root_causes(raw_inc, g, _make_events(), [a_r03, a_r06])
+    inc = raw_inc.model_copy(update={"edges": graph_to_edges(g), "root_causes": roots})
+
+    # Inject an IPv4 address and UUID into evidence snippet to verify prompt redaction
+    sensitive_ev = roots[0].evidence[0].model_copy(
+        update={
+            "snippet": "Control socket 172.16.96.116 failed on b9000564-fe1a-409b-b8cc-1e88b294cd1d"
+        }
+    )
+    top_root = roots[0].model_copy(update={"evidence": [sensitive_ev, *roots[0].evidence[1:]]})
+
+    # 1. LOGPULSE_LLM_MODE=off -> never invokes complete_json, returns root unchanged
+    monkeypatch.setenv("LOGPULSE_LLM_MODE", "off")
+    monkeypatch.setattr(
+        rc_mod,
+        "_resolve_complete_json",
+        lambda: (lambda *a, **kw: (_ for _ in ()).throw(AssertionError("should not be called"))),
+    )
+    assert explain_root_cause_with_llm(inc, top_root) == top_root
+
+    # 2. Provider returns None -> returns root unchanged
+    monkeypatch.setenv("LOGPULSE_LLM_MODE", "live")
+    monkeypatch.setattr(rc_mod, "_resolve_complete_json", lambda: (lambda *a, **kw: None))
+    assert explain_root_cause_with_llm(inc, top_root) == top_root
+
+    # 3. Valid RootCauseText -> redacts prompt, sanitizes hallucinated citations, preserves score/evidence
+    captured_prompts: list[str] = []
+
+    def fake_complete(prompt: str, schema: type, system: str | None = None):
+        assert schema is RootCauseText
+        captured_prompts.append(prompt)
+        return RootCauseText(
+            explanation=(
+                f"R03 initiated the cascade 5 minutes before R06 with ciod socket failures "
+                f"[{sensitive_ev.event_id}] [bgl:999999_fake]."
+            )
+        )
+
+    monkeypatch.setattr(rc_mod, "_resolve_complete_json", lambda: fake_complete)
+    rewritten = explain_root_cause_with_llm(inc, top_root, anomalies=[a_r03, a_r06])
+
+    assert len(captured_prompts) == 1
+    assert "172.16.96.116" not in captured_prompts[0] and "<IP>" in captured_prompts[0]
+    assert "b9000564-fe1a-409b-b8cc-1e88b294cd1d" not in captured_prompts[0]
+    assert f"[{sensitive_ev.event_id}]" in rewritten.explanation
+    assert "999999_fake" not in rewritten.explanation
+    assert rewritten.component == top_root.component
+    assert rewritten.score == top_root.score
+    assert rewritten.template_id == top_root.template_id
+    assert rewritten.evidence == top_root.evidence

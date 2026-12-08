@@ -7,8 +7,11 @@ CLI usage::
 from __future__ import annotations
 
 import argparse
+from contextlib import nullcontext
 from datetime import datetime, timezone
-from typing import Any, Literal, Optional
+from importlib import import_module
+import os
+from typing import Any, Optional
 
 import pandas as pd
 from pydantic import BaseModel
@@ -122,12 +125,25 @@ def oracle_correlate(
     return incidents
 
 
+def _oracle_llm_context():
+    try:
+        mod = import_module("logpulse.llm.client")
+        ctx_fn = getattr(mod, "llm_agent", None)
+        if callable(ctx_fn):
+            return ctx_fn("oracle")
+    except ModuleNotFoundError:
+        pass
+    return nullcontext()
+
+
 def oracle_analyze(
     dataset: str,
     source: str,
     confirmed: list[Anomaly],
     as_of: datetime,
     all_anomalies: Optional[list[Anomaly]] = None,
+    *,
+    use_llm: bool = True,
 ) -> tuple[list[CorrelatedIncident], list[Prediction], list[EvidenceGraph]]:
     """Full Oracle pipeline: incident correlation + P2 failure predictions + evidence graphs."""
     as_of_utc = _utc_dt(as_of)
@@ -157,16 +173,21 @@ def oracle_analyze(
             updated_incidents.append(inc)
         incidents = updated_incidents
 
-    # Optional LLM root-cause explanation polish (Phase 7: top root cause of top 3 incidents)
+    # Optional LLM root-cause explanation polish (Phase 7: top root cause of top 3 incidents, <= 3 calls)
+    llm_active = use_llm and os.environ.get("LOGPULSE_LLM_MODE", "live").strip().lower() != "off"
     explain_rc_fn = getattr(rc_mod, "explain_root_cause_with_llm", None)
-    if callable(explain_rc_fn):
-        polished: list[CorrelatedIncident] = []
-        for idx, inc in enumerate(incidents):
-            if idx < 3 and inc.root_causes:
-                top_rc = explain_rc_fn(inc, inc.root_causes[0])
-                inc = inc.model_copy(update={"root_causes": [top_rc, *inc.root_causes[1:]]})
-            polished.append(inc)
-        incidents = polished
+    if llm_active and callable(explain_rc_fn) and incidents:
+        with _oracle_llm_context():
+            polished: list[CorrelatedIncident] = []
+            for idx, inc in enumerate(incidents):
+                if idx < 3 and inc.root_causes:
+                    inc_anoms = ctx_by_inc.get(inc.incident_id, ([], pd.DataFrame()))[0]
+                    top_rc = explain_rc_fn(inc, inc.root_causes[0], anomalies=inc_anoms)
+                    inc = inc.model_copy(
+                        update={"root_causes": [top_rc, *inc.root_causes[1:]]}
+                    )
+                polished.append(inc)
+            incidents = polished
 
     # Build evidence graphs once Phase 6 adds build_evidence_graph to root_cause.py
     build_eg_fn = getattr(rc_mod, "build_evidence_graph", None)
@@ -231,6 +252,11 @@ def main(argv: Optional[list[str]] = None) -> None:
     )
     parser.add_argument("--dataset", choices=DATASETS, required=True)
     parser.add_argument("--source", choices=SOURCES, default=DEFAULT_SOURCE)
+    parser.add_argument(
+        "--no-llm",
+        action="store_true",
+        help="Keep deterministic root-cause explanations even when LOGPULSE_LLM_MODE != off.",
+    )
     args = parser.parse_args(argv)
 
     anomalies = load_models(output_path(args.dataset, args.source, "anomalies.json"), Anomaly)
@@ -260,6 +286,7 @@ def main(argv: Optional[list[str]] = None) -> None:
         confirmed,
         as_of,
         all_anomalies=anomalies,
+        use_llm=not args.no_llm,
     )
 
     inc_path = save_models(output_path(args.dataset, args.source, "incidents.json"), incidents)

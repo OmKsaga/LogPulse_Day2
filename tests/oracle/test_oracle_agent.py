@@ -202,3 +202,41 @@ def test_graph_nodes_auto_binds_real_run_oracle_and_cli_writes_outputs(
     assert len(loaded) == 1
     assert loaded[0].components == ["R01"]
     assert oracle_correlate("bgl", "sample", [a1])[0].incident_id == loaded[0].incident_id
+
+
+def test_oracle_analyze_caps_llm_explanations_at_top_root_of_top_3_incidents(monkeypatch):
+    """At most 3 LLM calls per run: only root_causes[0] of the top 3 incidents."""
+    import logpulse.agents.oracle.root_cause as rc_mod
+
+    monkeypatch.setenv("LOGPULSE_LLM_MODE", "live")
+    calls: list[tuple[str, str]] = []
+
+    def spy_explain(inc, root, *, anomalies=None):
+        calls.append((inc.incident_id, root.component))
+        return root.model_copy(update={"explanation": f"LLM: {root.explanation}"})
+
+    monkeypatch.setattr(rc_mod, "explain_root_cause_with_llm", spy_explain)
+
+    # Create 5 well-separated incidents (30 min apart), each with 2 components -> 10 RootCauses total
+    confirmed: list[Anomaly] = []
+    for k in range(5):
+        base_min = k * 40
+        confirmed.append(_toy_anomaly(f"R{k:02d}A", offset_min=base_min, severity=Severity.CRITICAL))
+        confirmed.append(_toy_anomaly(f"R{k:02d}B", offset_min=base_min + 3, severity=Severity.MEDIUM))
+
+    incidents, _, _ = oracle_analyze(
+        "bgl",
+        "toy_nonexistent",
+        confirmed,
+        as_of=BASE + timedelta(hours=5),
+        use_llm=True,
+    )
+    assert len(incidents) == 5
+    assert len(calls) == 3  # strictly <= 3 calls per run
+    for idx, inc in enumerate(incidents):
+        assert len(inc.root_causes) == 2
+        if idx < 3:
+            assert inc.root_causes[0].explanation.startswith("LLM: ")
+            assert not inc.root_causes[1].explanation.startswith("LLM: ")
+        else:
+            assert not inc.root_causes[0].explanation.startswith("LLM: ")
