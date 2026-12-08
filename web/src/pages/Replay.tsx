@@ -27,9 +27,11 @@ function Player({ frames, component }: { frames: ReplayFrame[]; component?: stri
   }, [playing, i, frames.length]);
 
   const f = frames[i];
-  const firstWarn = frames.find((x) => x.risk_level !== "LOW");
-  const lead = firstWarn && firstWarn.minutes_to_incident < 0 ? -firstWarn.minutes_to_incident : null;
-  const pred = f.predictions[0];
+  const firstWarn = frames.find((x) => x.minutes_to_incident < 0 && x.predictions.some(
+    (p) => p.component === component && p.risk_level !== "LOW",
+  ));
+  const firstRisk = firstWarn?.predictions.find((p) => p.component === component)?.risk_level;
+  const pred = component ? f.predictions.find((p) => p.component === component) : f.predictions[0];
   const chart = frames.map((x) => ({ m: x.minutes_to_incident, risk: x.top_risk }));
 
   return (
@@ -50,12 +52,12 @@ function Player({ frames, component }: { frames: ReplayFrame[]; component?: stri
           </div>
           <Gauge value={f.top_risk} size={110} />
         </div>
-        {f.incident_started && lead != null && (
+        {f.incident_started && firstWarn && (
           <div className="relative mt-5 flex items-center gap-3 rounded-xl border border-crit/30 bg-crit/10 px-4 py-3 fade-up">
             <Siren className="h-6 w-6 text-crit" />
             <div>
-              <div className="text-lg font-semibold text-ink-100">Predicted {lead} minutes early</div>
-              <div className="text-xs text-ink-300">The forecast first turned {firstWarn!.risk_level} at {tLabel(firstWarn!.minutes_to_incident)}, before a single alert line of this incident.</div>
+              <div className="text-lg font-semibold text-ink-100">Predicted {-firstWarn.minutes_to_incident} minutes early</div>
+              <div className="text-xs text-ink-300">The forecast for {component} first turned {firstRisk} at {tLabel(firstWarn.minutes_to_incident)}.</div>
             </div>
           </div>
         )}

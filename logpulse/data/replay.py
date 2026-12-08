@@ -172,6 +172,9 @@ def _frame(scen: DemoScenario, as_of: datetime, state: dict, first_warn: Optiona
     preds = sorted(state.get("predictions", []), key=lambda p: -p.risk_score)
     top = preds[0] if preds else None
     mine = next((p for p in preds if str(p.component) == comp), None)
+    visible_preds = preds[:5]
+    if mine is not None and mine not in visible_preds:
+        visible_preds[-1] = mine
     started = minutes >= 0
     t = _t_label(minutes)
     if started:
@@ -190,7 +193,7 @@ def _frame(scen: DemoScenario, as_of: datetime, state: dict, first_warn: Optiona
         headline = f"{t}: {comp} forecast clear"
     return ReplayFrame(
         dataset=scen.dataset, incident_id=scen.incident_id, as_of=as_of, minutes_to_incident=round(minutes, 2),
-        anomaly_ids=ids, confirmed_ids=confirmed, dismissed_ids=dismissed, predictions=preds[:5],
+        anomaly_ids=ids, confirmed_ids=confirmed, dismissed_ids=dismissed, predictions=visible_preds,
         top_component=str(top.component) if top else None, top_risk=round(top.risk_score, 4) if top else 0.0,
         risk_level=RiskLevel(top.risk_level) if top else RiskLevel.LOW, incident_started=started, headline=headline,
     )

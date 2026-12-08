@@ -1009,9 +1009,9 @@ def cmd_dashboard(args) -> int:
     """Start the React dashboard (web/, Vite dev server) and, unless --no-api, the FastAPI server for Live mode."""
     render_banner()
     web = config.ROOT_DIR / "web"
-    npm = shutil.which("npm")
+    npm = shutil.which("npm.cmd" if sys.platform == "win32" else "npm")
     if npm is None:
-        error("Node.js (npm) not found. Install Node 18+ from https://nodejs.org, then re-run.")
+        error("Node.js (npm) not found. Install Node.js 22, then re-run.")
         return 2
     if not (web / "node_modules").exists():
         step("data", "Installing web dependencies", f"npm install in {web} (first run only)")

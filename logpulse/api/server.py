@@ -5,13 +5,14 @@ from typing import Literal
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import PlainTextResponse
+from fastapi.responses import FileResponse, PlainTextResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import AwareDatetime, BaseModel, Field, field_validator, model_validator
 
 from logpulse.agents.advisor import tools
 from logpulse.agents.advisor.qa import answer_question
 from logpulse.agents.advisor.report import build_report
-from logpulse.config import output_path
+from logpulse.config import ROOT_DIR, output_path
 from logpulse.contracts import (
     AdvisorAnswer, Anomaly, ComponentHealth, CorrelatedIncident, DemoScenario, EarlyWarning,
     EvidenceGraph, EvidenceRef, FailurePattern, Prediction, Recommendation, ReplayFrame,
@@ -233,3 +234,14 @@ def replay(dataset: Dataset, request: ReplayRequest) -> list[ReplayFrame]:
         raise HTTPException(404, "Replay data or incident was not found.") from exc
     except ValueError as exc:
         raise HTTPException(422, str(exc)) from exc
+
+
+web_dist = ROOT_DIR / "web" / "dist"
+if (web_dist / "index.html").is_file():
+    def dashboard_page() -> FileResponse:
+        return FileResponse(web_dist / "index.html")
+
+    # BrowserRouter needs the app shell when a page is opened directly or refreshed.
+    for page in ("workflow", "anomalies", "incidents", "predictions", "recommendations", "replay", "ask", "report"):
+        app.add_api_route(f"/{page}", dashboard_page, methods=["GET"], include_in_schema=False)
+    app.mount("/", StaticFiles(directory=web_dist, html=True), name="dashboard")

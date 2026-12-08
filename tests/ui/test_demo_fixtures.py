@@ -11,20 +11,18 @@ from pathlib import Path
 
 import pytest
 
-from logpulse.contracts import (Anomaly, CorrelatedIncident, EarlyWarning, Prediction, Recommendation, RouteDecision,
-                                TrialResult)
-from logpulse.data.day2_contracts import DemoScenario, ReplayFrame, Scorecard
+from logpulse.contracts import (
+    AdvisorAnswer, Anomaly, ComponentHealth, CorrelatedIncident, DemoScenario, EarlyWarning,
+    EvidenceGraph, FailurePattern, Prediction, Recommendation, ReplayFrame, RouteDecision, Scorecard, TrialResult,
+)
 
 DEMO = Path(__file__).resolve().parents[2] / "web" / "public" / "demo"
 SCOPES = sorted(p for p in DEMO.glob("*/*") if p.is_dir())
 LISTS = {"anomalies": Anomaly, "trials": TrialResult, "early_warnings": EarlyWarning, "route_log": RouteDecision,
          "incidents": CorrelatedIncident, "predictions": Prediction, "recommendations": Recommendation,
-         "replay": ReplayFrame, "backtest_predictions": Prediction}
+         "replay": ReplayFrame, "backtest_predictions": Prediction, "answers": AdvisorAnswer,
+         "health": ComponentHealth, "failure_patterns": FailurePattern, "evidence_graphs": EvidenceGraph}
 SINGLES = {"demo_scenario": DemoScenario, "scorecard": Scorecard}
-# Day 2 models P4 adds in D0 (not in contracts.py on this branch yet): check the keys the UI reads.
-KEYS = {"health": {"component", "status", "risk_score", "risk_level", "summary"},
-        "failure_patterns": {"pattern_id", "steps", "step_labels", "support", "failure_rate", "median_lead_minutes"},
-        "evidence_graphs": {"nodes", "edges"}}
 IPV4 = re.compile(r"(?<![\d.])(?:\d{1,3}\.){3}\d{1,3}(?![\d.])")
 
 pytestmark = pytest.mark.skipif(not SCOPES, reason="no demo fixtures (run scripts/p1_make_demo_data.py)")
@@ -39,9 +37,6 @@ def test_fixtures_match_contracts(scope: Path):
             model.model_validate(item)
     for name, model in SINGLES.items():
         model.model_validate(json.loads((scope / f"{name}.json").read_text(encoding="utf-8")))
-    for name, keys in KEYS.items():
-        for item in json.loads((scope / f"{name}.json").read_text(encoding="utf-8")):
-            assert keys <= set(item), f"{name}.json item missing {keys - set(item)}"
     assert (scope / "report.md").read_text(encoding="utf-8").startswith("# ")
 
 
